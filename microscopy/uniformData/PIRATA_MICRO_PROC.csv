@@ -1,0 +1,351 @@
+id,taxon,common_name,shape,formula,biovolume,cells_L,width,height,diam_1,length_1,length_2,diam_2,cruise,station,bottle
+PI-ST03-N11,Gyrodinium cf. fusiforme,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7847.66472343716,60,25.885,32.5,25.83,,,,PIRATA2023,3,10
+PI-ST03-N11,Haslea sp.,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,18666.3058578308,40,0,102.25,24.92,,,,PIRATA2023,3,10
+PI-ST03-N11,Emiliania huxleyi,coccolithophores,Sphere,(3.14128/6)*a^3,244.443167781596,494,0,0,6.085,,,,PIRATA2023,3,10
+PI-ST03-N11,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,1647,0,18.87,9.93,,,,PIRATA2023,3,10
+PI-ST03-N11,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,40,0,30.38,16.54,,,,PIRATA2023,3,10
+PI-ST03-N11,Nitzschia spp.,diatoms,Parallelepiped 1/2,a*b*c/2,2853.121725,100,4,63.79,3.79,,,,PIRATA2023,3,10
+PI-ST03-N11,Octactis octonaria var. pulchra,flagellates,Sphere,(3.14128/6)*a^3,3807.20141432735,165,0,0,19.56,,,,PIRATA2023,3,10
+PI-ST03-N11,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,165,2.5,30.025,2.38,,,,PIRATA2023,3,10
+PI-ST03-N11,Planktoniella sol,diatoms,Cylinder,3.14128*(a^2)/4*b,10475.6605103008,20,0,10,42.01,,,,PIRATA2023,3,10
+PI-ST03-N11,"Pseudo-nitzschia delicatissima  ""morphotype""",diatoms,Parallelepiped 1/2,a*b*c/2,190.554,140,2,90.74,2.1,,,,PIRATA2023,3,10
+PI-ST03-N11,Rhizosolenia spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,33047.6628330981,165,0,434.69,7.88,,,,PIRATA2023,3,10
+PI-ST03-N11,Solenicola setigera,flagellates,Sphere,(3.14128/6)*a^3,166.724356619417,2141,0,0,6.63,,,,PIRATA2023,3,10
+PI-ST03-N11,Thalassionema cf. bacillare,diatoms,Parallelepiped,a*b*c,1262.47335,80,3.25,221.41,3.01,,,,PIRATA2023,3,10
+PI-ST03-N11,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,40,15,47.6,20.34,,,,PIRATA2023,3,10
+PI-ST03-N11,Karenia spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3541.90196577291,60,14,32.425,37.79,,,,PIRATA2023,3,10
+PI-ST03-N11,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,10704,0,14.84,9.6,,,,PIRATA2023,3,10
+PI-ST03-N11,Centric diatoms < 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,185.242351677032,165,0,3.5,8.87,,,,PIRATA2023,3,10
+PI-ST03-N11,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,165,0,6.42,13.58,,,,PIRATA2023,3,10
+PI-ST03-N11,Chaetoceros affinis,diatoms,Prism on elliptic base,3.14128*a*b*c/4,1048.937277782,120,6,15.85,14.44,,,,PIRATA2023,3,10
+PI-ST03-N11,Chaetoceros dichaeta/pseudodichaeta,diatoms,Prism on elliptic base,3.14128*a*b*c/4,805.7892715616,80,6.2,24.82,7.38,,,,PIRATA2023,3,10
+PI-ST03-N11,Chaetoceros spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,469.275016428445,659,3.95,13.31,5.44,,,,PIRATA2023,3,10
+PI-ST03-N11,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,329,0,25.16,15.95,,,,PIRATA2023,3,10
+PI-ST03-N11,Ciliates (spheric),oligotrichs,Sphere,(3.14128/6)*a^3,3874.76661655818,165,0,0,16.23,,,,PIRATA2023,3,10
+PI-ST03-N11,Dactyliosolen mediterraneus,diatoms,Cylinder,3.14128*(a^2)/4*b,2742.55210612255,329,0,86.96,9.91,,,,PIRATA2023,3,10
+PI-ST03-N11,Dactyliosolen phuketensis,diatoms,Cylinder,3.14128*(a^2)/4*b,5372.60415868302,60,0,72.55,5.78,,,,PIRATA2023,3,10
+PI-ST03-N11,Undetermined Cryptophyceae > 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,402.117851685653,165,0,12.24,6.18,,,,PIRATA2023,3,10
+PI-ST03-N11,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,27831,0,0,3.74,,,,PIRATA2023,3,10
+PI-ST03-N11,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,1647,0,9.86,4.86,,,,PIRATA2023,3,10
+PI-ST03-N15,Pennate auxospores,diatoms,Parallelepiped 1/2,a*b*c/2,332.7003,20,3,35.89,6.18,,,,PIRATA2023,3,14
+PI-ST03-N15,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,200,12.52,4.595,9.865,,,,PIRATA2023,3,14
+PI-ST03-N15,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,3952,5.5,2.29,1.88,,,,PIRATA2023,3,14
+PI-ST03-N15,Prorocentrum scutellum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8407.93160519609,40,17,39.36,27.55,,,,PIRATA2023,3,14
+PI-ST03-N15,Prorocentrum shikokuense,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1242.84996989247,140,8.95,25.82,15.02,,,,PIRATA2023,3,14
+PI-ST03-N15,Protoperidinium cf. ovum,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,12066.1335189692,20,0,25.07,30.32,,,,PIRATA2023,3,14
+PI-ST03-N15,Pyrocystis obtusa,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,12690.4285245709,40,0,22.33,32.59,,,,PIRATA2023,3,14
+PI-ST03-N15,Syracosphaera pulchra,coccolithophores,Cone,3.14128*a^2*b/12,1078.5370785189,659,0,13.4,12.97,,,,PIRATA2023,3,14
+PI-ST03-N15,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,21079,0,9.84,6.17,,,,PIRATA2023,3,14
+PI-ST03-N15,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,7246,8.7,23.435,11.64,,,,PIRATA2023,3,14
+PI-ST03-N15,Tripos fusus,dinoflagellates,2 cylinders + 2 truncated cones,(3.14128*a^2/4*b)+(3.14128/12*d*(c^2+e^2+c*e))+(3.14128/12*g*(f^2+e^2+f*e))+(3.14128/4*h^2*i),26718.3406069794,20,10.86,199.66,6.22,,,,PIRATA2023,3,14
+PI-ST03-N15,Tripos pentagonus,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),30067.8794571814,60,52.26,64,3.59,,,,PIRATA2023,3,14
+PI-ST03-N15,Undetermined Calciodinelloideae,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2384.40672991805,180,0,22.53,16.945,,,,PIRATA2023,3,14
+PI-ST03-N15,Pennate diatoms < 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,54.71416,659,3,10.06,4.94,,,,PIRATA2023,3,14
+PI-ST03-N15,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,659,3.7,42.475,4.83,,,,PIRATA2023,3,14
+PI-ST03-N15,Prorocentrum gracile,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6768.75642862934,100,10,36.9,18.115,,,,PIRATA2023,3,14
+PI-ST03-N15,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,20,0,15,21.59,,,,PIRATA2023,3,14
+PI-ST03-N15,Chaetoceros spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,469.275016428445,20,6.1,20.01,7.53,,,,PIRATA2023,3,14
+PI-ST03-N15,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,380,0,34.825,26.305,,,,PIRATA2023,3,14
+PI-ST03-N15,Cylindrotheca closterium,diatoms,Cylinder,3.14128*(a^2)/4*b,81.2709914532534,40,0,32.2,2.09,,,,PIRATA2023,3,14
+PI-ST03-N15,Dactyliosolen fragilissimus,diatoms,Cylinder,3.14128*(a^2)/4*b,446.49998662236,40,0,26.07,4.67,,,,PIRATA2023,3,14
+PI-ST03-N15,Dictyocha fibula,flagellates,Sphere,(3.14128/6)*a^3,1668.05797415777,380,0,0,14.89,,,,PIRATA2023,3,14
+PI-ST03-N15,Dinophysis cf. ovum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6951.78405859008,20,17,35.76,32.8,,,,PIRATA2023,3,14
+PI-ST03-N15,Guinardia cylindrus,diatoms,Cylinder,3.14128*(a^2)/4*b,9757.45499958816,140,0,112.64,5.81,,,,PIRATA2023,3,14
+PI-ST03-N15,Gyrodinium cf. fusiforme,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7847.66472343716,160,19.3,30,19.35,,,,PIRATA2023,3,14
+PI-ST03-N15,Haslea sp.,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,18666.3058578308,20,0,62.45,10.37,,,,PIRATA2023,3,14
+PI-ST03-N15,Hemiaulus membranaceus,diatoms,Prism on elliptic base,3.14128*a*b*c/4,10497.88132736,40,10,57.52,23.24,,,,PIRATA2023,3,14
+PI-ST03-N15,Hemiaulus sp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,9978.99425711225,100,9,53.96,23.9,,,,PIRATA2023,3,14
+PI-ST03-N15,Karenia spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3541.90196577291,3294,8.65,17.8,19.2,,,,PIRATA2023,3,14
+PI-ST03-N15,Licmophora spp.,diatoms,Parallelepiped 1/2,a*b*c/2,4907.4212,40,11,49.46,18.04,,,,PIRATA2023,3,14
+PI-ST03-N15,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,108030,0,10.11,3.77,,,,PIRATA2023,3,14
+PI-ST03-N15,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,5928,0,20.95,16.67,,,,PIRATA2023,3,14
+PI-ST03-N15,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,1317,0,46.01,16.69,,,,PIRATA2023,3,14
+PI-ST03-N15,Nanoneis hasleae,diatoms,Parallelepiped,a*b*c,93.2846514285714,3294,1.75,14.27,1.4,,,,PIRATA2023,3,14
+PI-ST03-N15,Ollicola vangoorii,flagellates,Sphere,(3.14128/6)*a^3,15,659,0,0,3.075,,,,PIRATA2023,3,14
+PI-ST03-N15,Oxytoxum crassum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),8163.17249283221,20,31.26,7.09,25.94,,,,PIRATA2023,3,14
+PI-ST03-N15,Oxytoxum curvatum,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,3483.34070520403,60,0,42.74,13.13,,,,PIRATA2023,3,14
+PI-ST03-N15,Undetermined coccolithophores,coccolithophores,Sphere,(3.14128/6)*a^3,336.434841742342,2635,0,0,8.18,,,,PIRATA2023,3,14
+PI-ST03-N15,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,15809,0,8.02,4.62,,,,PIRATA2023,3,14
+PI-ST03-N15,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,384694,0,0,3.755,,,,PIRATA2023,3,14
+PI-ST03-N21,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,185760,0,0,3.5,,,,PIRATA2023,3,21
+PI-ST03-N21,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,659,0,13.91,9.43,,,,PIRATA2023,3,21
+PI-ST03-N21,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,100,18.8,40.16,21.77,,,,PIRATA2023,3,21
+PI-ST03-N21,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,7246,0,7.34,5.03,,,,PIRATA2023,3,21
+PI-ST03-N21,Bacteriastrum spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,823.3137816,659,6,9,11.42,,,,PIRATA2023,3,21
+PI-ST03-N21,Centric diatoms < 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,185.242351677032,1976,0,4.31,8.09,,,,PIRATA2023,3,21
+PI-ST03-N21,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,659,0,7.08,15.44,,,,PIRATA2023,3,21
+PI-ST03-N21,Chaetoceros decipiens,diatoms,Prism on elliptic base,3.14128*a*b*c/4,8820.94630206,20,15,26.21,28.57,,,,PIRATA2023,3,21
+PI-ST03-N21,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,659,0,26.31,21.52,,,,PIRATA2023,3,21
+PI-ST03-N21,Cylindrotheca closterium,diatoms,Cylinder,3.14128*(a^2)/4*b,81.2709914532534,659,0,23.82,2.67,,,,PIRATA2023,3,21
+PI-ST03-N21,Dinophysis cf. ovum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6951.78405859008,20,19.2,33.06,28.69,,,,PIRATA2023,3,21
+PI-ST03-N21,Gonyaulax cf. rotundata,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,19353.7753070921,20,0,36.81,31.69,,,,PIRATA2023,3,21
+PI-ST03-N21,Gyrodinium cf. fusiforme,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7847.66472343716,60,19.5,29,19,,,,PIRATA2023,3,21
+PI-ST03-N21,Haslea sp.,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,18666.3058578308,140,0,60.085,11.305,,,,PIRATA2023,3,21
+PI-ST03-N21,Hemiaulus sp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,9978.99425711225,20,12,90.34,21.33,,,,PIRATA2023,3,21
+PI-ST03-N21,Karenia spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3541.90196577291,40,15,11.86,22.02,,,,PIRATA2023,3,21
+PI-ST03-N21,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,42817,0,7.84,6.04,,,,PIRATA2023,3,21
+PI-ST03-N21,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,1317,0,18.18,13.51,,,,PIRATA2023,3,21
+PI-ST03-N21,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,659,0,43.185,25.58,,,,PIRATA2023,3,21
+PI-ST03-N21,Nitzschia longissima,diatoms,Parallelepiped 1/2,a*b*c/2,307.4203,160,2.5,49.95,3.545,,,,PIRATA2023,3,21
+PI-ST03-N21,Oscillatoria sp. (colony),cyanobacteria,Cylinder,3.14128*(a^2)/4*b,5599.2044510377,100,0,242.78,5.39,,,,PIRATA2023,3,21
+PI-ST03-N21,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,60,10.4,3.18,6.36,,,,PIRATA2023,3,21
+PI-ST03-N21,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,1317,4,30.07,5.27,,,,PIRATA2023,3,21
+PI-ST03-N21,Proboscia alata,diatoms,Cylinder,3.14128*(a^2)/4*b,3878.944328275,1317,0,370.75,3.65,,,,PIRATA2023,3,21
+PI-ST03-N21,Prorocentrum spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1546.04391721244,659,8,19.96,10.41,,,,PIRATA2023,3,21
+PI-ST04-N12,Heterocapsa sp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,262.416871660533,329,0,11.9,6.49,,,,PIRATA2023,4,11
+PI-ST04-N12,Mesodinium rubrum,oligotrichs,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,3256.86838595264,329,0,13.94,10.94,,,,PIRATA2023,4,11
+PI-ST04-N24,Eucampia cornuta,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,19322.8343488135,60,10,95.78,19.63,,,,PIRATA2023,4,21
+PI-ST04-N24,Haslea wawrickae,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9401.2602280576,20,0,427.71,3.85,,,,PIRATA2023,4,21
+PI-ST04-N24,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,20,5.39,10.27,6.55,,,,PIRATA2023,4,21
+PI-ST04-N24,Rhizosolenia cf. imbricata,diatoms,Cylinder,3.14128*(a^2)/4*b,51777.7054398075,40,0,428.87,8.81,,,,PIRATA2023,4,21
+PI-ST05-N08,Asterodinium gracile,dinoflagellates,(Rotational Ellipsoid (3 axes))+(cilinder)+(cilinder*4),(3.14128/6*a*b*c)+(3.14128*(d^2)/4*e)+((3.14128*(f^2)/4*g)*4),3730.33565235934,20,8.5,20.78,26.27,,,,PIRATA2023,5,7
+PI-ST05-N14,Chaetoceros pendulus,diatoms,Prism on elliptic base,3.14128*a*b*c/4,365.7413978832,329,6,12.13,10.48,,,,PIRATA2023,5,13
+PI-ST05-N14,Climacodinium sp.,diatoms,Cylinder,3.14128*(a^2)/4*b,83748.6276644527,20,0,32.23,70.45,,,,PIRATA2023,5,13
+PI-ST12-N10,Chaetoceros pendulus,diatoms,Prism on elliptic base,3.14128*a*b*c/4,365.7413978832,329,4.3,8.79,5.69,,,,PIRATA2023,12,9
+PI-ST12-N10,Chaetoceros spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,469.275016428445,40,8.75,5.715,18.84,,,,PIRATA2023,12,9
+PI-ST12-N10,Centric diatoms < 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,185.242351677032,329,0,3.18,8.92,,,,PIRATA2023,12,9
+PI-ST12-N10,Chaetoceros affinis,diatoms,Prism on elliptic base,3.14128*a*b*c/4,1048.937277782,60,5.5,18.73,9.96,,,,PIRATA2023,12,9
+PI-ST12-N10,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,329,9,88.85,13.74,,,,PIRATA2023,12,9
+PI-ST12-N10,Protoperidinium spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,291.53925499128,40,0,5,6.3,,,,PIRATA2023,12,9
+PI-ST12-N10,Roperia tesselata,diatoms,Cylinder,3.14128*(a^2)/4*b,77325.43906392,20,0,15,81.02,,,,PIRATA2023,12,9
+PI-ST12-N10,Corethron hystrix,diatoms,Cylinder,3.14128*(a^2)/4*b,5447.94529010711,329,0,55.44,11.38,,,,PIRATA2023,12,9
+PI-ST12-N10,Coscinodiscus asteromphalus,diatoms,Cylinder,3.14128*(a^2)/4*b,477436.817049608,20,0,22,124.13,,,,PIRATA2023,12,9
+PI-ST12-N10,Cymatosira lorenziana,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,734.99239634364,60,0,19.83,6.87,,,,PIRATA2023,12,9
+PI-ST12-N10,Dactyliosolen phuketensis,diatoms,Cylinder,3.14128*(a^2)/4*b,5372.60415868302,100,0,117.47,9.79,,,,PIRATA2023,12,9
+PI-ST12-N10,Helicosphaera wallichii,coccolithophores,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2622.4035796731,329,0,18.18,14.39,,,,PIRATA2023,12,9
+PI-ST12-N10,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,28984,0,12.94,6.48,,,,PIRATA2023,12,9
+PI-ST12-N10,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,659,0,16.83,8.98,,,,PIRATA2023,12,9
+PI-ST12-N10,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,80,0,36.1,28.85,,,,PIRATA2023,12,9
+PI-ST12-N10,Nitzschia spp.,diatoms,Parallelepiped 1/2,a*b*c/2,2853.121725,100,3.55,44.75,4.84,,,,PIRATA2023,12,9
+PI-ST12-N10,Oxytoxum spp.,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1074.45505051498,329,14.6,13.67,12.19,,,,PIRATA2023,12,9
+PI-ST12-N10,Thalassionema cf. bacillare,diatoms,Parallelepiped,a*b*c,1262.47335,3294,2.9,183.85,2.9,,,,PIRATA2023,12,9
+PI-ST12-N10,Spatangidium arachne,diatoms,Cylinder,3.14128*(a^2)/4*b,38757.73775472,20,0,19.9,49.8,,,,PIRATA2023,12,9
+PI-ST12-N16,Octactis octonaria var. pulchra,flagellates,Sphere,(3.14128/6)*a^3,3807.20141432735,20,0,0,19.43,,,,PIRATA2023,12,15
+PI-ST12-N16,Ornithocercus spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,60551.298201856,20,33,54.32,64.52,,,,PIRATA2023,12,15
+PI-ST12-N16,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,380,0,39.85,17.74,,,,PIRATA2023,12,15
+PI-ST12-N16,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,659,9.94,4.84,9.1,,,,PIRATA2023,12,15
+PI-ST12-N16,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,2635,7.68,5.38,3.48,,,,PIRATA2023,12,15
+PI-ST12-N16,Pennate diatoms < 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,54.71416,1976,3,9.43,2.27,,,,PIRATA2023,12,15
+PI-ST12-N16,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,4611,3.9,27.835,4.545,,,,PIRATA2023,12,15
+PI-ST12-N16,Planktoniella sol,diatoms,Cylinder,3.14128*(a^2)/4*b,10475.6605103008,60,0,12.3,28.32,,,,PIRATA2023,12,15
+PI-ST12-N16,Podolampas spinifera,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,10807.7205536709,20,0,57.73,20.84,,,,PIRATA2023,12,15
+PI-ST12-N16,Prorocentrum shikokuense,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1242.84996989247,1317,8.8,18.46,10.3,,,,PIRATA2023,12,15
+PI-ST12-N16,Pseudo-nitzschia fraudulenta,diatoms,Parallelepiped 1/2,a*b*c/2,274.364,160,3.2,57.755,4.46,,,,PIRATA2023,12,15
+PI-ST12-N16,Syracosphaera pulchra,coccolithophores,Cone,3.14128*a^2*b/12,1078.5370785189,659,0,14.7,13.8,,,,PIRATA2023,12,15
+PI-ST12-N16,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,3952,0,7.89,8.28,,,,PIRATA2023,12,15
+PI-ST12-N16,Thecate dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4460.2471739144,1317,0,20.57,16.07,,,,PIRATA2023,12,15
+PI-ST12-N16,Oscillatoria sp. (colony),cyanobacteria,Cylinder,3.14128*(a^2)/4*b,5599.2044510377,40,0,141.65,4.79,,,,PIRATA2023,12,15
+PI-ST12-N16,Oxytoxum caudatum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),145.971354057616,1976,7.68,5.38,3.48,,,,PIRATA2023,12,15
+PI-ST12-N16,Bacteriastrum spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,823.3137816,40,7,12,17.62,,,,PIRATA2023,12,15
+PI-ST12-N16,Centric diatoms < 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,185.242351677032,659,0,4,9,,,,PIRATA2023,12,15
+PI-ST12-N16,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,3294,0,5.11,14.75,,,,PIRATA2023,12,15
+PI-ST12-N16,Chaetoceros atlanticus,diatoms,Prism on elliptic base,3.14128*a*b*c/4,562.9644952,20,7.3,10,9.82,,,,PIRATA2023,12,15
+PI-ST12-N16,Corythodinium constrictum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),9881.17932403863,20,29.9,16.49,24.71,,,,PIRATA2023,12,15
+PI-ST12-N16,Corythodinium curvicaudatum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),2764.65075927985,60,17.54,16.3,15.57,,,,PIRATA2023,12,15
+PI-ST12-N16,Corythodinium reticulatum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),6292.47214045797,20,22.73,10.84,19.09,,,,PIRATA2023,12,15
+PI-ST12-N16,Lessardia elongata,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),736.303820143113,1317,7.17,11,7,,,,PIRATA2023,12,15
+PI-ST12-N16,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,160728,0,11.54,5.07,,,,PIRATA2023,12,15
+PI-ST12-N16,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,28984,0,9.745,5.015,,,,PIRATA2023,12,15
+PI-ST12-N16,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,410384,0,0,5.56,,,,PIRATA2023,12,15
+PI-ST12-N16,Umbilicosphaera sibogae,coccolithophores,Sphere,(3.14128/6)*a^3,2762.09256319353,100,0,0,17.17,,,,PIRATA2023,12,15
+PI-ST20-N08,Chaetoceros spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,469.275016428445,165,5,8.25,6.14,,,,PIRATA2023,20,7
+PI-ST20-N08,Dictyocha fibula,flagellates,Sphere,(3.14128/6)*a^3,1668.05797415777,20,0,0,19.42,,,,PIRATA2023,20,7
+PI-ST20-N08,Leptocylindrus danicus,diatoms,Cylinder,3.14128*(a^2)/4*b,2462.88746,165,0,37.25,6.335,,,,PIRATA2023,20,7
+PI-ST20-N08,Coscinodiscus spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,97709.977974396,40,0,15,30,,,,PIRATA2023,20,7
+PI-ST20-N13,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,329,12,117.22,24.45,,,,PIRATA2023,20,12
+PI-ST20-N13,Karenia cf. papilionacea,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,765.0430376,20,5,13.4,21.81,,,,PIRATA2023,20,12
+PI-ST20-N13,Leucocryptos marina,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,642.248851131227,329,0,20.53,7.73,,,,PIRATA2023,20,12
+PI-ST20-N13,Emiliania huxleyi,coccolithophores,Sphere,(3.14128/6)*a^3,244.443167781596,6917,0,0,11.31,,,,PIRATA2023,20,12
+PI-ST20-N13,Gyrodinium spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,3171.28177157808,329,0,39.01,11.95,,,,PIRATA2023,20,12
+PI-ST20-N13,Helicosphaera carterii,coccolithophores,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9013.20832002783,1976,0,31.65,25.965,,,,PIRATA2023,20,12
+PI-ST20-N13,Thalassiosira spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,3957.99598349409,659,0,10.645,23.93,,,,PIRATA2023,20,12
+PI-ST20-N13,Tontonia spp.,oligotrichs,Cone,3.14128*a^2*b/12,14947.5839701721,20,0,66.65,29.27,,,,PIRATA2023,20,12
+PI-ST20-N13,Tripos lineatus,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),12215.7716064766,20,17.78,32.66,1.4,,,,PIRATA2023,20,12
+PI-ST20-N13,Prorocentrum spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1546.04391721244,329,10,22.07,15.37,,,,PIRATA2023,20,12
+PI-ST20-N13,Undetermined Calciodinelloideae,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2384.40672991805,988,0,36.12,6.8,,,,PIRATA2023,20,12
+PI-ST20-N24,Thalassiosira spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,3957.99598349409,20,0,15.11,23.6,,,,PIRATA2023,20,21
+PI-ST20-N24,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,165,8,27.096,10.93,,,,PIRATA2023,20,21
+PI-ST20-N24,Tripos teres,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),14784.4179301971,40,36.96,43.2,2.28,,,,PIRATA2023,20,21
+PI-ST20-N24,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,165,0,36.14,22.75,,,,PIRATA2023,20,21
+PI-ST20-N24,Corethron hystrix,diatoms,Cylinder,3.14128*(a^2)/4*b,5447.94529010711,165,0,30.704,12.19,,,,PIRATA2023,20,21
+PI-ST20-N24,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,165,0,44.77,26.69,,,,PIRATA2023,20,21
+PI-ST20-N24,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,165,1.48,9.023,5.22,,,,PIRATA2023,20,21
+PI-ST20-N24,Podolampas spinifera,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,10807.7205536709,40,0,108.711,14.83,,,,PIRATA2023,20,21
+PI-ST20-N24,Rhizosolenia cf. imbricata,diatoms,Cylinder,3.14128*(a^2)/4*b,51777.7054398075,60,0,359.925,14.445,,,,PIRATA2023,20,21
+PI-ST28-N12,Nanoneis hasleae,diatoms,Parallelepiped,a*b*c,93.2846514285714,329,1.4,22.7,1.27,,,,PIRATA2023,28,11
+PI-ST28-N12,Nitzschia spp.,diatoms,Parallelepiped 1/2,a*b*c/2,2853.121725,40,3.9,44.79,4.58,,,,PIRATA2023,28,11
+PI-ST28-N12,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,40,0,11.235,18.145,,,,PIRATA2023,28,11
+PI-ST28-N12,Centrodinium pavillardii,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,14540.38670616,20,15,53.22,34.79,,,,PIRATA2023,28,11
+PI-ST28-N12,Chaetoceros danicus,diatoms,Prism on elliptic base,3.14128*a*b*c/4,542.269512199467,80,4.55,12.44,5.18,,,,PIRATA2023,28,11
+PI-ST28-N12,Ciliates (spheric),oligotrichs,Sphere,(3.14128/6)*a^3,3874.76661655818,165,0,0,24.82,,,,PIRATA2023,28,11
+PI-ST28-N12,Dictyocha fibula,flagellates,Sphere,(3.14128/6)*a^3,1668.05797415777,165,0,0,15.34,,,,PIRATA2023,28,11
+PI-ST28-N12,Dinophysis cf. ovum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6951.78405859008,40,13,19.19,17.06,,,,PIRATA2023,28,11
+PI-ST28-N12,Helicosphaera wallichii,coccolithophores,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2622.4035796731,20,0,32.97,16.12,,,,PIRATA2023,28,11
+PI-ST28-N12,Karenia spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3541.90196577291,20,10,8.47,25,,,,PIRATA2023,28,11
+PI-ST28-N12,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,15974,0,10.36,4.97,,,,PIRATA2023,28,11
+PI-ST28-N12,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,1482,0,21.44,10.6,,,,PIRATA2023,28,11
+PI-ST28-N12,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,165,0,31.99,15.42,,,,PIRATA2023,28,11
+PI-ST28-N12,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,140,8.45,26.145,12.11,,,,PIRATA2023,28,11
+PI-ST28-N12,Umbellosphaera irregularis,coccolithophores,Sphere,(3.14128/6)*a^3,711.625594236054,494,0,0,10.97,,,,PIRATA2023,28,11
+PI-ST28-N12,Undetermined coccolithophores,coccolithophores,Sphere,(3.14128/6)*a^3,336.434841742342,823,0,0,10.275,,,,PIRATA2023,28,11
+PI-ST28-N12,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,2635,0,7.335,3.9,,,,PIRATA2023,28,11
+PI-ST28-N12,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,494,13.06,4.23,8.71,,,,PIRATA2023,28,11
+PI-ST28-N12,Oxytoxum spp.,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1074.45505051498,20,11.87,5.86,9.17,,,,PIRATA2023,28,11
+PI-ST28-N12,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,988,7.07,1.81,1.46,,,,PIRATA2023,28,11
+PI-ST28-N12,Prorocentrum shikokuense,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1242.84996989247,165,7,13.01,8.25,,,,PIRATA2023,28,11
+PI-ST28-N12,Pseudo-nitzschia spp.,diatoms,Parallelepiped 1/2,a*b*c/2,175.85560625,329,1.3,18.29,1.05,,,,PIRATA2023,28,11
+PI-ST28-N12,Strombidium coronatum,oligotrichs,Cone,3.14128*a^2*b/12,1766.32489050925,20,0,35.38,13.81,,,,PIRATA2023,28,11
+PI-ST28-N12,Syracosphaera pulchra,coccolithophores,Cone,3.14128*a^2*b/12,1078.5370785189,20,0,21.89,18.27,,,,PIRATA2023,28,11
+PI-ST28-N12,Tetratolithoides quadrilaminata,coccolithophores,Sphere,(3.14128/6)*a^3,2970.46010215104,165,0,0,17.12,,,,PIRATA2023,28,11
+PI-ST28-N12,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,40,0,14.57,11.9,,,,PIRATA2023,28,11
+PI-ST28-N12,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,46275,0,0,2.76,,,,PIRATA2023,28,11
+PI-ST28-N14,Oxytoxum caudatum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),145.971354057616,659,1.18,19.7,4.77,,,,PIRATA2023,28,14
+PI-ST28-N14,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,329,7.04,14.16,9.99,,,,PIRATA2023,28,14
+PI-ST28-N14,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,20,1.525,9.62,3.16,,,,PIRATA2023,28,14
+PI-ST28-N14,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,329,10,28.85,12.96,,,,PIRATA2023,28,14
+PI-ST28-N14,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,40,10.5,55.77,7.905,,,,PIRATA2023,28,14
+PI-ST28-N14,Protoperidinium spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,291.53925499128,20,0,10.98,9.13,,,,PIRATA2023,28,14
+PI-ST28-N14,Pterosperma spp.,flagellates,Sphere,(3.14128/6)*a^3,2225.87331264,329,0,0,16.2,,,,PIRATA2023,28,14
+PI-ST28-N14,Pennate diatoms < 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,54.71416,988,4,7.48,1.82,,,,PIRATA2023,28,14
+PI-ST28-N14,Tetratolithoides quadrilaminata,coccolithophores,Sphere,(3.14128/6)*a^3,2970.46010215104,329,0,0,7.3,,,,PIRATA2023,28,14
+PI-ST28-N8,"Pseudo-nitzschia galaxiae ""small morphotype""",diatoms,Parallelepiped 1/2,a*b*c/2,16.2114,659,2,13.18,1.23,,,,PIRATA2023,28,7
+PI-ST28-N8,Tetratolithoides quadrilaminata,coccolithophores,Sphere,(3.14128/6)*a^3,2970.46010215104,660,0,0,17.17,,,,PIRATA2023,28,7
+PI-ST28-N8,Thalassiosira spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,3957.99598349409,60,0,11,17.58,,,,PIRATA2023,28,7
+PI-ST28-N8,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,1647,0,19.23,8.35,,,,PIRATA2023,28,7
+PI-ST28-N8,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,7905,0,13.61,6.98,,,,PIRATA2023,28,7
+PI-ST28-N8,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,329,8,38.82,11.39,,,,PIRATA2023,28,7
+PI-ST30-N06,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,494,0,10.3,4.9,,,,PIRATA2023,30,5
+PI-ST30-N06,Undetermined Cryptophyceae > 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,402.117851685653,165,0,15.63,7.22,,,,PIRATA2023,30,5
+PI-ST30-N06,Blepharocysta spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,26962.0447818847,20,0,37.5,36.21,,,,PIRATA2023,30,5
+PI-ST30-N06,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,80,0,13,27.58,,,,PIRATA2023,30,5
+PI-ST30-N06,Dactyliosolen mediterraneus,diatoms,Cylinder,3.14128*(a^2)/4*b,2742.55210612255,20,0,46.26,4.91,,,,PIRATA2023,30,5
+PI-ST30-N06,Karenia spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3541.90196577291,20,6,16.42,14.25,,,,PIRATA2023,30,5
+PI-ST30-N06,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,4611,0,11.12,6.24,,,,PIRATA2023,30,5
+PI-ST30-N06,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,40,0,38.26,15.32,,,,PIRATA2023,30,5
+PI-ST30-N06,Nitzschia spp.,diatoms,Parallelepiped 1/2,a*b*c/2,2853.121725,120,3.5,45.955,4.32,,,,PIRATA2023,30,5
+PI-ST30-N06,Oxytoxum caudatum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),145.971354057616,60,6.14,4.29,1.75,,,,PIRATA2023,30,5
+PI-ST30-N06,Solenicola setigera,flagellates,Sphere,(3.14128/6)*a^3,166.724356619417,140,0,0,4.53,,,,PIRATA2023,30,5
+PI-ST30-N06,Thecate dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4460.2471739144,40,0,34.46,26.09,,,,PIRATA2023,30,5
+PI-ST30-N06,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,9387,0,0,3.12,,,,PIRATA2023,30,5
+PI-ST30-N09,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,108030,0,0,3.42,,,,PIRATA2023,30,8
+PI-ST30-N09,Helicosphaera wallichii,coccolithophores,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2622.4035796731,20,0,19.79,15.91,,,,PIRATA2023,30,8
+PI-ST30-N09,Hemidiscus sp.,diatoms,1/2 Cylinder,3.14128*(a^2)/8*b,20099.564521533,20,0,27.62,43.05,,,,PIRATA2023,30,8
+PI-ST30-N09,Blepharocysta spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,26962.0447818847,20,0,38.2,37.13,,,,PIRATA2023,30,8
+PI-ST30-N09,Calcidiscus leptoporus,coccolithophores,Sphere,(3.14128/6)*a^3,1110.87394789667,40,0,0,12.85,,,,PIRATA2023,30,8
+PI-ST30-N09,Centric diatoms > 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,4170.90219674602,120,0,12.6,24.515,,,,PIRATA2023,30,8
+PI-ST30-N09,Chaetoceros diversus,diatoms,Prism on elliptic base,3.14128*a*b*c/4,119.824832388,60,3,19.79,2.57,,,,PIRATA2023,30,8
+PI-ST30-N09,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,240,0,33.9,19.99,,,,PIRATA2023,30,8
+PI-ST30-N09,Coscinodiscus 60-70 um,diatoms,Cylinder,3.14128*(a^2)/4*b,83127.10365,20,0,20,72.75,,,,PIRATA2023,30,8
+PI-ST30-N09,Dictyocha fibula,flagellates,Sphere,(3.14128/6)*a^3,1668.05797415777,340,0,0,18.26,,,,PIRATA2023,30,8
+PI-ST30-N09,Emiliania huxleyi,coccolithophores,Sphere,(3.14128/6)*a^3,244.443167781596,1317,0,0,5.22,,,,PIRATA2023,30,8
+PI-ST30-N09,Guinardia flaccida,diatoms,Cylinder,3.14128*(a^2)/4*b,15715.4510077594,40,0,64.02,17.68,,,,PIRATA2023,30,8
+PI-ST30-N09,Haslea sp.,diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,18666.3058578308,440,0,64.97,5.54,,,,PIRATA2023,30,8
+PI-ST30-N09,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,20,9.2,4.04,8.41,,,,PIRATA2023,30,8
+PI-ST30-N09,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,659,6.11,2.17,2.39,,,,PIRATA2023,30,8
+PI-ST30-N09,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,35571,0,7.67,4.6,,,,PIRATA2023,30,8
+PI-ST30-N09,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,20,0,19.7,15.75,,,,PIRATA2023,30,8
+PI-ST30-N09,Pleurosigma spp.,diatoms,Parallelepiped 1/2,a*b*c/2,54577.644,40,15,198.88,36.59,,,,PIRATA2023,30,8
+PI-ST30-N09,Pronoctiluca pelagica,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2914.25028155448,100,0,24.28,12.33,,,,PIRATA2023,30,8
+PI-ST30-N09,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,1976,2.3,15.36,4.42,,,,PIRATA2023,30,8
+PI-ST30-N09,Planktoniella sol,diatoms,Cylinder,3.14128*(a^2)/4*b,10475.6605103008,20,0,12,26.23,,,,PIRATA2023,30,8
+PI-ST30-N09,Umbilicosphaera sibogae,coccolithophores,Sphere,(3.14128/6)*a^3,2762.09256319353,20,0,0,17,,,,PIRATA2023,30,8
+PI-ST30-N09,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,659,0,8.1,4.69,,,,PIRATA2023,30,8
+PI-ST30-N09,Thecate dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4460.2471739144,20,0,20.21,16.24,,,,PIRATA2023,30,8
+PI-ST30-N24,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,46769,0,11.1,7.51,,,,PIRATA2023,30,24
+PI-ST30-N24,Emiliania huxleyi,coccolithophores,Sphere,(3.14128/6)*a^3,244.443167781596,4611,0,0,7.74,,,,PIRATA2023,30,24
+PI-ST30-N24,Syracosphaera spp.,coccolithophores,Cone,3.14128*a^2*b/12,950.681167573333,659,0,12.49,12.2,,,,PIRATA2023,30,24
+PI-ST30-N24,Thalassionema nitzschioides,diatoms,Parallelepiped,a*b*c,1271.2192,20,2,172.72,3.68,,,,PIRATA2023,30,24
+PI-ST30-N24,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,60,8.86,3.54,5.61,,,,PIRATA2023,30,24
+PI-ST30-N24,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,60,4,76.59,7.01,,,,PIRATA2023,30,24
+PI-ST30-N24,Tripos teres,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),14784.4179301971,20,30.05,68.43,2.63,,,,PIRATA2023,30,24
+PI-ST30-N24,Tripos extensus,dinoflagellates,2 cylinders + 2 truncated cones,(3.14128*a^2/4*b)+(3.14128/12*d*(c^2+e^2+c*e))+(3.14128/12*g*(f^2+e^2+f*e))+(3.14128/4*h^2*i),68671.173860997,20,5.44,261.78,5.44,,,,PIRATA2023,30,24
+PI-ST30-N24,Tripos furca,dinoflagellates,(Cone+cone+cone)-30%,((3.14128*a^2*b/12)+(3.14128*c^2*d/12)+(3.14128*c^2*e/12))*0.7,171507.539089099,20,13.57,107.74,26.43,,,,PIRATA2023,30,24
+PI-ST53-N13,Dictyocha fibula,flagellates,Sphere,(3.14128/6)*a^3,1668.05797415777,40,0,0,16.55,,,,PIRATA2023,53,12
+PI-ST53-N13,Corethron hystrix,diatoms,Cylinder,3.14128*(a^2)/4*b,5447.94529010711,100,0,35.795,14.515,,,,PIRATA2023,53,12
+PI-ST53-N13,Centric diatoms < 10 µm,diatoms,Cylinder,3.14128*(a^2)/4*b,185.242351677032,659,0,2,4.74,,,,PIRATA2023,53,12
+PI-ST53-N13,Chaetoceros spp.,diatoms,Prism on elliptic base,3.14128*a*b*c/4,469.275016428445,40,5.65,13.73,6.35,,,,PIRATA2023,53,12
+PI-ST53-N13,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,120,0,21.7,11.52,,,,PIRATA2023,53,12
+PI-ST53-N13,Ciliates (spheric),oligotrichs,Sphere,(3.14128/6)*a^3,3874.76661655818,300,0,0,32.6,,,,PIRATA2023,53,12
+PI-ST53-N13,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,659,6.41,2.19,1,,,,PIRATA2023,53,12
+PI-ST53-N13,Pennata >100um,diatoms,Parallelepiped 1/2,a*b*c/2,179.96375,40,5.25,558.755,5.335,,,,PIRATA2023,53,12
+PI-ST53-N13,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,659,1.5,39.32,1.35,,,,PIRATA2023,53,12
+PI-ST53-N13,Dinophysis cf. ovum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6951.78405859008,20,17,25.9,26.96,,,,PIRATA2023,53,12
+PI-ST53-N13,Helicosphaera wallichii,coccolithophores,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2622.4035796731,20,0,16.6,12.74,,,,PIRATA2023,53,12
+PI-ST53-N13,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,52698,0,11.75,8.69,,,,PIRATA2023,53,12
+PI-ST53-N13,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,3294,0,20.53,14.65,,,,PIRATA2023,53,12
+PI-ST53-N13,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,120,0,38.62,21.76,,,,PIRATA2023,53,12
+PI-ST53-N13,Octactis octonaria var. pulchra,flagellates,Sphere,(3.14128/6)*a^3,3807.20141432735,20,0,0,26.04,,,,PIRATA2023,53,12
+PI-ST53-N13,Oscillatoria sp. (colony),cyanobacteria,Cylinder,3.14128*(a^2)/4*b,5599.2044510377,20,0,42.87,4.07,,,,PIRATA2023,53,12
+PI-ST53-N13,Oxytoxum curvatum,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,3483.34070520403,20,0,40.83,12.06,,,,PIRATA2023,53,12
+PI-ST53-N13,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,60,13.46,3.98,9.84,,,,PIRATA2023,53,12
+PI-ST53-N13,Oxytoxum scolopax,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1348.882704246,40,13.185,6.525,7.87,,,,PIRATA2023,53,12
+PI-ST53-N13,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,113300,0,0,4.545,,,,PIRATA2023,53,12
+PI-ST53-N13,Prorocentrum scutellum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8407.93160519609,40,14.8,36.59,27.405,,,,PIRATA2023,53,12
+PI-ST53-N13,Pseudo-nitzschia spp.,diatoms,Parallelepiped 1/2,a*b*c/2,175.85560625,120,2.5,91.51,2.36,,,,PIRATA2023,53,12
+PI-ST53-N13,Polykrikos spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9385.99446168576,20,0,45.18,19.92,,,,PIRATA2023,53,12
+PI-ST53-N13,Prorocentrum gracile,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6768.75642862934,20,15,63.27,25.32,,,,PIRATA2023,53,12
+PI-ST53-N13,Thalassiosira spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,3957.99598349409,1976,0,12.305,18.71,,,,PIRATA2023,53,12
+PI-ST53-N13,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,659,0,11.37,7.08,,,,PIRATA2023,53,12
+PI-ST53-N13,Tetratolithoides quadrilaminata,coccolithophores,Sphere,(3.14128/6)*a^3,2970.46010215104,659,0,0,19.095,,,,PIRATA2023,53,12
+PI-ST53-N13,Thalassionema cf. bacillare,diatoms,Parallelepiped,a*b*c,1262.47335,20,2.1,46.55,2.03,,,,PIRATA2023,53,12
+PI-ST53-N13,Undetermined coccolithophores,coccolithophores,Sphere,(3.14128/6)*a^3,336.434841742342,5270,0,0,5.02,,,,PIRATA2023,53,12
+PI-ST53-N13,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,10540,0,8.17,3.6,,,,PIRATA2023,53,12
+PI-ST53-N24,Ciliates (spheric),oligotrichs,Sphere,(3.14128/6)*a^3,3874.76661655818,659,0,0,18.36,,,,PIRATA2023,53,21
+PI-ST53-N24,Coscinodiscus asteromphalus,diatoms,Cylinder,3.14128*(a^2)/4*b,477436.817049608,165,0,30,170.97,,,,PIRATA2023,53,21
+PI-ST53-N24,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,165,0,31.79,16.22,,,,PIRATA2023,53,21
+PI-ST53-N24,Tripos pentagonus,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),30067.8794571814,40,46.27,61.9,4.4,,,,PIRATA2023,53,21
+PI-ST53-N24,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,6040,0,0,3.595,,,,PIRATA2023,53,21
+PI-ST53-N24,Dinophysis cf. ovum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6951.78405859008,20,13,31.27,29.8,,,,PIRATA2023,53,21
+PI-ST53-N24,Gonyaulax spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,12591.6464761344,165,0,32.7,27.12,,,,PIRATA2023,53,21
+PI-ST53-N24,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,13833,0,9.765,6.805,,,,PIRATA2023,53,21
+PI-ST53-N24,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,988,0,21.63,20.38,,,,PIRATA2023,53,21
+PI-ST53-N24,Naked dinoflagellates > 30 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9695.53657013022,40,0,35.86,18.74,,,,PIRATA2023,53,21
+PI-ST53-N24,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,80,14.62,4.53,11.24,,,,PIRATA2023,53,21
+PI-ST53-N24,Oxytoxum variabile,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),121.3014014563,329,8.06,2,2.21,,,,PIRATA2023,53,21
+PI-ST53-N24,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,494,3.5,22.42,4.66,,,,PIRATA2023,53,21
+PI-ST53-N24,Podolampas palmipes,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14306.7021412712,20,0,43.96,27.63,,,,PIRATA2023,53,21
+PI-ST53-N24,Podolampas spinifera,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,10807.7205536709,20,0,75.48,13.985,,,,PIRATA2023,53,21
+PI-ST53-N24,Thecate dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4460.2471739144,60,0,24.125,14.93,,,,PIRATA2023,53,21
+PI-ST57-N10,Amphisolenia globigera,dinoflagellates,Cone,3.14128*a^2*b/12,7560.60048534581,329,0,145.73,14.078,,,,PIRATA2023,57,9
+PI-ST57-N10,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,329,0,28.51,13.45,,,,PIRATA2023,57,9
+PI-ST57-N10,Ciliates (spheric),oligotrichs,Sphere,(3.14128/6)*a^3,3874.76661655818,659,0,0,9.68,,,,PIRATA2023,57,9
+PI-ST57-N10,Dactyliosolen mediterraneus,diatoms,Cylinder,3.14128*(a^2)/4*b,2742.55210612255,1317,0,56.69,6.03,,,,PIRATA2023,57,9
+PI-ST57-N10,Emiliania huxleyi,coccolithophores,Sphere,(3.14128/6)*a^3,244.443167781596,988,0,0,7.215,,,,PIRATA2023,57,9
+PI-ST57-N10,Helicosphaera carterii,coccolithophores,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9013.20832002783,329,0,25.9,18.34,,,,PIRATA2023,57,9
+PI-ST57-N10,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,15151,0,12.155,5.71,,,,PIRATA2023,57,9
+PI-ST57-N10,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,1317,0,29.23,6.41,,,,PIRATA2023,57,9
+PI-ST57-N10,Octactis octonaria var. pulchra,flagellates,Sphere,(3.14128/6)*a^3,3807.20141432735,40,0,0,12.26,,,,PIRATA2023,57,9
+PI-ST57-N10,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,988,4.5,38.44,2.26,,,,PIRATA2023,57,9
+PI-ST57-N10,Pyramimonas spp.,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,90.1748372003048,659,0,5.2,5.01,,,,PIRATA2023,57,9
+PI-ST57-N10,Thalassiosira spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,3957.99598349409,659,0,8.09,17.79,,,,PIRATA2023,57,9
+PI-ST57-N10,Torodinium robustum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,2911.8972270889,659,7.6,28.195,8.995,,,,PIRATA2023,57,9
+PI-ST57-N10,Undetermined Cryptophyceae < 10 µm,flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,88.6942425082521,2635,0,7.86,3.38,,,,PIRATA2023,57,9
+PI-ST57-N10,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,87939,0,0,3.62,,,,PIRATA2023,57,9
+PI-ST57-N14,Algirosphaera robusta,coccolithophores,Sphere,(3.14128/6)*a^3,547.461427636667,2635,0,0,10.15,,,,PIRATA2023,57,13
+PI-ST57-N14,Azadinium sp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,191.434838666667,1317,5,10.3,7.1,,,,PIRATA2023,57,13
+PI-ST57-N14,Ciliates (conic),oligotrichs,Cone,3.14128*a^2*b/12,3503.47740809556,1317,0,28.99,21.56,,,,PIRATA2023,57,13
+PI-ST57-N14,Coscinodiscus spp.,diatoms,Cylinder,3.14128*(a^2)/4*b,97709.977974396,240,0,30,88.64,,,,PIRATA2023,57,13
+PI-ST57-N14,Dinophysis spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1079.47029687467,1317,8,16.66,15.47,,,,PIRATA2023,57,13
+PI-ST57-N14,Gyrodinium spp.,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,3171.28177157808,1317,0,44.84,12.665,,,,PIRATA2023,57,13
+PI-ST57-N14,Karenia spp.,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3541.90196577291,120,8,13.06,12.14,,,,PIRATA2023,57,13
+PI-ST57-N14,Lessardia elongata,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),736.303820143113,360,12,15,12,,,,PIRATA2023,57,13
+PI-ST57-N14,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,102761,0,14.19,7.47,,,,PIRATA2023,57,13
+PI-ST57-N14,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,6587,0,22.205,12.38,,,,PIRATA2023,57,13
+PI-ST57-N14,Oxytoxum caudatum,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),145.971354057616,1317,1.64,16.25,3.6,,,,PIRATA2023,57,13
+PI-ST57-N14,Oxytoxum mediterraneum/laticeps,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),520.075453254753,80,2.52,5.2,4.76,,,,PIRATA2023,57,13
+PI-ST57-N14,Oxytoxum scolopax,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1348.882704246,40,1.79,27.3,2.97,,,,PIRATA2023,57,13
+PI-ST57-N14,Oxytoxum spp.,dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1074.45505051498,40,7,35,10,,,,PIRATA2023,57,13
+PI-ST57-N14,Prorocentrum triestinum,dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,973.612511573334,15809,8,23.72,9.8,,,,PIRATA2023,57,13
+PI-ST57-N14,Tripos lineatus,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),12215.7716064766,20,26.06,27.83,2.05,,,,PIRATA2023,57,13
+PI-ST57-N14,Undetermined phytoflagellates < 10 µm,flagellates,Sphere,(3.14128/6)*a^3,37.9645468529157,500629,0,0,3.54,,,,PIRATA2023,57,13
+PI-ST57-N24,Ciliates (spheric),oligotrichs,Sphere,(3.14128/6)*a^3,3874.76661655818,1317,0,0,12.955,,,,PIRATA2023,57,24
+PI-ST57-N24,Mesodinium rubrum,oligotrichs,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,3256.86838595264,329,0,22.5,18.5,,,,PIRATA2023,57,24
+PI-ST57-N24,Naked dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,349.926988635227,22726,0,12.13,8.675,,,,PIRATA2023,57,24
+PI-ST57-N24,Naked dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4676.53621416279,988,0,22.77,16.82,,,,PIRATA2023,57,24
+PI-ST57-N24,Pennate diatoms > 10 µm,diatoms,Parallelepiped 1/2,a*b*c/2,1493.10593171875,329,2,38.55,1.22,,,,PIRATA2023,57,24
+PI-ST57-N24,Thalassionema cf. bacillare,diatoms,Parallelepiped,a*b*c,1262.47335,329,2,41.75,1.54,,,,PIRATA2023,57,24
+PI-ST57-N24,Thecate dinoflagellates < 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,594.976399523261,1647,0,15.33,12.02,,,,PIRATA2023,57,24
+PI-ST57-N24,Thecate dinoflagellates > 15 µm,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,4460.2471739144,7246,0,18.7,19.97,,,,PIRATA2023,57,24
+PI-ST57-N24,Tripos teres,dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),14784.4179301971,20,23.85,32.89,1.56,,,,PIRATA2023,57,24
+PI-ST57-N24,Undetermined Calciodinelloideae,dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2384.40672991805,988,0,17.66,12.13,,,,PIRATA2023,57,24
+PI-ST57-N24,Undetermined Tintinnids,tintinnids,Cylinder,3.14128*(a^2)/4*b,11971.4741989672,40,0,34.6,20.99,,,,PIRATA2023,57,24

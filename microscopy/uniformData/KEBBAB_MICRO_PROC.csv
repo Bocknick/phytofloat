@@ -1,0 +1,325 @@
+id,taxon,width,height,diam_1,length_1,length_2,diam_2,cruise,meas,common_name,shape,formula,biovolume,cells_L,station,bottle
+KEBAB-108-N2,Protoperidinium cf. leonis,42,46,85,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,124003.040190222,19337,108,5
+KEBAB-108-N2,Torodinium teredo,13,75.2,25,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,12795.4805333333,60,108,5
+KEBAB-108-N3,Dinophysis spp.,30,37.75,35.9,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,21285.70594,20,108,8
+KEBAB-158-N1,Chaetoceros furcellatus spores,5,14.09,9.65,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,310.33812264136,988,158,15
+KEBAB-158-N1,Naked dinoflagellates < 15 µm,0,14.53,6.27,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,6587,158,15
+KEBAB-158-N1,Rhizosolenia semispina,0,102.34,7.8,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,329,158,15
+KEBAB-158-N1,Chaetoceros decipiens,10,22.32,13.26,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,9454.70378166612,659,158,15
+KEBAB-158-N3,Chaetoceros decipiens,10,22.92,45.7,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,9454.70378166612,4282,158,22
+KEBAB-158-N3,Cylindrotheca closterium,0,236.14,4.49,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,2635,158,22
+KEBAB-158-N3,Dinobryon balticum-statocyst,0,0,9.4,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,4940,158,22
+KEBAB-158-N3,Fossulaphycus arcticus,6,28.07,5.16,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,4282,158,22
+KEBAB-158-N3,Leptocylindrus danicus,0,55.32,9.69,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,2235.08446903815,659,158,22
+KEBAB-158-N3,Leucocryptos marina,0,8,6,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,150.78144,329,158,22
+KEBAB-158-N3,Neobrightwellia alternans,40,28,40,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,22400,329,158,22
+KEBAB-158-N3,Prorocentrum spp.,10,19.18,17.68,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,1775.35931178667,329,158,22
+KEBAB-158-N3,Pseudo-nitzschia spp.,3,88.1,1.38,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,81.32764,2306,158,22
+KEBAB-163-N1,Centric diatoms > 10 µm,0,9,17.68,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,460,163,20
+KEBAB-163-N1,Fossulaphycus arcticus,2.9,36.56,4.28,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,1317,163,20
+KEBAB-163-N1,Gyrodinium spp.,0,33.78,13.725,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,40,163,20
+KEBAB-163-N1,Lessardia elongata,9.35,17.3,9,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,659,163,20
+KEBAB-163-N1,Naked dinoflagellates < 15 µm,0,10.965,6.02,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,13174,163,20
+KEBAB-163-N1,Undetermined phytoflagellates < 10 µm,0,0,2.875,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,92221,163,20
+KEBAB-163-N1,Naked dinoflagellates > 15 µm,0,18.25,13.86,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,659,163,20
+KEBAB-163-N1,Pennate diatoms > 10 µm,3,18.95,4.88,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,359.976183333333,659,163,20
+KEBAB-163-N1,Thalassiosira spp.,0,17,37.79,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12011.0043790446,100,163,20
+KEBAB-163-N2,Mesodinium rubrum,0,32,22,,,,KEBBAB2023,TRUE,Oligotrichs,Sphere,(3.14128/6)*a^3,3303.76827267281,2635,163,21
+KEBAB-163-N2,Protoperidinium bipes,21.82,15.6,22.28,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,40,163,21
+KEBAB-163-N2,Protoperidinium cf. pellucidum,0,49.54,101.93,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),269315.30390613,20,163,21
+KEBAB-163-N2,Rhizosolenia semispina,0,273.38,23.03,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,160,163,21
+KEBAB-163-N2,Thalassiosira spp.,0,12,25.82,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12011.0043790446,417120,163,21
+KEBAB-163-N2,Torodinium robustum,13,67.19,28.93,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,100,163,21
+KEBAB-163-N2,Eucampia groenlandica,7.5,12.8,16.18,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,6294.45966411875,26349,163,21
+KEBAB-163-N2,Fossulaphycus arcticus,3,17.95,4.595,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,150189,163,21
+KEBAB-163-N2,Gyrodinium spp.,0,38.46,16.92,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,140,163,21
+KEBAB-163-N2,Haslea sp.,5,73.29,7.01,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9392.42849769767,120,163,21
+KEBAB-163-N2,Naked dinoflagellates < 15 µm,0,12.73,7.41,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,46769,163,21
+KEBAB-163-N2,Naked dinoflagellates > 15 µm,0,25.755,10.1,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,3952,163,21
+KEBAB-163-N2,Naked dinoflagellates > 30 µm,0,47.75,41.86,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,140,163,21
+KEBAB-163-N2,Phaeocystis spp.,0,0,6.24,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,122.126701922496,1911569,163,21
+KEBAB-163-N2,Chaetoceros decipiens,20,23,42.71,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,9454.70378166612,80,163,21
+KEBAB-163-N2,Chaetoceros furcellatus spores,5.9,7.075,12.33,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,310.33812264136,1317,163,21
+KEBAB-163-N2,Chaetoceros spp.,5,6.63,10.54,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,884123,163,21
+KEBAB-163-N2,Cylindrotheca closterium,0,40.28,3.41,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,1976,163,21
+KEBAB-163-N2,Dinobryon balticum,0,11.42,5.15,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,15151,163,21
+KEBAB-163-N3,Amphidinium crassum,12.43,3.95,9.37,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,80,163,24
+KEBAB-163-N3,Centric diatoms > 10 µm,0,16,36.19,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,120,163,24
+KEBAB-163-N3,Chaetoceros spp.,3.5,6.045,6.99,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,87610,163,24
+KEBAB-163-N3,Cylindrotheca closterium,0,18.09,3.64,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,1317,163,24
+KEBAB-163-N3,Dinobryon balticum,0,10.395,3.18,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,90245,163,24
+KEBAB-163-N3,Fossulaphycus arcticus,3.1,23.67,6.36,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,620,163,24
+KEBAB-163-N3,Gyrodinium spp.,0,56.51,23.56,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,760,163,24
+KEBAB-163-N3,Naked dinoflagellates < 15 µm,0,11.68,5.15,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,55991,163,24
+KEBAB-163-N3,Naked dinoflagellates > 15 µm,0,22.43,8.42,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,7246,163,24
+KEBAB-163-N3,Naked dinoflagellates > 30 µm,0,32.72,12.72,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,180,163,24
+KEBAB-163-N3,Prorocentrum pervargatum,6.5,13.81,13.74,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,1317,163,24
+KEBAB-163-N3,Protoperidinium bipes,19.32,17.755,18.575,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,1317,163,24
+KEBAB-163-N3,Protoperidinium spp.,0,29.36,33.15,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14346.0563769469,659,163,24
+KEBAB-163-N3,"Pseudo-nitzschia delicatissima ""morphotype""",2.3,63.36,3.51,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,281.85008,220,163,24
+KEBAB-163-N3,Thalassiosira cf. gravida,0,19.77,32.53,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,17232.5930180734,1317,163,24
+KEBAB-163-N3,Thecate dinoflagellates > 15 µm,0,24.82,19.23,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,5554.33931352517,1317,163,24
+KEBAB-163-N3,Torodinium robustum,11,58.29,22.09,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,60,163,24
+KEBAB-163-N3,Undetermined phytoflagellates < 10 µm,0,0,3.575,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,117911,163,24
+KEBAB-163-N3,Tripos arcticus,61.06,102.72,17.3,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,20,163,24
+KEBAB-163-N3,Undetermined Cryptophyceae < 10 µm,0,7.53,6.33,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,79.94082128006,1317,163,24
+KEBAB-163-N3,Undetermined Euglenophyceae,0,21.53,7.4,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,617.252514997334,20,163,24
+KEBAB-323-N2,Phaeocystis spp. (colonial),0,0,4.19,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,61.3021116598933,13504,323,2
+KEBAB-323-N2,Centric diatoms < 5 µm,0,2.25,2.25,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,9.2765925,329,323,2
+KEBAB-323-N2,Chaetoceros spores with spines,6,12.778,23.911,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,1010.67878365768,1317,323,2
+KEBAB-323-N2,Mesodinium rubrum,0,32,18,,,,KEBBAB2023,TRUE,Oligotrichs,Sphere,(3.14128/6)*a^3,3303.76827267281,329,323,2
+KEBAB-323-N2,Undetermined coccolithophores,0,0,6,,,,KEBBAB2023,TRUE,Coccolithophores,Sphere,(3.14128/6)*a^3,112.522532273813,329,323,2
+KEBAB-A3-N1,Pronoctiluca pelagica,0,28.05,15.28,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2656.7556537728,329,A3,14
+KEBAB-A3-N2,Laboaea spp.,0,113.79,36.06,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,48251.4342151933,100,A3,19
+KEBAB-A3-N2,Chaetoceros atlanticus,6,8.26,14.31,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,4034.81102652349,340,A3,19
+KEBAB-A3-N2,Chaetoceros gelidus,2.5,4.855,7.86,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,53.4570400288,2350788,A3,19
+KEBAB-A3-N2,Dinobryon balticum-statocyst,0,0,13.375,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,30386,A3,19
+KEBAB-A3-N2,Lessardia elongata,14.4,33.3,14.49,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,5525,A3,19
+KEBAB-A3-N2,Octactis speculum,0,0,29.46,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,8287,A3,19
+KEBAB-A3-N2,Oxytoxum longiceps,5.8,5.9,3.7,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),203.693212674667,20,A3,19
+KEBAB-A3-N2,Prorocentrum pervargatum,10,13.5,17.08,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,16574,A3,19
+KEBAB-A3-N2,Thalassiosira cf. gravida,0,17.05,26.36,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,17232.5930180734,340,A3,19
+KEBAB-A3-N2,Thalassiosira nordenskioeldii,0,16.625,25,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,49723,A3,19
+KEBAB-BGC-N1,Amphidinium crassum,11.36,46.75,16.74,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,20,BGC,13
+KEBAB-BGC-N1,Centric diatoms > 10 µm,0,23.92,46.2,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,120,BGC,13
+KEBAB-BGC-N1,Chaetoceros atlanticus,8,23.51,17.16,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,4034.81102652349,80,BGC,13
+KEBAB-BGC-N1,Dinobryon balticum-statocyst,0,0,8.05,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,74436,BGC,13
+KEBAB-BGC-N1,Eucampia groenlandica,7.1,35.68,15.21,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,6294.45966411875,5928,BGC,13
+KEBAB-BGC-N1,Fossulaphycus arcticus,3.15,40.325,5.525,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,1317,BGC,13
+KEBAB-BGC-N1,Naked dinoflagellates < 15 µm,0,8.72,6.54,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,20420,BGC,13
+KEBAB-BGC-N1,Octactis speculum,0,0,18.9,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,20,BGC,13
+KEBAB-BGC-N1,Protoperidinium cf. islandicum,0,27.6,43.29,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),17009.7937434024,659,BGC,13
+KEBAB-BGC-N1,Rhizosolenia semispina,0,495.5,15.59,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,1317,BGC,13
+KEBAB-BGC-N1,Thalassiosira nordenskioeldii,0,14,29.42,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,80,BGC,13
+KEBAB-BGC-N2,Centric diatoms > 10 µm,0,20.4,41.725,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,7246,BGC,14
+KEBAB-BGC-N2,Chaetoceros atlanticus,10.5,19.05,21.375,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,4034.81102652349,40,BGC,14
+KEBAB-BGC-N2,Chaetoceros brevis,10,17.65,20.37,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,1541.22360235989,19103,BGC,14
+KEBAB-BGC-N2,Chaetoceros decipiens,13,16.5,22,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,9454.70378166612,3294,BGC,14
+KEBAB-BGC-N2,Chaetoceros densus,13,20.98,26.24,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,5453.6439339968,1317,BGC,14
+KEBAB-BGC-N2,Chaetoceros furcellatus spores,4,6.095,8.16,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,310.33812264136,6587,BGC,14
+KEBAB-BGC-N2,Chaetoceros spp.,4.4,6.62,9.34,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,45452,BGC,14
+KEBAB-BGC-N2,Cylindrotheca closterium,0,54.9,3.55,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,80,BGC,14
+KEBAB-BGC-N2,Dinobryon balticum,0,10.96,2.6,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,41499,BGC,14
+KEBAB-BGC-N2,Thalassiosira nordenskioeldii,0,13.23,26.3,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,50722,BGC,14
+KEBAB-BGC-N2,Torodinium robustum,11,47.7,22.96,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,20,BGC,14
+KEBAB-BGC-N2,Undetermined phytoflagellates < 10 µm,0,0,5.77,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,135697,BGC,14
+KEBAB-BGC-N2,Fossulaphycus arcticus,3.9,26.915,7.905,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,7905,BGC,14
+KEBAB-BGC-N2,Gyrodinium spp.,0,85.38,31.37,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,280,BGC,14
+KEBAB-BGC-N2,Haslea sp.,4,120.51,6.56,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9392.42849769767,20,BGC,14
+KEBAB-BGC-N2,Leptocylindrus danicus,0,44.4,4.61,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,2235.08446903815,100,BGC,14
+KEBAB-BGC-N2,Lessardia elongata,13,21.11,13.04,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,20,BGC,14
+KEBAB-BGC-N2,Naked dinoflagellates < 15 µm,0,9.48,6.23,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,50063,BGC,14
+KEBAB-BGC-N2,Naked dinoflagellates > 15 µm,0,20.05,8.32,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,3952,BGC,14
+KEBAB-BGC-N2,Naked dinoflagellates > 30 µm,0,67.83,52.525,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,460,BGC,14
+KEBAB-BGC-N2,Protoperidinium bipes,17.9,16.4,17,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,40,BGC,14
+KEBAB-BGC-N2,Rhizosolenia semispina,0,431.78,12.39,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,1740,BGC,14
+KEBAB-BGC-N2,Thalassiosira cf. gravida,0,20.93,40.02,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,17232.5930180734,2635,BGC,14
+KEBAB-BGC-N2,Dinobryon balticum-statocyst,0,0,7.25,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,28325,BGC,14
+KEBAB-BGC-N2,Eucampia groenlandica,11,25.22,21.75,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,6294.45966411875,292472,BGC,14
+KEBAB-BGC-N3,Amphidinium crassum,12.75,5.55,8.6,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,40,BGC,22
+KEBAB-BGC-N3,Chaetoceros brevis,7,14.14,20.22,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,1541.22360235989,120,BGC,22
+KEBAB-BGC-N3,Chaetoceros densus,9.05,22.005,18.87,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,5453.6439339968,80,BGC,22
+KEBAB-BGC-N3,Chaetoceros peruvianus,12,19.5,15.5,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,2848.35564,659,BGC,22
+KEBAB-BGC-N3,Cylindrotheca closterium,0,52.62,3.59,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,60,BGC,22
+KEBAB-BGC-N3,Dinophysis cf. ovum,15,36.93,31.36,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7609.645095928,80,BGC,22
+KEBAB-BGC-N3,Gyrodinium spp.,0,71.32,25.945,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,260,BGC,22
+KEBAB-BGC-N3,Naked dinoflagellates < 15 µm,0,11.27,4.24,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,37547,BGC,22
+KEBAB-BGC-N3,Naked dinoflagellates > 15 µm,0,18.66,12.29,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,1317,BGC,22
+KEBAB-BGC-N3,Octactis speculum,0,0,19.34,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,1317,BGC,22
+KEBAB-BGC-N3,Prorocentrum pervargatum,6.15,13.095,12.6,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,360,BGC,22
+KEBAB-BGC-N3,Protoperidinium bipes,17,18.58,17.105,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,60,BGC,22
+KEBAB-BGC-N3,Protoperidinium cf. conicum,30.44,16.1,29,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,8325.73045836194,20,BGC,22
+KEBAB-BGC-N3,Protoperidinium divergens,60,43.76,63.77,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,79435.3746698004,20,BGC,22
+KEBAB-BGC-N3,Pseudo-nitzschia spp.,2,83.09,2.48,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,81.32764,1317,BGC,22
+KEBAB-BGC-N3,Rhizosolenia semispina,0,778.47,11.71,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,40,BGC,22
+KEBAB-BGC-N3,Skeletonema cf. marinoi,0,5.49,7.75,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,235.805265576862,1976,BGC,22
+KEBAB-BGC-N3,Tenuicylindrus belgicus,0,39.73,2.91,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,264.21118624116,659,BGC,22
+KEBAB-BGC-N3,Thalassiosira cf. gravida,0,14.34,47.55,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,17232.5930180734,40,BGC,22
+KEBAB-BGC-N3,Thalassiosira nordenskioeldii,0,12.67,22.46,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,659,BGC,22
+KEBAB-BGC-N3,Thecate dinoflagellates > 15 µm,0,18.69,15.125,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,5554.33931352517,2635,BGC,22
+KEBAB-BGC-N3,Torodinium robustum,7.5,43.96,17.325,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,80,BGC,22
+KEBAB-BGC-N3,Tripos arcticus,59.35,294.69,19.29,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,20,BGC,22
+KEBAB-BGC-N3,Undetermined phytoflagellates < 10 µm,0,0,4.59,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,110665,BGC,22
+KEBAB-C3-N2,Actinocyclus octonarius,0,20,61.88,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,60141.91654016,20,C3,8
+KEBAB-C3-N2,Amphidinium crassum,14.34,4.535,9.565,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,60,C3,8
+KEBAB-C3-N2,Centric diatoms > 10 µm,0,8,17.29,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,1317,C3,8
+KEBAB-C3-N2,Chaetoceros furcellatus spores,3.9,15.45,7.84,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,310.33812264136,40,C3,8
+KEBAB-C3-N2,Chaetoceros gelidus,2.1,4.26,4.04,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,53.4570400288,1443918,C3,8
+KEBAB-C3-N2,Chaetoceros spp.,2.3,7.04,3.62,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,72459,C3,8
+KEBAB-C3-N2,Cylindrotheca closterium,0,48.78,3.64,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,659,C3,8
+KEBAB-C3-N2,Fossulaphycus arcticus,3.5,44.74,7.06,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,11198,C3,8
+KEBAB-C3-N2,Haslea sp.,3,11.08,6.75,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9392.42849769767,659,C3,8
+KEBAB-C3-N2,Leptocylindrus danicus,0,20.135,5.42,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,2235.08446903815,1976,C3,8
+KEBAB-C3-N2,Lessardia elongata,8,20.635,8.58,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,160,C3,8
+KEBAB-C3-N2,Mesodinium rubrum,0,4,8.6,,,,KEBBAB2023,TRUE,Oligotrichs,Sphere,(3.14128/6)*a^3,3303.76827267281,1317,C3,8
+KEBAB-C3-N2,Naked dinoflagellates < 15 µm,0,10.495,6.365,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,25690,C3,8
+KEBAB-C3-N2,Naked dinoflagellates > 15 µm,0,20.295,12.715,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,3952,C3,8
+KEBAB-C3-N2,Naked dinoflagellates > 30 µm,0,45.74,16.42,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,120,C3,8
+KEBAB-C3-N2,Oxytoxum mediterraneum/laticeps,17.98,6.19,14.59,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),2109.7088273225,20,C3,8
+KEBAB-C3-N2,Pennate diatoms < 10 µm,2.1,9.57,3.53,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,38.7315752,12516,C3,8
+KEBAB-C3-N2,Pennate diatoms > 10 µm,2.3,12,4.32,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,359.976183333333,3952,C3,8
+KEBAB-C3-N2,Prorocentrum pervargatum,5.2,12.39,12.67,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,7246,C3,8
+KEBAB-C3-N2,Protoperidinium bipes,18.75,16,18.865,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,420,C3,8
+KEBAB-C3-N2,Rhizosolenia semispina,0,310.87,25.28,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,60,C3,8
+KEBAB-C3-N2,Skeletonema cf. marinoi,0,9.95,3.79,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,235.805265576862,16468,C3,8
+KEBAB-C3-N2,Synedra/Synedropsis,2.9,91.34,3.91,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,517.85213,20,C3,8
+KEBAB-C3-N2,Thalassiosira cf. gravida,0,23.175,23.07,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,17232.5930180734,40,C3,8
+KEBAB-C3-N2,Thalassiosira nordenskioeldii,0,12.22,27.9,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,180,C3,8
+KEBAB-C3-N2,Thecate dinoflagellates < 15 µm,0,14.5,11.08,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1086.60034385296,40,C3,8
+KEBAB-C3-N2,Thecate dinoflagellates > 15 µm,0,21.12,17.68,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,5554.33931352517,60,C3,8
+KEBAB-C3-N2,Tripos arcticus,49.63,252.42,7.05,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,20,C3,8
+KEBAB-C3-N3,Amphidinium crassum,13.03,5.46,8.13,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,60,C3,9
+KEBAB-C3-N3,Centric diatoms > 10 µm,0,7,14.87,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,329,C3,9
+KEBAB-C3-N3,Chaetoceros spp.,2.95,5.455,4.405,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,28984,C3,9
+KEBAB-C3-N3,Dinobryon balticum,0,4.99,2.02,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,5599,C3,9
+KEBAB-C3-N3,Dinobryon balticum-statocyst,0,0,7.41,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,329,C3,9
+KEBAB-C3-N3,Dinophysis cf. ovum,13.5,34.59,28.345,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7609.645095928,20,C3,9
+KEBAB-C3-N3,Fossulaphycus arcticus,2.3,20.09,3.63,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,329,C3,9
+KEBAB-C3-N3,Gyrodinium spp.,0,35.305,14.385,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,329,C3,9
+KEBAB-C3-N3,Lessardia elongata,8,23.08,8.18,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,329,C3,9
+KEBAB-C3-N3,Naked dinoflagellates < 15 µm,0,12.06,7.17,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,16468,C3,9
+KEBAB-C3-N3,Naked dinoflagellates > 15 µm,0,26.59,16.07,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,2306,C3,9
+KEBAB-C3-N3,Naked dinoflagellates > 30 µm,0,48.3,19.97,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,329,C3,9
+KEBAB-C3-N3,Octactis speculum,0,0,21.83,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,80,C3,9
+KEBAB-C3-N3,Prorocentrum pervargatum,6.2,14.08,12.85,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,1976,C3,9
+KEBAB-C3-N3,Protoperidinium bipes,17.7,17.7,17,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,988,C3,9
+KEBAB-C3-N3,Protoperidinium spp.,0,30.26,30.49,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14346.0563769469,329,C3,9
+KEBAB-C3-N3,Thecate dinoflagellates < 15 µm,0,14.065,12.585,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1086.60034385296,988,C3,9
+KEBAB-C3-N3,Torodinium robustum,11.5,47.345,20.99,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,60,C3,9
+KEBAB-C3-N3,Tripos arcticus,54.445,88.42,10.11,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,60,C3,9
+KEBAB-D3-N1,Actinocyclus spp.,0,20,42.1,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,27838.180424,329,D3,6
+KEBAB-D3-N1,Amphidinium crassum,13.07,4.22,10.16,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,20,D3,6
+KEBAB-D3-N1,Attheya septentrionalis,3.2,5.49,6.54,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,52.34420411008,40,D3,6
+KEBAB-D3-N1,Centric diatoms < 10 µm,0,4,8.595,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,257.00401953,988,D3,6
+KEBAB-D3-N1,Chaetoceros atlanticus,15,19.36,30.65,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,4034.81102652349,140,D3,6
+KEBAB-D3-N1,Chaetoceros borealis,13,23.7,26.07,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,7342.1490834,20,D3,6
+KEBAB-D3-N1,Cylindrotheca closterium,0,46.65,2.92,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,80,D3,6
+KEBAB-D3-N1,Naked dinoflagellates < 15 µm,0,8.395,6.245,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,11857,D3,6
+KEBAB-D3-N1,Naked dinoflagellates > 30 µm,0,36.96,26.41,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,20,D3,6
+KEBAB-D3-N1,Octactis speculum,0,0,18.565,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,659,D3,6
+KEBAB-D3-N1,Oxytoxum mediterraneum/laticeps,21.52,3.74,14.54,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),2109.7088273225,20,D3,6
+KEBAB-D3-N1,Protoperidinium bipes,23.54,15.65,23.05,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,20,D3,6
+KEBAB-D3-N1,Rhizosolenia setigera,0,477.27,53.93,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,1090113.29179623,20,D3,6
+KEBAB-D3-N1,Undetermined phytoflagellates < 10 µm,0,0,2.35,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,65213,D3,6
+KEBAB-D3-N2,Centric diatoms > 10 µm,0,15,33.76,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,1317,D3,18
+KEBAB-D3-N2,Chaetoceros borealis,13,29.59,26.66,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,7342.1490834,0,D3,18
+KEBAB-D3-N2,Chaetoceros brevis,2,3.01,8.27,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,1541.22360235989,60,D3,18
+KEBAB-D3-N2,Chaetoceros densus,12.5,27.725,28.875,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,5453.6439339968,60,D3,18
+KEBAB-D3-N2,Chaetoceros gelidus,2.2,4.385,4.11,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,53.4570400288,631055,D3,18
+KEBAB-D3-N2,Chaetoceros spp.,2.6,4.6,5.375,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,178514,D3,18
+KEBAB-D3-N2,Ciliates (conic),0,22.57,17.31,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,6678.28349047643,2635,D3,18
+KEBAB-D3-N2,Cylindrotheca closterium,0,75.28,2.45,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,5270,D3,18
+KEBAB-D3-N2,Dinobryon balticum,0,5.2,3.04,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,3952,D3,18
+KEBAB-D3-N2,Dinobryon balticum-statocyst,0,0,9.67,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,17127,D3,18
+KEBAB-D3-N2,Gyrodinium cf. fusiforme,19.2,20.7,20.08,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),4314.6154290432,20,D3,18
+KEBAB-D3-N2,Leptocylindrus danicus,0,20.29,4.76,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,2235.08446903815,3952,D3,18
+KEBAB-D3-N2,Lessardia elongata,9,23.31,9.89,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,659,D3,18
+KEBAB-D3-N2,Naked dinoflagellates < 15 µm,0,10.965,5.45,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,26349,D3,18
+KEBAB-D3-N2,Naked dinoflagellates > 15 µm,0,25.74,15.35,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,3952,D3,18
+KEBAB-D3-N2,Naked dinoflagellates > 30 µm,0,44.25,17.55,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,80,D3,18
+KEBAB-D3-N2,Oxytoxum spp.,19.58,6.97,14.43,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1827.07714702071,659,D3,18
+KEBAB-D3-N2,Pennate diatoms < 10 µm,4.42,9.08,2.17,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,38.7315752,10540,D3,18
+KEBAB-D3-N2,Pennate diatoms > 10 µm,5,35.6,6.43,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,359.976183333333,7905,D3,18
+KEBAB-D3-N2,Prorocentrum pervargatum,8,13.25,12.85,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,3952,D3,18
+KEBAB-D3-N2,Protoperidinium bipes,14.45,9.5,14.885,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,659,D3,18
+KEBAB-D3-N2,Pseudo-nitzschia spp.,2,44.13,1.69,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,81.32764,3952,D3,18
+KEBAB-D3-N2,Rhizosolenia semispina,0,768.04,23.42,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,40,D3,18
+KEBAB-D3-N2,Skeletonema cf. marinoi,0,14.34,5.795,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,235.805265576862,49404,D3,18
+KEBAB-D3-N2,Thalassiosira cf. gravida,0,22.45,38.13,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,17232.5930180734,100,D3,18
+KEBAB-D3-N2,Thalassiosira nordenskioeldii,0,12.97,22.93,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,3952,D3,18
+KEBAB-D3-N2,Tripos arcticus,61.86,262.76,14.71,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,20,D3,18
+KEBAB-D3-N2,Undetermined phytoflagellates > 10 µm,0,0,11,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,835.405964444445,5270,D3,18
+KEBAB-D3-N3,Centric diatoms > 10 µm,0,5.9,13.9,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,1317,D3,99
+KEBAB-D3-N3,Cerataulina pelagica,0,15.2,6.32,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,476.7869966336,1976,D3,99
+KEBAB-D3-N3,Chaetoceros brevis,8.05,11.62,16.355,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,1541.22360235989,5270,D3,99
+KEBAB-D3-N3,Chaetoceros gelidus,2.25,5.77,3.295,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,53.4570400288,93539,D3,99
+KEBAB-D3-N3,Ciliates (conic),0,55.19,28.44,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,6678.28349047643,200,D3,99
+KEBAB-D3-N3,Ciliates (spheric),0,0,28.24,,,,KEBBAB2023,TRUE,Oligotrichs,Sphere,(3.14128/6)*a^3,11790.9684147678,140,D3,99
+KEBAB-D3-N3,Cylindrotheca closterium,0,46.115,2.325,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,6587,D3,99
+KEBAB-D3-N3,Dinobryon balticum,0,9.285,2.83,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,28325,D3,99
+KEBAB-D3-N3,Dinophysis cf. ovum,13,35.53,28.92,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7609.645095928,20,D3,99
+KEBAB-D3-N3,Leptocylindrus danicus,0,104.8,10.58,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,2235.08446903815,1317,D3,99
+KEBAB-D3-N3,Naked dinoflagellates < 15 µm,0,10.17,4.86,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,30960,D3,99
+KEBAB-D3-N3,Naked dinoflagellates > 15 µm,0,21.46,8.4,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,1976,D3,99
+KEBAB-D3-N3,Naked dinoflagellates > 30 µm,0,58.955,28.98,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,180,D3,99
+KEBAB-D3-N3,Octactis speculum,0,0,16.695,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,2635,D3,99
+KEBAB-D3-N3,Pennate diatoms > 10 µm,2,12.12,2.24,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,359.976183333333,4611,D3,99
+KEBAB-D3-N3,Prorocentrum pervargatum,7,17.26,15.44,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,20,D3,99
+KEBAB-D3-N3,Protoperidinium bipes,14,10.62,14.11,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,659,D3,99
+KEBAB-D3-N3,Protoperidinium spp.,0,24.83,28.27,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14346.0563769469,659,D3,99
+KEBAB-D3-N3,Pseudo-nitzschia spp.,1.2,33.225,1.48,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,81.32764,113959,D3,99
+KEBAB-D3-N3,Rhizosolenia semispina,0,233.33,7.9,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,123582.676924092,20,D3,99
+KEBAB-D3-N3,Skeletonema cf. marinoi,0,18.06,3.6,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,235.805265576862,30301,D3,99
+KEBAB-D3-N3,Thalassiosira nordenskioeldii,0,9.47,26.29,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,1317,D3,99
+KEBAB-D3-N3,Thecate dinoflagellates > 15 µm,0,17.61,14.21,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,5554.33931352517,2635,D3,99
+KEBAB-D3-N3,Torodinium robustum,15,61.15,29.71,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,40,D3,99
+KEBAB-D3-N3,Tripos arcticus,52.88,195.67,8.16,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,20,D3,99
+KEBAB-D3-N3,Undetermined Cryptophyceae < 10 µm,0,9.12,2.67,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,79.94082128006,7905,D3,99
+KEBAB-D3-N3,Undetermined Cryptophyceae > 10 µm,0,18.73,5,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,245.150726666667,1317,D3,99
+KEBAB-D3-N3,Undetermined phytoflagellates < 10 µm,0,0,4.46,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,111983,D3,99
+KEBAB-E3-N1,Alexandrium ostenfeldii,0,20.55,18.57,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,8063.31422445978,659,E3,7
+KEBAB-E3-N1,Chaetoceros gelidus,3.8,5.58,5.595,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,53.4570400288,60602,E3,7
+KEBAB-E3-N1,Chaetoceros spp.,4,5.63,8.38,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,9422,E3,7
+KEBAB-E3-N1,Cylindrotheca closterium,0,47.46,3.345,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,120,E3,7
+KEBAB-E3-N1,Dinobryon balticum-statocyst,0,0,6.765,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,2635,E3,7
+KEBAB-E3-N1,Fossulaphycus arcticus,2.3,51.1,5.5,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,380,E3,7
+KEBAB-E3-N1,Lessardia elongata,8.5,21.1,8.5,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),1683.74681352127,20,E3,7
+KEBAB-E3-N1,Naked dinoflagellates < 15 µm,0,11.9,8.96,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,24373,E3,7
+KEBAB-E3-N1,Naked dinoflagellates > 15 µm,0,20.2,10.83,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,2635,E3,7
+KEBAB-E3-N1,Octactis speculum,0,0,21.68,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,659,E3,7
+KEBAB-E3-N1,Pennate diatoms < 10 µm,2.65,7.96,3.92,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,38.7315752,4611,E3,7
+KEBAB-E3-N1,Thalassiosira nordenskioeldii,0,10.55,18.23,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,100,E3,7
+KEBAB-E3-N1,Thalassiosira spp.,0,15,29.08,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12011.0043790446,120,E3,7
+KEBAB-E3-N1,Torodinium robustum,10,49.55,21.72,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,20,E3,7
+KEBAB-E3-N2,Alexandrium ostenfeldii,0,21.42,18.97,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,8063.31422445978,80,E3,8
+KEBAB-E3-N2,Amphidinium crassum,11.195,3.41,8.275,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,4611,E3,8
+KEBAB-E3-N2,Amylax triacantha,0,29.25,57.55,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),75255.0735088133,20,E3,8
+KEBAB-E3-N2,Centric diatoms > 10 µm,0,10.5,21.32,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,7246,E3,8
+KEBAB-E3-N2,Chaetoceros gelidus,3,3.875,5.625,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,53.4570400288,277322,E3,8
+KEBAB-E3-N2,Chaetoceros spp.,5,5.645,10.98,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,9222,E3,8
+KEBAB-E3-N2,Cylindrotheca closterium,0,49.425,2.955,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,354.179132524768,1976,E3,8
+KEBAB-E3-N2,Dinobryon balticum,0,5.715,2.505,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,1976,E3,8
+KEBAB-E3-N2,Dinobryon balticum-statocyst,0,0,7.66,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,659,E3,8
+KEBAB-E3-N2,Laboaea spp.,0,101.02,46.27,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,48251.4342151933,20,E3,8
+KEBAB-E3-N2,Naked dinoflagellates < 15 µm,0,11.865,9.4,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,310.678546928447,20420,E3,8
+KEBAB-E3-N2,Naked dinoflagellates > 15 µm,0,23.17,13.52,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,2635,E3,8
+KEBAB-E3-N2,Naked dinoflagellates > 30 µm,0,42.225,16.19,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,27598.3031807266,300,E3,8
+KEBAB-E3-N2,Octactis speculum,0,0,20.16,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,659,E3,8
+KEBAB-E3-N2,Prorocentrum pervargatum,5.5,13.02,11.74,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,1317,E3,8
+KEBAB-E3-N2,Protoperidinium bipes,21.995,19.77,21.16,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,100,E3,8
+KEBAB-E3-N2,Protoperidinium brevipes,0,36.005,33.16,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,20685.3136425387,60,E3,8
+KEBAB-E3-N2,Protoperidinium depressum,133.25,88.29,140.28,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,873735.83260017,20,E3,8
+KEBAB-E3-N2,Skeletonema cf. marinoi,0,18.05,5.68,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,235.805265576862,2635,E3,8
+KEBAB-E3-N2,Strombidium coronatum,0,47.235,16.38,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,3660.49462466746,60,E3,8
+KEBAB-E3-N2,Thalassiosira nordenskioeldii,0,10.8,17.3,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,10540,E3,8
+KEBAB-E3-N2,Undetermined phytoflagellates < 10 µm,0,0,3.08,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,40.5922427653067,9881,E3,8
+KEBAB-E3-N3,Amphidinium crassum,10.28,4.365,7.66,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5471.22843304482,80,E3,9
+KEBAB-E3-N3,Centric diatoms > 10 µm,0,10,20.88,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,12995.9048586881,329,E3,9
+KEBAB-E3-N3,Chaetoceros decipiens,20,15.04,41.75,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,9454.70378166612,40,E3,9
+KEBAB-E3-N3,Chaetoceros spp.,3.4,9.01,6.8,,,,KEBBAB2023,TRUE,Diatoms,Prism on elliptic base,3.14128*a*b*c/4,134.770063998462,47099,E3,9
+KEBAB-E3-N3,Ciliates (conic),0,38.53,25.54,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,6678.28349047643,100,E3,9
+KEBAB-E3-N3,Dinobryon balticum,0,9.52,2.8,,,,KEBBAB2023,TRUE,Flagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,47.6200152389613,3623,E3,9
+KEBAB-E3-N3,Dinobryon balticum-statocyst,0,0,8.05,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,370.731088132579,659,E3,9
+KEBAB-E3-N3,Dinophysis cf. ovum,15,35.47,29.03,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7609.645095928,329,E3,9
+KEBAB-E3-N3,Fossulaphycus arcticus,4,33.24,10.68,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,354.144826724138,620,E3,9
+KEBAB-E3-N3,Gyrodinium spp.,0,77.68,31.55,,,,KEBBAB2023,TRUE,Dinoflagellates,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14529.1694667763,40,E3,9
+KEBAB-E3-N3,Haslea sp.,8,80.01,13.4,,,,KEBBAB2023,TRUE,Diatoms,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9392.42849769767,60,E3,9
+KEBAB-E3-N3,Laboaea spp.,0,100.185,43.05,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,48251.4342151933,60,E3,9
+KEBAB-E3-N3,Membraneis cf. challengeri,17,104.2,37.15,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,32903.755,20,E3,9
+KEBAB-E3-N3,Naked dinoflagellates > 15 µm,0,17.81,6.61,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,1501.97765708919,988,E3,9
+KEBAB-E3-N3,Nitzschia spp.,3.65,24.85,5.65,,,,KEBBAB2023,TRUE,Diatoms,Parallelepiped 1/2,a*b*c/2,254.073875,240,E3,9
+KEBAB-E3-N3,Octactis speculum,0,0,19.34,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,4818.56688990997,329,E3,9
+KEBAB-E3-N3,Prorocentrum pervargatum,8,16.02,15.56,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,620.420568667209,659,E3,9
+KEBAB-E3-N3,Protoperidinium bipes,17.96,16.39,17.795,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,2872.81309742586,329,E3,9
+KEBAB-E3-N3,Protoperidinium cf. islandicum,0,17.165,27.635,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),17009.7937434024,100,E3,9
+KEBAB-E3-N3,Protoperidinium cf. pellucidum,0,36.77,67.97,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),269315.30390613,20,E3,9
+KEBAB-E3-N3,Skeletonema cf. marinoi,0,5.19,4.91,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,235.805265576862,2306,E3,9
+KEBAB-E3-N3,Thalassiosira nordenskioeldii,0,19.7,30.75,,,,KEBBAB2023,TRUE,Diatoms,Cylinder,3.14128*(a^2)/4*b,6959.31200092285,659,E3,9
+KEBAB-E3-N3,Thecate dinoflagellates > 15 µm,0,18.72,16.56,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,5554.33931352517,1647,E3,9
+KEBAB-E3-N3,Torodinium robustum,15,63.77,27.81,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8780.33531503622,20,E3,9
+KEBAB-E3-N3,Tripos arcticus,62.91,231.4,22.03,,,,KEBBAB2023,TRUE,Dinoflagellates,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),118560.976402053,20,E3,9
+KEBAB-E5-N1,Pronoctiluca pelagica,0,25,12,,,,KEBBAB2023,TRUE,Dinoflagellates,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,2656.7556537728,329,E5,17
+KEBAB-E5-N1,Protoperidinium cf. leonis,40,43,80,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,124003.040190222,20,E5,17
+KEBAB-E5-N2,Ciliophrys spp.,0,0,7,,,,KEBBAB2023,TRUE,Flagellates,Sphere,(3.14128/6)*a^3,179.576506666667,1976,E5,19
+KEBAB-E5-N3,Protoperidinium cf. leonis,47,50,95,,,,KEBBAB2023,TRUE,Dinoflagellates,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,124003.040190222,80,E5,24
+KEBAB-E5-N3,Tontonia spp.,0,23.65,17.96,,,,KEBBAB2023,TRUE,Oligotrichs,Cone,3.14128*a^2*b/12,2935.60231509813,659,E5,24

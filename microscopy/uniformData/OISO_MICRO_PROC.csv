@@ -1,0 +1,430 @@
+id,taxon,shape,formula,width,height,diam_1,biovolume,length_1,length_2,diam_2,cruise,common_name,cells_L,station,bottle
+OISO33-010-N08,Asteromphalus hookeri,Cylinder,3.14128*(a^2)/4*b,0,35.89,40.16,45457.7069448909,,,,OISO_33,Diatoms,659,10,9
+OISO33-010-N08,Azpeitia tabularis,Cylinder,3.14128*(a^2)/4*b,0,11.5,28.565,8825.177920348,,,,OISO_33,Diatoms,659,10,9
+OISO33-010-N08,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,7,12.86,1003.243708444,,,,OISO_33,Diatoms,659,10,9
+OISO33-010-N08,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,10,10.13,25.73,2042.12335372,,,,OISO_33,Diatoms,1647,10,9
+OISO33-010-N08,Chaetoceros bulbosus,Prism on elliptic base,3.14128*a*b*c/4,9,11.76,16.83,1657.007216172,,,,OISO_33,Diatoms,988,10,9
+OISO33-010-N08,Chaetoceros peruvianus,Prism on elliptic base,3.14128*a*b*c/4,7,26.065,11.62,1654.836356096,,,,OISO_33,Diatoms,320,10,9
+OISO33-010-N08,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,21.32,5073.60905663317,,,,OISO_33,Oligotrichs,659,10,9
+OISO33-010-N08,Dactyliosolen antarcticus,Cylinder,3.14128*(a^2)/4*b,0,60.07,18.71,12846.6536020308,,,,OISO_33,Diatoms,100,10,9
+OISO33-010-N08,Dinophysis ovum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,19,37.125,32.695,12071.818728976,,,,OISO_33,Dinoflagellates,40,10,9
+OISO33-010-N08,Eucampia antarctica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,18,24.9,34.23,15274.5542125848,,,,OISO_33,Diatoms,120,10,9
+OISO33-010-N08,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,5.2,28.66,9.27,922.023255,,,,OISO_33,Diatoms,17456,10,9
+OISO33-010-N08,Gephirocapsa huxleyi,Sphere,(3.14128/6)*a^3,0,0,5.43,83.82139563816,,,,OISO_33,Coccolithophores,6258,10,9
+OISO33-010-N08,Gyrodinium cf. fusiforme,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),16.72,23.15,17,3424.09134620405,,,,OISO_33,Dinoflagellates,260,10,9
+OISO33-010-N08,Mesoporos perforatus,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,9,22.56,19.33,2054.796690816,,,,OISO_33,Dinoflagellates,60,10,9
+OISO33-010-N08,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.975,7.455,434.344856802347,,,,OISO_33,Dinoflagellates,13174,10,9
+OISO33-010-N08,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,16.88,7.44,506.086548679893,,,,OISO_33,Dinoflagellates,988,10,9
+OISO33-010-N08,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,36.72,27.91,14975.3763085882,,,,OISO_33,Dinoflagellates,20,10,9
+OISO33-010-N08,Octactis speculum,Sphere,(3.14128/6)*a^9,0,0,18.81,3484.35010003608,,,,OISO_33,Flagellates,40,10,9
+OISO33-010-N08,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3.2,90.47,5.76,833.77152,,,,OISO_33,Diatoms,2306,10,9
+OISO33-010-N08,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,252.14,43.43,373480.614878234,,,,OISO_33,Diatoms,20,10,9
+OISO33-010-N08,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,130.78,17.04,21640.891706479,,,,OISO_33,Diatoms,120,10,9
+OISO33-010-N08,Pronoctiluca spinifera,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,25.77,10.68,1538.90681457024,,,,OISO_33,Dinoflagellates,20,10,9
+OISO33-010-N08,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,27.37,24.93,8905.83722814744,,,,OISO_33,Dinoflagellates,329,10,9
+OISO33-010-N08,Pseudo-nitzschia heimii,Parallelepiped 1/2,a*b*c/2,2.9,73.53,7.205,802.963605,,,,OISO_33,Diatoms,988,10,9
+OISO33-010-N08,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,96.43,18.46,26170.8364985096,,,,OISO_33,Diatoms,659,10,9
+OISO33-010-N08,Synedra/Synedropsis,Parallelepiped 1/2,a*b*c/2,4.5,75.91,8.42,1597.9055,,,,OISO_33,Diatoms,180,10,9
+OISO33-010-N08,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,10.5,21.385,3788.070298054,,,,OISO_33,Diatoms,988,10,9
+OISO33-010-N08,Thalassiothrix antarctica,Parallelepiped,a*b*c,4,2028.73,5.66,46577.928,,,,OISO_33,Diatoms,180,10,9
+OISO33-010-N08,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,247,21.02,57137.0449488107,,,,OISO_33,Dinoflagellates,329,10,9
+OISO33-010-N08,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8,37.09,13.49,2095.62788593067,,,,OISO_33,Dinoflagellates,20,10,9
+OISO33-010-N12,Asteromphalus darwinii,Cylinder,3.14128*(a^2)/4*b,0,5,18.78,1384.86627144,,,,OISO_33,Diatoms,20,10,13
+OISO33-010-N12,Asteromphalus hookeri,Cylinder,3.14128*(a^2)/4*b,0,24,50.475,51115.969755576,,,,OISO_33,Diatoms,160,10,13
+OISO33-010-N12,Centric diatoms < 10 µm,Cylinder,3.14128*(a^2)/4*b,0,3.3,7.14,132.1164882576,,,,OISO_33,Diatoms,4611,10,13
+OISO33-010-N12,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,14.65,36.12,14707.9056242008,,,,OISO_33,Diatoms,200,10,13
+OISO33-010-N12,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,7.15,17.945,14.57,1474.684733416,,,,OISO_33,Diatoms,80,10,13
+OISO33-010-N12,Chaetoceros bulbosus,Prism on elliptic base,3.14128*a*b*c/4,6,12.5,14.91,878.18409,,,,OISO_33,Diatoms,40,10,13
+OISO33-010-N12,Chaetoceros dichaeta,Prism on elliptic base,3.14128*a*b*c/4,9,16.54,27.51,3319.046056116,,,,OISO_33,Diatoms,200,10,13
+OISO33-010-N12,Chaetoceros peruvianus,Prism on elliptic base,3.14128*a*b*c/4,9.3,19.31,18.27,2531.2525886844,,,,OISO_33,Diatoms,1317,10,13
+OISO33-010-N12,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,247.885,34.57,234719.573756152,,,,OISO_33,Diatoms,320,10,13
+OISO33-010-N12,Coscinodiscus spp.,Cylinder,3.14128*(a^2)/4*b,0,45,138.75,680338.6678125,,,,OISO_33,Diatoms,20,10,13
+OISO33-010-N12,Dactyliosolen antarcticus,Cylinder,3.14128*(a^2)/4*b,0,94.33,17.43,20514.6577425542,,,,OISO_33,Diatoms,1317,10,13
+OISO33-010-N12,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,5,32.91,9.22,664.50542,,,,OISO_33,Diatoms,57968,10,13
+OISO33-010-N12,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,66.935,11.65,7542.03570030032,,,,OISO_33,Diatoms,11198,10,13
+OISO33-010-N12,Gyrodinium cf. fusiforme,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),18.2,25,18.93,5210.2147989228,,,,OISO_33,Dinoflagellates,40,10,13
+OISO33-010-N12,Haslea sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,128.84,30.83,64114.0430462802,,,,OISO_33,Diatoms,180,10,13
+OISO33-010-N12,Lessardia elongata,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7,18.3,7.68,516.258352578133,,,,OISO_33,Dinoflagellates,20,10,13
+OISO33-010-N12,Membraneis challengeri,Parallelepiped 1/2,a*b*c/2,15,132.89,38.39,28114.2084,,,,OISO_33,Diatoms,240,10,13
+OISO33-010-N12,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,9.94,7.72,310.153283967147,,,,OISO_33,Dinoflagellates,37547,10,13
+OISO33-010-N12,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,20.36,14.62,2278.38922330325,,,,OISO_33,Dinoflagellates,659,10,13
+OISO33-010-N12,Navicula spp.,Parallelepiped 1/2,a*b*c/2,2,4.02,2.84,11.4168,,,,OISO_33,Diatoms,7246,10,13
+OISO33-010-N12,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),15.56,4.95,11.68,1128.72398406955,,,,OISO_33,Dinoflagellates,20,10,13
+OISO33-010-N12,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),9.52,3.35,2.77,459.63171029044,,,,OISO_33,Dinoflagellates,40,10,13
+OISO33-010-N12,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,596.01,23.71,263125.726550262,,,,OISO_33,Diatoms,40,10,13
+OISO33-010-N12,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,464.685,11.55,48678.0769842517,,,,OISO_33,Diatoms,100,10,13
+OISO33-010-N12,Pronoctiluca pelagica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10.81,10.84,665.027580754347,,,,OISO_33,Dinoflagellates,0,10,13
+OISO33-010-N12,Prorocentrum cf. balticum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,5,10.81,10.84,306.747039093333,,,,OISO_33,Dinoflagellates,0,10,13
+OISO33-010-N12,Protoperidinium bipes,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,16.93,10.75,18.36,1973.81172641425,,,,OISO_33,Dinoflagellates,659,10,13
+OISO33-010-N12,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,53.78,25.97,18989.7871104551,,,,OISO_33,Dinoflagellates,20,10,13
+OISO33-010-N12,Pseudo-nitzchia seriata group,Parallelepiped 1/2,a*b*c/2,3,78.89,5.36,634.2756,,,,OISO_33,Diatoms,3952,10,13
+OISO33-010-N12,Pseudo-nitzschia delicatissima,Parallelepiped 1/2,a*b*c/2,2.5,82.54,3.65,388.96975,,,,OISO_33,Diatoms,7905,10,13
+OISO33-010-N12,Pterosperma spp.,Sphere,(3.14128/6)*a^3,0,0,8.53,324.939488398427,,,,OISO_33,Flagellates,20,10,13
+OISO33-010-N12,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,63.23,12.62,9206.71421829796,,,,OISO_33,Diatoms,300,10,13
+OISO33-010-N12,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,6,10.75,589.89802625,,,,OISO_33,Diatoms,12516,10,13
+OISO33-010-N12,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.8,16.04,2667.0386966784,,,,OISO_33,Dinoflagellates,20,10,13
+OISO33-010-N12,Tripos pentagonus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),81.24,47.11,5.46,144673.365192292,,,,OISO_33,Dinoflagellates,20,10,13
+OISO33-010-N12,Undetermined Cryptophyceae < 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,8.63,4.24,81.2265313467734,,,,OISO_33,Flagellates,7905,10,13
+OISO33-010-N22,Asteromphalus hookeri,Cylinder,3.14128*(a^2)/4*b,0,15,66.36,51874.11155808,,,,OISO_33,Diatoms,40,10,24
+OISO33-010-N22,Azpeitia spp.,Cylinder,3.14128*(a^2)/4*b,0,16,32.91,13608.880644672,,,,OISO_33,Diatoms,1976,10,24
+OISO33-010-N22,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,13.6,43.8,21780.8502,,,,OISO_33,Diatoms,1317,10,24
+OISO33-010-N22,Chaetoceros bulbosus,Prism on elliptic base,3.14128*a*b*c/4,7,11.34,10.25,638.9716914,,,,OISO_33,Diatoms,20,10,24
+OISO33-010-N22,Chaetoceros dichaeta,Prism on elliptic base,3.14128*a*b*c/4,7.5,14.91,14.2,1247.0214078,,,,OISO_33,Diatoms,4611,10,24
+OISO33-010-N22,Chaetoceros pendulus,Prism on elliptic base,3.14128*a*b*c/4,10.15,13.945,18.925,2118.9154851132,,,,OISO_33,Diatoms,1976,10,24
+OISO33-010-N22,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,71.74,23.7,31644.972475992,,,,OISO_33,Diatoms,1317,10,24
+OISO33-010-N22,Dactyliosolen antarcticus,Cylinder,3.14128*(a^2)/4*b,0,64.62,10.65,5755.894526574,,,,OISO_33,Diatoms,1317,10,24
+OISO33-010-N22,Dinophysis spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,25,53.9,50.14,35372.7237453333,,,,OISO_33,Dinoflagellates,20,10,24
+OISO33-010-N22,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,3,28.57,2.85,122.13675,,,,OISO_33,Diatoms,659,10,24
+OISO33-010-N22,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,6,50.21,10.85,1440.88,,,,OISO_33,Diatoms,25690,10,24
+OISO33-010-N22,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,56.57,14.33,9463.00661932464,,,,OISO_33,Diatoms,16468,10,24
+OISO33-010-N22,Gyrodinium cf. fusiforme,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),24.15,31.22,24.72,9820.51561340427,,,,OISO_33,Dinoflagellates,40,10,24
+OISO33-010-N22,Membraneis challengeri,Parallelepiped 1/2,a*b*c/2,33,184.5,65.52,199459.26,,,,OISO_33,Diatoms,1317,10,24
+OISO33-010-N22,Mesoporos perforatus,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,12,26.66,23.73,3974.610067008,,,,OISO_33,Dinoflagellates,1976,10,24
+OISO33-010-N22,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,14.285,5.265,207.048840009653,,,,OISO_33,Dinoflagellates,38865,10,24
+OISO33-010-N22,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,27.29,11.82,2039.49586566517,,,,OISO_33,Dinoflagellates,4611,10,24
+OISO33-010-N22,Octactis speculum,Sphere,(3.14128/6)*a^13,0,0,31.46,16301.649595149,,,,OISO_33,Flagellates,20,10,24
+OISO33-010-N22,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.45,2.92,1.84,279.802618796213,,,,OISO_33,Dinoflagellates,659,10,24
+OISO33-010-N22,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,430.75,18.39,114402.470352939,,,,OISO_33,Diatoms,659,10,24
+OISO33-010-N22,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,37,39.11,29630.0752766427,,,,OISO_33,Dinoflagellates,659,10,24
+OISO33-010-N22,Pseudo-nitzschia delicatissima,Parallelepiped 1/2,a*b*c/2,2.8,84.07,3.79,446.07542,,,,OISO_33,Diatoms,1976,10,24
+OISO33-010-N22,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,1.8,29.38,2.92,77.21064,,,,OISO_33,Diatoms,1976,10,24
+OISO33-010-N22,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,46.055,8.315,2364.23344004574,,,,OISO_33,Diatoms,659,10,24
+OISO33-010-N22,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,6.43,10.62,536.609784256,,,,OISO_33,Diatoms,17785,10,24
+OISO33-010-N22,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,8,13.46,1220.080062816,,,,OISO_33,Diatoms,12516,10,24
+OISO33-010-N22,Thalassiosira tumida,Cylinder,3.14128*(a^2)/4*b,0,30,79.25,147967.540275,,,,OISO_33,Diatoms,20,10,24
+OISO33-010-N22,Thalassiothrix antarctica,Parallelepiped,a*b*c,5,977.01,8.02,39178.101,,,,OISO_33,Diatoms,20,10,24
+OISO33-010-N22,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,16,46.4,21.34,8294.45350741333,,,,OISO_33,Dinoflagellates,659,10,24
+OISO33-010-N22,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15.38,9.75,765.4572939,,,,OISO_33,Flagellates,659,10,24
+OISO33-011-N08,Asteromphalus darwinii,Cylinder,3.14128*(a^2)/4*b,0,20,40.88,26248.13359616,,,,OISO_33,Diatoms,60,11,9
+OISO33-011-N12,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,8,23.27,13.95,2039.42263824,,,,OISO_33,Diatoms,100,11,13
+OISO33-011-N12,Chaetoceros spp. (spores),Prism on elliptic base,3.14128*a*b*c/4,4,10.205,12.875,410.22996436,,,,OISO_33,Diatoms,80,11,13
+OISO33-011-N12,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,62.87,28.19,39235.5974411452,,,,OISO_33,Diatoms,659,11,13
+OISO33-011-N12,Coscinodiscus spp.,Cylinder,3.14128*(a^2)/4*b,0,20,54.725,47788.96565924,,,,OISO_33,Diatoms,1317,11,13
+OISO33-011-N12,Dactyliosolen antarcticus,Cylinder,3.14128*(a^2)/4*b,0,76.01,13.4,10718.326619792,,,,OISO_33,Diatoms,12186,11,13
+OISO33-011-N12,Dinophysis spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,20,39.98,45.16,18905.2366263467,,,,OISO_33,Dinoflagellates,20,11,13
+OISO33-011-N12,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,6,39.275,11.125,1095.4596,,,,OISO_33,Diatoms,37547,11,13
+OISO33-011-N12,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,16.52,6.52,367.672064172373,,,,OISO_33,Dinoflagellates,17456,11,13
+OISO33-011-N12,Plagiotropis cf. lepidoptera,Parallelepiped 1/2,a*b*c/2,12,71.78,23.67,10194.1956,,,,OISO_33,Diatoms,329,11,13
+OISO33-011-N12,Pseudo-nitzschia cf. pungens,Parallelepiped 1/2,a*b*c/2,2,76.62,2.65,203.043,,,,OISO_33,Diatoms,329,11,13
+OISO33-011-N12,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,6.57,11.49,681.16462380324,,,,OISO_33,Diatoms,3623,11,13
+OISO33-011-N22,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,8,27.62,19.15,3322.99048288,,,,OISO_33,Diatoms,329,11,24
+OISO33-011-N22,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,40.79,44.11,41551.1664171053,,,,OISO_33,Dinoflagellates,20,11,24
+OISO33-014-N12,Centric diatoms < 10 µm,Cylinder,3.14128*(a^2)/4*b,0,5.89,9.17,423.26208353652,,,,OISO_33,Diatoms,659,14,13
+OISO33-014-N12,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,11.9,29.53,8615.164897328,,,,OISO_33,Diatoms,20,14,13
+OISO33-014-N12,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,5,7.37,7.27,210.38683534,,,,OISO_33,Diatoms,20,14,13
+OISO33-014-N12,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,3.1,16.51,6.12,156.61386,,,,OISO_33,Diatoms,20,14,13
+OISO33-014-N12,Leptocylindrus danicus,Cylinder,3.14128*(a^2)/4*b,0,21.33,5.35,479.451936861,,,,OISO_33,Diatoms,20,14,13
+OISO33-014-N12,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.58,11.41,857.447086096907,,,,OISO_33,Dinoflagellates,38865,14,13
+OISO33-014-N12,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,24.33,10.33,1148.592697344,,,,OISO_33,Dinoflagellates,4611,14,13
+OISO33-014-N12,Nanoneis hasleae,Parallelepiped,a*b*c,1.05,16.875,1.4,25.014,,,,OISO_33,Diatoms,120,14,13
+OISO33-014-N12,Oxytoxum curvatum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,68.85,16.97,9860.4521929168,,,,OISO_33,Dinoflagellates,40,14,13
+OISO33-014-N12,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),17.38,3.86,13.69,1633.88874428999,,,,OISO_33,Dinoflagellates,100,14,13
+OISO33-014-N12,Oxytoxum obliquum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11.515,4.77,6.315,1278.62586187383,,,,OISO_33,Dinoflagellates,20,14,13
+OISO33-014-N12,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.235,1.74,1.51,121.480224776833,,,,OISO_33,Dinoflagellates,2635,14,13
+OISO33-014-N12,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,2.55,27.395,5.1,178.081835,,,,OISO_33,Diatoms,329,14,13
+OISO33-014-N12,Podolampas palmipes,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),0,36.455,21.185,8135.63355309697,,,,OISO_33,Dinoflagellates,20,14,13
+OISO33-014-N12,Podolampas spinifera,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,51.99,15.57,6598.60970474088,,,,OISO_33,Dinoflagellates,20,14,13
+OISO33-014-N12,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,399.43,5.43,9262.09286511928,,,,OISO_33,Diatoms,80,14,13
+OISO33-014-N12,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,11.43,12.45,1416.20649059496,,,,OISO_33,Diatoms,1317,14,13
+OISO33-014-N12,Tripos lineatus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),24.96,31.8,1.58,4179.57629177941,,,,OISO_33,Dinoflagellates,20,14,13
+OISO33-014-N12,Tripos massiliensis,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),35.06,165.78,2.84,14808.5868763896,,,,OISO_33,Dinoflagellates,20,14,13
+OISO33-014-N12,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.2,6.5,269.862129333333,,,,OISO_33,Flagellates,329,14,13
+OISO33-014-N22,Brachidinium capitatum,(Rotational Ellipsoid (3 axes))+(cilinder)+(cilinder*4),(3.14128*a^2*b/12)+(3.14128*c^2*d/12)+(3.14128*c^2*e/12)*0.7,3,10.52,21.37,1271.73437796539,,,,OISO_33,Dinoflagellates,20,14,24
+OISO33-014-N22,Chaetoceros neglectus,Prism on elliptic base,3.14128*a*b*c/4,3,5.15,6.97,84.56836218,,,,OISO_33,Diatoms,329,14,24
+OISO33-014-N22,Karenia cf. papilionacea,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8,14.22,26.98,1606.892884224,,,,OISO_33,Dinoflagellates,329,14,24
+OISO33-014-N22,Oxytoxum cf. viride,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),10.81,3.14,6.2,359.825130240653,,,,OISO_33,Dinoflagellates,20,14,24
+OISO33-014-N22,Oxytoxum scolopax,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),10.49,12.89,6.89,1715.68356983703,,,,OISO_33,Dinoflagellates,329,14,24
+OISO33-014-N22,Syracosphaera spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.49,12.2,973.279326474667,,,,OISO_33,Coccolithophores,659,14,24
+OISO33-014-N8,Oxytoxum elongatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.08,2.17,4.13,164.726197872653,,,,OISO_33,Dinoflagellates,988,14,9
+OISO33-014-N8,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,5.58,5.38,126.83683844064,,,,OISO_33,Diatoms,1317,14,9
+OISO33-014-N8,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,29.48,16.68,4294.12785010176,,,,OISO_33,Dinoflagellates,691,14,9
+OISO33-014-N8,Tripos longipes,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),38.04,171.95,4.79,18281.5728261451,,,,OISO_33,Dinoflagellates,20,14,9
+OISO33-02-N07,Algirosphaera robusta,Sphere,(3.14128/6)*a^3,0,0,7.5,220.87125,,,,OISO_33,Coccolithophores,329,2,8
+OISO33-02-N07,Paleophalacroma unicinctum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,27,25,8834.85,,,,OISO_33,Dinoflagellates,329,2,8
+OISO33-02-N07,Tripos teres,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),38.715,55.1975,2.7555,15681.5808285914,,,,OISO_33,Dinoflagellates,329,2,8
+OISO33-02-N07,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,5,65.4433333333333,,,,OISO_33,Coccolithophores,659,2,8
+OISO33-02-N11,Coccolithus pelagicus,Sphere,(3.14128/6)*a^3,0,0,16.1,2184.90735661333,,,,OISO_33,Coccolithophores,20,2,12
+OISO33-02-N11,Dactyliosolen phuketensis,Cylinder,3.14128*(a^2)/4*b,0,50,8,2764.3264,,,,OISO_33,Diatoms,329,2,12
+OISO33-02-N11,Heterocapsa sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,8.16,4.72,95.17646159872,,,,OISO_33,Dinoflagellates,20,2,12
+OISO33-02-N11,Octactis octonaria var. pulchra,Sphere,(3.14128/6)*a^3,0,0,19.43,3840.37647487549,,,,OISO_33,Flagellates,20,2,12
+OISO33-02-N11,Planktoniella sol,Cylinder,3.14128*(a^2)/4*b,0,13,24.268,6012.54005694784,,,,OISO_33,Diatoms,659,2,12
+OISO33-02-N11,Undetermined phytoflagellates > 10 µm,Sphere,(3.14128/6)*a^3,0,0,11.825,874.145156518333,,,,OISO_33,Flagellates,329,2,12
+OISO33-02-N21,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,7.15,199.483583346667,,,,OISO_33,Coccolithophores,329,2,23
+OISO33-03-N11,Azadinium caudatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),22.96,18.8,22.83,3446.84537960736,,,,OISO_33,Dinoflagellates,20,3,12
+OISO33-03-N11,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,13,37.905,14588.659855368,,,,OISO_33,Diatoms,40,3,12
+OISO33-03-N11,Chaetoceros radicans,Prism on elliptic base,3.14128*a*b*c/4,4,10.37,7,223.5646777104,,,,OISO_33,Diatoms,60,3,12
+OISO33-03-N11,Cylindrotheca closterium,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.21,2.23,50.0141036505867,,,,OISO_33,Diatoms,40,3,12
+OISO33-03-N11,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,3,24.81,4.66,173.4219,,,,OISO_33,Diatoms,80,3,12
+OISO33-03-N11,Gyrodinium cf. fusiforme,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),13.26,16.44,13.05,1610.18011751664,,,,OISO_33,Dinoflagellates,659,3,12
+OISO33-03-N11,Nanoneis hasleae,Parallelepiped,a*b*c,1.04,12.01,1.235,16.4936,,,,OISO_33,Diatoms,1317,3,12
+OISO33-03-N11,Nitzschia bicapitata,Parallelepiped 1/2,a*b*c/2,4,18.6,6.36,236.592,,,,OISO_33,Diatoms,20,3,12
+OISO33-03-N11,Oxytoxum caudatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.495,2.7,2.32,327.349015468287,,,,OISO_33,Dinoflagellates,659,3,12
+OISO33-03-N11,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3.9,33.95,6.64,439.5846,,,,OISO_33,Diatoms,60,3,12
+OISO33-03-N11,Prorocentrum spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,5.94,19.48,8.08,489.48812149248,,,,OISO_33,Dinoflagellates,60,3,12
+OISO33-03-N11,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,54.38,59.88,102084.119079375,,,,OISO_33,Dinoflagellates,20,3,12
+OISO33-03-N11,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,81.29,10.58,7145.87009464592,,,,OISO_33,Diatoms,20,3,12
+OISO33-03-N11,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,8.55,17.925,2177.1920169216,,,,OISO_33,Diatoms,1317,3,12
+OISO33-03-N11,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,23.76,21.57,5787.64820728512,,,,OISO_33,Dinoflagellates,20,3,12
+OISO33-03-N11,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8,43.24,14.58,2640.514733568,,,,OISO_33,Dinoflagellates,659,3,12
+OISO33-03-N11,Tripos carriensis,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),36.75,221.01,4.64,22404.3743399399,,,,OISO_33,Dinoflagellates,20,3,12
+OISO33-03-N21,Azadinium sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,23.55,12.03,2005.61410335264,,,,OISO_33,Dinoflagellates,20,3,23
+OISO33-03-N21,Calcidiscus leptoporus,Sphere,(3.14128/6)*a^3,0,0,24.2,7419.95885077333,,,,OISO_33,Coccolithophores,659,3,23
+OISO33-03-N21,Dictyocha fibula,Sphere,(3.14128/6)*a^3,0,0,15.3,1875.12269976,,,,OISO_33,Flagellates,20,3,23
+OISO33-03-N21,Gonyaulax spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,24.49,21.45,5899.276838598,,,,OISO_33,Dinoflagellates,20,3,23
+OISO33-03-N21,Gyrodinium cf. fusiforme,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),14.98,18.26,14.36,3382.35324470571,,,,OISO_33,Dinoflagellates,20,3,23
+OISO33-03-N21,Lessardia elongata,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),12,8.2,13.14,674.0686159968,,,,OISO_33,Dinoflagellates,20,3,23
+OISO33-03-N21,Oxytoxum crassum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),33.13,6.77,27.46,13671.0506200082,,,,OISO_33,Dinoflagellates,20,3,23
+OISO33-03-N21,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),12.14,7.67,3.34,512.36485433968,,,,OISO_33,Dinoflagellates,40,3,23
+OISO33-03-N21,Podolampas palmipes,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),0,34.46,22.84,7824.7815937472,,,,OISO_33,Dinoflagellates,20,3,23
+OISO33-03-N21,Prorocentrum compressum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8,28.51,16.57,1978.63237826133,,,,OISO_33,Dinoflagellates,659,3,23
+OISO33-03-N21,Pterosperma spp.,Sphere,(3.14128/6)*a^3,0,0,6.85,168.277911496667,,,,OISO_33,Flagellates,40,3,23
+OISO33-03-N21,Tripos fusus,2 cylinders + 2 truncated cones,(3.14128*a^2/4*b)+(3.14128/12*d*(c^2+e^2+c*e))+(3.14128/12*g*(f^2+e^2+f*e))+(3.14128/4*h^2*i),8.465,145.395,5.24,11765.0752574605,,,,OISO_33,Dinoflagellates,40,3,23
+OISO33-03-N21,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,18.94,6.91,473.468911782987,,,,OISO_33,Flagellates,659,3,23
+OISO33-03-N7,Amphisolenia globigera,cone,(3.14128*a^2*b/12),0,235.16,9.23,5244.35710789883,,,,OISO_33,Dinoflagellates,20,3,8
+OISO33-03-N7,Oxytoxum curvatum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,73.03,15.44,9114.88705356971,,,,OISO_33,Dinoflagellates,20,3,8
+OISO33-03-N7,Pterosperma spp.,Sphere,(3.14128/6)*a^3,0,0,13.26,1220.63542855488,,,,OISO_33,Flagellates,329,3,8
+OISO33-03-N7,Roperia tesselata,Cylinder,3.14128*(a^2)/4*b,0,15.9,31.685,12567.5192546916,,,,OISO_33,Diatoms,40,3,8
+OISO33-03-N7,Thalassionema nitzschioides,Parallelepiped,a*b*c,3.3,259.64,6.37,5457.89244,,,,OISO_33,Diatoms,40,3,8
+OISO33-03-N7,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.31,11.02,846.246028194453,,,,OISO_33,Dinoflagellates,659,3,8
+OISO33-04-N09,Chaetoceros cf. contortus,Prism on elliptic base,3.14128*a*b*c/4,6.625,12.625,7.125,487.0517828125,,,,OISO_33,Diatoms,3830,4,9
+OISO33-04-N09,Haslea wawrikae,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,375,3,1766.97,,,,OISO_33,Diatoms,766,4,9
+OISO33-04-N09,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.54,2.28,3.38,306.013763820373,,,,OISO_33,Dinoflagellates,93,4,9
+OISO33-04-N09,Tripos concilians,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),35.099,80.8,7.78,17055.0463275417,,,,OISO_33,Dinoflagellates,47,4,9
+OISO33-04-N09,Tripos muelleri,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),55.4,246.47,20.19,150674.551505497,,,,OISO_33,Dinoflagellates,47,4,9
+OISO33-04-N09,Tripos teres,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),39.64,48.22,5.44,17501.3245606596,,,,OISO_33,Dinoflagellates,93,4,9
+OISO33-04-N09,Umbellosphaera tenuis,Sphere,(3.14128/6)*a^3,0,0,8,268.055893333333,,,,OISO_33,Coccolithophores,3064,4,9
+OISO33-04-N12,Asterodinium gracile,(Rotational Ellipsoid (3 axes))+(cilinder)+(cilinder*4),(3.14128/6*a*b*c)+(3.14128*(d^2)/4*e)+((3.14128*(f^2)/4*g)*4),5.8,11.13,20.635,2211.05365776509,,,,OISO_33,Dinoflagellates,40,4,13
+OISO33-04-N12,Chaetoceros simplex,Prism on elliptic base,3.14128*a*b*c/4,4.5,20.26,9.12,683.7290415,,,,OISO_33,Diatoms,60,4,13
+OISO33-04-N12,Chrysophyceae cysts,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12,12.5,981.65,,,,OISO_33,Flagellates,329,4,13
+OISO33-04-N12,Cochlodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,40.11,21.38,9598.94410088992,,,,OISO_33,Dinoflagellates,20,4,13
+OISO33-04-N12,Pselodinium vaubanii,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,63.64,15.76,8275.57151625899,,,,OISO_33,Dinoflagellates,20,4,13
+OISO33-04-N12,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,2,78.15,3.32,259.458,,,,OISO_33,Diatoms,40,4,13
+OISO33-04-N12,Rhizosolenia spp.,Cylinder,3.14128*(a^2)/4*b,0,395.001,13.85,59503.7586935457,,,,OISO_33,Diatoms,20,4,13
+OISO33-04-N12,Thalassiothrix antarctica,Parallelepiped,a*b*c,5,984.78,13.22,65093.958,,,,OISO_33,Diatoms,20,4,13
+OISO33-04-N12,Undetermined Calciodinelloideae,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15,13,1327.1908,,,,OISO_33,Dinoflagellates,659,4,13
+OISO33-04-N20,Thalassionema nitzschioides,Parallelepiped,a*b*c,4,77.67,8.15,2532.042,,,,OISO_33,Diatoms,40,4,21
+OISO33-04-N20,Tripos setaceus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),48.2,197.034,4.68,33213.9506197128,,,,OISO_33,Dinoflagellates,20,4,21
+OISO33-06-N09,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,4,11.3,5.95,206.85014672,,,,OISO_33,Diatoms,1317,6,9
+OISO33-06-N09,Choanoflagellates,Sphere,(3.14128/6)*a^3,0,0,4.65,52.63980327,,,,OISO_33,Choanoflagellates,329,6,9
+OISO33-06-N09,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,8,47.64,16.34,3807.3888,,,,OISO_33,Diatoms,41499,6,9
+OISO33-06-N09,Guinardia flaccida,Cylinder,3.14128*(a^2)/4*b,0,91.745,24.12,58165.5788915454,,,,OISO_33,Diatoms,329,6,9
+OISO33-06-N09,Octactis speculum,Sphere,(3.14128/6)*a^12,0,0,22.36,5852.89585562795,,,,OISO_33,Flagellates,60,6,9
+OISO33-06-N12,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,20,129.23,4.22,5453.506,,,,OISO_33,Diatoms,9222,6,13
+OISO33-06-N12,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,10,37.03,10768.47197188,,,,OISO_33,Diatoms,9222,6,13
+OISO33-06-N21,Asteromphalus darwinii,Cylinder,3.14128*(a^2)/4*b,0,15,41.985,22420.27246875,,,,OISO_33,Diatoms,329,6,23
+OISO33-06-N21,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,10.13,11.35,1024.820552141,,,,OISO_33,Diatoms,329,6,23
+OISO33-06-N21,Dactyliosolen mediterraneus,Cylinder,3.14128*(a^2)/4*b,0,83.33,7.06,3261.80085208016,,,,OISO_33,Diatoms,329,6,23
+OISO33-06-N21,Gyrodinium spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),0,28.79,12.72,1219.38624201984,,,,OISO_33,Dinoflagellates,1317,6,23
+OISO33-06-N21,Haslea sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,82.48,10.88,5111.65861898923,,,,OISO_33,Diatoms,329,6,23
+OISO33-06-N21,Leucocryptos marina,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,5.38,15.17,648.199715522827,,,,OISO_33,Flagellates,329,6,23
+OISO33-06-N21,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,4,20.2,6.9,234.192,,,,OISO_33,Diatoms,0,6,23
+OISO33-06-N21,Pseudo-nitzschia subcurvata,Parallelepiped 1/2,a*b*c/2,3,36.14,1.18,63.9678,,,,OISO_33,Diatoms,280,6,23
+OISO33-06-N21,Solenicola setigera,Sphere,(3.14128/6)*a^3,0,0,10.58,620.029569863893,,,,OISO_33,Flagellates,4940,6,23
+OISO33-06-N21,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,7,12.43,849.350516476,,,,OISO_33,Diatoms,988,6,23
+OISO33-06-N21,Tontonia spp.,Cone,3.14128*a^2*b/12,0,23.345,15.03,1439.99786103947,,,,OISO_33,Oligotrichs,40,6,23
+OISO33-08-N08,Centric diatoms < 10 µm,Cylinder,3.14128*(a^2)/4*b,0,4.945,7.88,248.9125632585,,,,OISO_33,Diatoms,3294,8,8
+OISO33-08-N08,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,12,11.7,15.8,1809.238003498,,,,OISO_33,Diatoms,1317,8,8
+OISO33-08-N08,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,28.625,25449.5189596903,,,,OISO_33,Oligotrichs,60,8,8
+OISO33-08-N08,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,163.62,46.04,282180.865477831,,,,OISO_33,Diatoms,40,8,8
+OISO33-08-N08,Dictyocha antarctica,Sphere,(3.14128/6)*a^3,0,0,17.25,2687.34049875,,,,OISO_33,Flagellates,20,8,8
+OISO33-08-N08,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,2.85,26.51,3.665,127.616645,,,,OISO_33,Diatoms,240,8,8
+OISO33-08-N08,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,7.75,33.155,10.525,1344.94955,,,,OISO_33,Diatoms,1317,8,8
+OISO33-08-N08,Gephirocapsa huxleyi,Sphere,(3.14128/6)*a^3,0,0,7.05,183.45212631,,,,OISO_33,Coccolithophores,6587,8,8
+OISO33-08-N08,Lessardia elongata,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),6.9,14.8,7.36,383.215809741067,,,,OISO_33,Dinoflagellates,200,8,8
+OISO33-08-N08,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,8.91,4.83,95.5885682161067,,,,OISO_33,Dinoflagellates,16468,8,8
+OISO33-08-N08,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,18.13,9.33,826.25954676216,,,,OISO_33,Dinoflagellates,3294,8,8
+OISO33-08-N08,Nitzschia bicapitata,Parallelepiped 1/2,a*b*c/2,3,13.37,4.93,100.94175,,,,OISO_33,Diatoms,8563,8,8
+OISO33-08-N08,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.73,2.69,2.935,264.5408219552,,,,OISO_33,Dinoflagellates,80,8,8
+OISO33-08-N08,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,2.8,14.37,3.76,75.64368,,,,OISO_33,Diatoms,5928,8,8
+OISO33-08-N08,Protoperidinium bipes,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,11.3,8.2,11.42,607.985356808267,,,,OISO_33,Dinoflagellates,659,8,8
+OISO33-08-N08,Protoperidinium cf. steinii,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),0,37.98,43.79,41045.8535560037,,,,OISO_33,Dinoflagellates,40,8,8
+OISO33-08-N08,Pseudo-nitzschia delicatissima,Parallelepiped 1/2,a*b*c/2,2.05,83.855,2.605,247.35008,,,,OISO_33,Diatoms,80,8,8
+OISO33-08-N08,Pseudo-nitzschia subcurvata,Parallelepiped 1/2,a*b*c/2,1,16.66,1.24,10.3292,,,,OISO_33,Diatoms,2635,8,8
+OISO33-08-N08,Synedra/Synedropsis,Parallelepiped 1/2,a*b*c/2,4.1,93.075,7.955,1512.455475,,,,OISO_33,Diatoms,40,8,8
+OISO33-08-N08,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,6.5,12.3,784.17048785,,,,OISO_33,Diatoms,240,8,8
+OISO33-08-N08,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,12.5,26.66,6977.1323474,,,,OISO_33,Diatoms,220,8,8
+OISO33-08-N08,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,16.32,15.32,2005.36339779584,,,,OISO_33,Dinoflagellates,1317,8,8
+OISO33-08-N08,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,10.1,32.815,20.91,3809.75875012053,,,,OISO_33,Dinoflagellates,80,8,8
+OISO33-08-N08,Tripos pentagonus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),84.5,59.21,6.19,161906.674011198,,,,OISO_33,Dinoflagellates,20,8,8
+OISO33-08-N08,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,3.72,26.95157927424,,,,OISO_33,Flagellates,68507,8,8
+OISO33-08-N12,Centric diatoms < 10 µm,Cylinder,3.14128*(a^2)/4*b,0,3.9,7.77,184.9069787292,,,,OISO_33,Diatoms,659,8,11
+OISO33-08-N12,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,10,27.01,5729.22431332,,,,OISO_33,Diatoms,40,8,11
+OISO33-08-N12,Chaetoceros pseudodichaeta,Prism on elliptic base,3.14128*a*b*c/4,4.25,15.745,7.705,426.312022182,,,,OISO_33,Diatoms,180,8,11
+OISO33-08-N12,Ciliates (conic),Cone,3.14128*a^2*b/12,0,28.5,20.71,3199.856194214,,,,OISO_33,Oligotrichs,659,8,11
+OISO33-08-N12,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,159.67,15.79,31263.25861719,,,,OISO_33,Diatoms,20,8,11
+OISO33-08-N12,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,6.45,33.56,9.86,1397.3592,,,,OISO_33,Diatoms,2635,8,11
+OISO33-08-N12,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,9.175,4.56,105.286455839267,,,,OISO_33,Dinoflagellates,26349,8,11
+OISO33-08-N12,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.19,8.59,667.74631409288,,,,OISO_33,Dinoflagellates,4611,8,11
+OISO33-08-N12,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,34.725,20.14,7264.09840105431,,,,OISO_33,Dinoflagellates,40,8,11
+OISO33-08-N12,Nitzschia bicapitata,Parallelepiped 1/2,a*b*c/2,2.4,13.415,5.075,98.787705,,,,OISO_33,Diatoms,12516,8,11
+OISO33-08-N12,Nitzschia spp.,Parallelepiped 1/2,a*b*c/2,8.8,68.59,15.61,4711.03556,,,,OISO_33,Diatoms,20,8,11
+OISO33-08-N12,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.165,8.6,5.195,265.751545218167,,,,OISO_33,Dinoflagellates,80,8,11
+OISO33-08-N12,Paralia sulcata,Cylinder,3.14128*(a^2)/4*b,0,7.76,10.17,630.30432188448,,,,OISO_33,Diatoms,60,8,11
+OISO33-08-N12,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,1.5,18.84,2.69,55.904925,,,,OISO_33,Diatoms,6587,8,11
+OISO33-08-N12,Plagiotropis cf. lepidoptera,Parallelepiped 1/2,a*b*c/2,12,66.2,23.365,9463.003375,,,,OISO_33,Diatoms,60,8,11
+OISO33-08-N12,Pseudo-nitzschia delicatissima,Parallelepiped 1/2,a*b*c/2,1.945,34.255,2.655,88.3133225,,,,OISO_33,Diatoms,120,8,11
+OISO33-08-N12,Pseudo-nitzschia subcurvata,Parallelepiped 1/2,a*b*c/2,1.05,20.76,1.215,13.241355,,,,OISO_33,Diatoms,3294,8,11
+OISO33-08-N12,Pterosperma spp.,Sphere,(3.14128/6)*a^3,0,0,11.28,847.60274912064,,,,OISO_33,Flagellates,659,8,11
+OISO33-08-N12,Synedra/Synedropsis,Parallelepiped 1/2,a*b*c/2,3.5,24.49,7.01,300.431075,,,,OISO_33,Diatoms,20,8,11
+OISO33-08-N12,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,6.03,9.745,445.318493886,,,,OISO_33,Diatoms,1976,8,11
+OISO33-08-N12,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,5,10.38,423.06916104,,,,OISO_33,Diatoms,4611,8,11
+OISO33-08-N12,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.13,12.63,1597.63317453336,,,,OISO_33,Dinoflagellates,60,8,11
+OISO33-08-N12,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,9.9,27.7,15.39,2209.576194936,,,,OISO_33,Dinoflagellates,40,8,11
+OISO33-08-N12,Tripos pentagonus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),76.14,50.26,7.14,120499.481760964,,,,OISO_33,Dinoflagellates,80,8,11
+OISO33-08-N12,Undetermined Cryptophyceae < 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,8.32,4.25,78.6785930666667,,,,OISO_33,Flagellates,7246,8,11
+OISO33-08-N12,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.04,6.78,289.76189520768,,,,OISO_33,Flagellates,1317,8,11
+OISO33-08-N12,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,3.53,23.0292351850933,,,,OISO_33,Flagellates,108689,8,11
+OISO33-08-N21,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,9.65,19.355,4404.15108825602,,,,OISO_33,Diatoms,60,8,23
+OISO33-08-N21,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,2.25,4.49,2.69,21.6434192,,,,OISO_33,Diatoms,1976,8,23
+OISO33-08-N21,Ciliates (conic),Cone,3.14128*a^2*b/13,0,163.92,74.7,239441.019073632,,,,OISO_33,Oligotrichs,1337,8,23
+OISO33-08-N21,Ciliates (conic),Cone,3.14128*a^2*b/12,0,38.62,28.19,8033.92594866141,,,,OISO_33,Oligotrichs,1337,8,23
+OISO33-08-N21,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,13.46,1276.70505671701,,,,OISO_33,Oligotrichs,3952,8,23
+OISO33-08-N21,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,30.6,8.16,1600.1047037952,,,,OISO_33,Diatoms,659,8,23
+OISO33-08-N21,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,4,47.865,8.005,1394.51095,,,,OISO_33,Diatoms,60,8,23
+OISO33-08-N21,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,4.3,29.04,8.77,404.942472,,,,OISO_33,Diatoms,2635,8,23
+OISO33-08-N21,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,7.07,5.54,118.578970374293,,,,OISO_33,Dinoflagellates,57309,8,23
+OISO33-08-N21,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,23.9,14.975,2793.08268547088,,,,OISO_33,Dinoflagellates,3294,8,23
+OISO33-08-N21,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),2.19,17.31,6.03,167.9132978916,,,,OISO_33,Dinoflagellates,20,8,23
+OISO33-08-N21,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,2.9,13.38,4.885,104.650295,,,,OISO_33,Diatoms,13833,8,23
+OISO33-08-N21,Prorocentrum cf. balticum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,3.05,10.21,9.62,156.6804811248,,,,OISO_33,Dinoflagellates,3294,8,23
+OISO33-08-N21,Pseudo-nitzschia delicatissima,Parallelepiped 1/2,a*b*c/2,1.9,43.07,2.12,86.74298,,,,OISO_33,Diatoms,1317,8,23
+OISO33-08-N21,Pseudo-nitzschia pseudodelicatissima,Parallelepiped 1/2,a*b*c/2,1.8,36.095,2.07,67.301955,,,,OISO_33,Diatoms,2635,8,23
+OISO33-08-N21,Strombidium coronatum,Cone,3.14128*a^2*b/12,0,49.8,22.695,6694.3346338276,,,,OISO_33,Oligotrichs,60,8,23
+OISO33-08-N21,Synedra/Synedropsis,Parallelepiped 1/2,a*b*c/2,3.75,34.465,6.235,400.158225,,,,OISO_33,Diatoms,659,8,23
+OISO33-08-N21,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,9.97,8.33,543.29013475156,,,,OISO_33,Diatoms,1317,8,23
+OISO33-08-N21,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,10,28.995,20.72,3503.98920406667,,,,OISO_33,Dinoflagellates,659,8,23
+OISO33-08-N21,Tripos pentagonus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),77.065,64.11,7.325,127618.149480205,,,,OISO_33,Dinoflagellates,20,8,23
+OISO33-08-N21,Umbellosphaera irregularis,Sphere,(3.14128/6)*a^3,0,0,12.11,929.843882494614,,,,OISO_33,Coccolithophores,60,8,23
+OISO33-08-N21,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.87,6.3,292.001110060027,,,,OISO_33,Flagellates,2635,8,23
+OISO33-08-N21,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,3.3,18.81469656,,,,OISO_33,Flagellates,139649,8,23
+OISO33-A3-N12,Chaetoceros neglectus,Prism on elliptic base,3.14128*a*b*c/4,3.1,5.22,9.55,121.361860692,,,,OISO_33,Diatoms,659,A3,13
+OISO33-A3-N12,Corethron inerme,Cylinder,3.14128*(a^2)/4*b,0,76.84,24.49,38664.6856661799,,,,OISO_33,Diatoms,8563,A3,13
+OISO33-A3-N12,Eucampia antarctica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,20,47.33,42.85,45498.1308987073,,,,OISO_33,Diatoms,1317,A3,13
+OISO33-A3-N12,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,4,3.34,17.04,117.5012,,,,OISO_33,Diatoms,150847,A3,13
+OISO33-A3-N12,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,5,8.77,22.68,537.601,,,,OISO_33,Diatoms,40841,A3,13
+OISO33-A3-N12,Gephirocapsa huxleyi,Sphere,(3.14128/6)*a^3,0,0,5.645,94.2947736726533,,,,OISO_33,Coccolithophores,200910,A3,13
+OISO33-A3-N12,Gyrodinium spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),0,51.08,17.77,4222.32002904475,,,,OISO_33,Dinoflagellates,40,A3,13
+OISO33-A3-N12,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.67,12.61,1054.78072976883,,,,OISO_33,Dinoflagellates,30960,A3,13
+OISO33-A3-N12,Odontella weissflogii,Cylinder,3.14128*(a^2)/4*b,0,46.08,29.74,32006.7116067226,,,,OISO_33,Diatoms,20,A3,13
+OISO33-A3-N12,Oxytoxum spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11.87,5.86,9.17,800.632039258653,,,,OISO_33,Dinoflagellates,659,A3,13
+OISO33-A3-N12,Phaeocystis spp.,Sphere,(3.14128/6)*a^3,0,0,5.24,75.3267551624534,,,,OISO_33,Flagellates,659,A3,13
+OISO33-A3-N12,Plagiotropis cf. lepidoptera,Parallelepiped 1/2,a*b*c/2,10,17.895,26.025,2051.14775,,,,OISO_33,Diatoms,7246,A3,13
+OISO33-A3-N12,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,282.88,16.47,60260.9674334054,,,,OISO_33,Diatoms,691,A3,13
+OISO33-A3-N12,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,26.24,27.52,10404.3771994658,,,,OISO_33,Dinoflagellates,20,A3,13
+OISO33-A3-N12,Thalassiosira eccentrica,Cylinder,3.14128*(a^2)/4*b,0,20,32.32,16406.62900736,,,,OISO_33,Diatoms,20,A3,13
+OISO33-A3-N12,Thalassiosira oliveriana,Cylinder,3.14128*(a^2)/4*b,0,25,61.099,73291.712797033,,,,OISO_33,Diatoms,659,A3,13
+OISO33-A3-N12,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,7.31,9.59,527.96027841452,,,,OISO_33,Diatoms,5270,A3,13
+OISO33-A3-N22,Actinocyclus spp.,Cylinder,3.14128*(a^2)/4*b,0,17.5,36.695,19037.71251892,,,,OISO_33,Diatoms,60,A3,24
+OISO33-A3-N22,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,20,41.803,27523.7096789392,,,,OISO_33,Diatoms,20,A3,24
+OISO33-A3-N22,Gyrodinium spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),0,58.88,23.45,8475.76483831467,,,,OISO_33,Dinoflagellates,40,A3,24
+OISO33-A3-N22,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,22.325,20.365,5630.38628805922,,,,OISO_33,Dinoflagellates,80,A3,24
+OISO33-A3-N8,Chaetoceros curvisetus,Prism on elliptic base,3.14128*a*b*c/4,4,13,5,166.48784,,,,OISO_33,Diatoms,2635,A3,9
+OISO33-A3-N8,Mesodinium rubrum,Sphere,(3.14128/6)*a^3,0,13.94,10.94,685.499851191253,,,,OISO_33,Oligotrichs,659,A3,9
+OISO33-A3-N8,Pleurosigma spp.,Parallelepiped 1/2,a*b*c/2,14.3,131.35,22.03,20689.529575,,,,OISO_33,Diatoms,20,A3,9
+OISO33-E0-N08,Azpeitia tabularis,Cylinder,3.14128*(a^2)/4*b,0,15,31.22,12400.1651674656,,,,OISO_33,Diatoms,80,E0,9
+OISO33-E0-N08,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,12.41,20.225,4686.70626006568,,,,OISO_33,Diatoms,2306,E0,9
+OISO33-E0-N08,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,8.05,15.085,17.31,1688.3168683166,,,,OISO_33,Diatoms,40,E0,9
+OISO33-E0-N08,Chaetoceros bulbosus,Prism on elliptic base,3.14128*a*b*c/4,6,8.84,15.53,674.54433144,,,,OISO_33,Diatoms,200,E0,9
+OISO33-E0-N08,Corethron inerme,Cylinder,3.14128*(a^2)/4*b,0,91.79,30.13,64801.5096657064,,,,OISO_33,Diatoms,620,E0,9
+OISO33-E0-N08,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,30.415,8.04,1547.7044074188,,,,OISO_33,Diatoms,12845,E0,9
+OISO33-E0-N08,Coscinodiscus spp.,Cylinder,3.14128*(a^2)/4*b,0,22,53.88,50156.186990976,,,,OISO_33,Diatoms,40,E0,9
+OISO33-E0-N08,Dactyliosolen mediterraneus,Cylinder,3.14128*(a^2)/4*b,0,67.08,9.6,4854.921117696,,,,OISO_33,Diatoms,20,E0,9
+OISO33-E0-N08,Eucampia antarctica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14.65,23.205,29.85,10892.7194971946,,,,OISO_33,Diatoms,1976,E0,9
+OISO33-E0-N08,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,4.7,32.88,7.65,590.91184,,,,OISO_33,Diatoms,3294,E0,9
+OISO33-E0-N08,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,50.95,14.31,8981.72183275416,,,,OISO_33,Diatoms,329,E0,9
+OISO33-E0-N08,Haslea sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14,121.4,29.295,59068.4150954315,,,,OISO_33,Diatoms,40,E0,9
+OISO33-E0-N08,Lessardia elongata,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.2,15.4,7.37,477.075894919733,,,,OISO_33,Dinoflagellates,659,E0,9
+OISO33-E0-N08,Membraneis challengeri,Parallelepiped 1/2,a*b*c/2,15.9,196.45,38.11,59519.340525,,,,OISO_33,Diatoms,20,E0,9
+OISO33-E0-N08,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.91,8.14,439.52197314592,,,,OISO_33,Dinoflagellates,14163,E0,9
+OISO33-E0-N08,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,22.3,17.01,3378.0719010024,,,,OISO_33,Dinoflagellates,329,E0,9
+OISO33-E0-N08,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,45.54,16.38,5961.15600653517,,,,OISO_33,Dinoflagellates,659,E0,9
+OISO33-E0-N08,Octactis speculum,Sphere,(3.14128/6)*a^4,0,0,14.81,1700.67205055341,,,,OISO_33,Flagellates,988,E0,9
+OISO33-E0-N08,Odontella weissflogii,Cylinder,3.14128*(a^2)/4*b,0,44.34,29.98,31876.6942466268,,,,OISO_33,Diatoms,120,E0,9
+OISO33-E0-N08,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,4.07,9.76,4.66,92.555056,,,,OISO_33,Diatoms,659,E0,9
+OISO33-E0-N08,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3.7,27.31,6.68,334.70715,,,,OISO_33,Diatoms,1647,E0,9
+OISO33-E0-N08,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,373.15,19.88,115814.480648675,,,,OISO_33,Diatoms,120,E0,9
+OISO33-E0-N08,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,234.94,12.92,30798.4350668531,,,,OISO_33,Diatoms,165,E0,9
+OISO33-E0-N08,Protoperidinium bipes,Cone + (2 cones -30%),(3.14128*a^2*b/12)+(3.14128*c^2*d/6)*0.7,14.4,10.7,14.3,1338.02933638987,,,,OISO_33,Dinoflagellates,60,E0,9
+OISO33-E0-N08,Pseudo-nitzschia heimii,Parallelepiped 1/2,a*b*c/2,2.9,74.91,5.57,593.64344,,,,OISO_33,Diatoms,240,E0,9
+OISO33-E0-N08,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,50.925,16.885,10830.656005884,,,,OISO_33,Diatoms,329,E0,9
+OISO33-E0-N08,Solenicola setigera,Sphere,(3.14128/6)*a^3,0,0,4.395,51.98414195796,,,,OISO_33,Flagellates,100,E0,9
+OISO33-E0-N08,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,7,15.54,1718.5844715,,,,OISO_33,Diatoms,1317,E0,9
+OISO33-E0-N08,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,21.65,67.72,70482.0160379208,,,,OISO_33,Diatoms,160,E0,9
+OISO33-E0-N08,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,31.3,26.93,16022.4855169035,,,,OISO_33,Dinoflagellates,988,E0,9
+OISO33-E0-N08,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15.18,8.545,705.30355122596,,,,OISO_33,Flagellates,988,E0,9
+OISO33-E0-N08,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,5.505,101.84303601084,,,,OISO_33,Flagellates,49075,E0,9
+OISO33-E0-N12,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,8.5,17.95,2285.546166968,,,,OISO_33,Diatoms,4611,E0,13
+OISO33-E0-N12,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,7,12.68,13.02,907.559141664,,,,OISO_33,Diatoms,140,E0,13
+OISO33-E0-N12,Chaetoceros bulbosus,Prism on elliptic base,3.14128*a*b*c/4,6.5,9.33,21.915,1040.735003042,,,,OISO_33,Diatoms,1317,E0,13
+OISO33-E0-N12,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,2,8.15,2.12,27.13751792,,,,OISO_33,Diatoms,6587,E0,13
+OISO33-E0-N12,Corethron inerme,Cylinder,3.14128*(a^2)/4*b,0,83.81,35.1,77798.451514212,,,,OISO_33,Diatoms,900,E0,13
+OISO33-E0-N12,Corethron pennatum,Cylinder,3.14128*(a^2)/4*b,0,34.2,7.85,1655.05365414,,,,OISO_33,Diatoms,25031,E0,13
+OISO33-E0-N12,Corethron sp.,Cylinder,3.14128*(a^2)/4*b,0,41.22,9.295,2773.0596413718,,,,OISO_33,Diatoms,5928,E0,13
+OISO33-E0-N12,Eucampia antarctica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14.75,23.94,41.27,19816.4624503885,,,,OISO_33,Diatoms,1976,E0,13
+OISO33-E0-N12,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,2.2,16.8,3.69,66.6862,,,,OISO_33,Diatoms,8563,E0,13
+OISO33-E0-N12,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,6.1,39.01,12.335,1267.915815,,,,OISO_33,Diatoms,23055,E0,13
+OISO33-E0-N12,Gephirocapsa huxleyi,Sphere,(3.14128/6)*a^3,0,0,6.59,149.871699658213,,,,OISO_33,Coccolithophores,114618,E0,13
+OISO33-E0-N12,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,54.11,20.2,15390.6068722609,,,,OISO_33,Diatoms,200,E0,13
+OISO33-E0-N12,Membraneis challengeri,Parallelepiped 1/2,a*b*c/2,16,112.57,25.26,25591.6638,,,,OISO_33,Diatoms,180,E0,13
+OISO33-E0-N12,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10.265,5.1,145.895129746613,,,,OISO_33,Dinoflagellates,36888,E0,13
+OISO33-E0-N12,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.695,13.325,1991.11390382684,,,,OISO_33,Dinoflagellates,1317,E0,13
+OISO33-E0-N12,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,37.16,23.74,10964.5934516194,,,,OISO_33,Dinoflagellates,20,E0,13
+OISO33-E0-N12,Navicula spp.,Parallelepiped 1/2,a*b*c/2,3.85,32.98,7.295,477.323535,,,,OISO_33,Diatoms,659,E0,13
+OISO33-E0-N12,Octactis speculum,Sphere,(3.14128/6)*a^6,0,0,16.39,2305.11321003539,,,,OISO_33,Flagellates,659,E0,13
+OISO33-E0-N12,Octactis speculum,Sphere,(3.14128/6)*a^8,0,0,17.16,2645.49685390848,,,,OISO_33,Flagellates,659,E0,13
+OISO33-E0-N12,Octactis speculum,Sphere,(3.14128/6)*a^10,0,0,19.28,3752.11799610709,,,,OISO_33,Flagellates,659,E0,13
+OISO33-E0-N12,Odontella weissflogii,Cylinder,3.14128*(a^2)/4*b,0,22.07,49.83,43035.8876843584,,,,OISO_33,Diatoms,40,E0,13
+OISO33-E0-N12,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,429.64,22.93,174984.142903385,,,,OISO_33,Diatoms,140,E0,13
+OISO33-E0-N12,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,358.115,15.43,66729.5995552939,,,,OISO_33,Diatoms,80,E0,13
+OISO33-E0-N12,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,24.75,30,11662.002,,,,OISO_33,Dinoflagellates,20,E0,13
+OISO33-E0-N12,Rhizosolenia cf. castracanei,Cylinder,3.14128*(a^2)/4*b,0,537.99,136.08,7823650.87865233,,,,OISO_33,Diatoms,20,E0,13
+OISO33-E0-N12,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,36.2,13.21,4970.11658763432,,,,OISO_33,Diatoms,659,E0,13
+OISO33-E0-N12,Synedra/Synedropsis,Parallelepiped 1/2,a*b*c/2,4,78.78,7.38,1162.7928,,,,OISO_33,Diatoms,20,E0,13
+OISO33-E0-N12,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,7.65,14.45,1253.0191636488,,,,OISO_33,Diatoms,5270,E0,13
+OISO33-E0-N12,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,13,51.82,27414.783941584,,,,OISO_33,Diatoms,40,E0,13
+OISO33-E0-N12,Undetermined Calciodinelloideae,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,23.33,16.56,3349.58345362944,,,,OISO_33,Dinoflagellates,20,E0,13
+OISO33-E0-N12,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15.11,5.88,273.51082238592,,,,OISO_33,Flagellates,659,E0,13
+OISO33-E0-N12,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,4.46,48.3414134107733,,,,OISO_33,Flagellates,108689,E0,13
+OISO33-E0-N22,Azpeitia tabularis,Cylinder,3.14128*(a^2)/4*b,0,12,33.32,10462.558262016,,,,OISO_33,Diatoms,80,E0,24
+OISO33-E0-N22,Chaetoceros borealis,Prism on elliptic base,3.14128*a*b*c/4,3.1,22.275,6.69,363.5440411104,,,,OISO_33,Diatoms,40,E0,24
+OISO33-E0-N22,Chaetoceros bulbosus,Prism on elliptic base,3.14128*a*b*c/4,7.2,13.79,15.98,1246.0061775168,,,,OISO_33,Diatoms,659,E0,24
+OISO33-E0-N22,Chaetoceros criophilus,Prism on elliptic base,3.14128*a*b*c/4,4.5,19.77,7.01,489.760616538,,,,OISO_33,Diatoms,20,E0,24
+OISO33-E0-N22,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,3,3.86,6.98,63.476159088,,,,OISO_33,Diatoms,1976,E0,24
+OISO33-E0-N22,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,13.96,1424.33338456235,,,,OISO_33,Oligotrichs,659,E0,24
+OISO33-E0-N22,Corethron inerme,Cylinder,3.14128*(a^2)/4*b,0,88.815,28.04,49794.9635084253,,,,OISO_33,Diatoms,480,E0,24
+OISO33-E0-N22,Corethron sp.,Cylinder,3.14128*(a^2)/4*b,0,41.13,7.88,2140.47419420076,,,,OISO_33,Diatoms,4611,E0,24
+OISO33-E0-N22,Dactyliosolen antarcticus,Cylinder,3.14128*(a^2)/4*b,0,30.06,25.34,15158.2426631395,,,,OISO_33,Diatoms,20,E0,24
+OISO33-E0-N22,Eucampia antarctica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,14.65,23.23,38.515,16014.2468054097,,,,OISO_33,Diatoms,1976,E0,24
+OISO33-E0-N22,Fragilariopsis cf. cylindrus,Parallelepiped 1/2,a*b*c/2,2,17.41,2.95,51.3595,,,,OISO_33,Diatoms,7246,E0,24
+OISO33-E0-N22,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,4.6,35.12,9.78,692.2885,,,,OISO_33,Diatoms,38865,E0,24
+OISO33-E0-N22,Gephirocapsa huxleyi,Sphere,(3.14128/6)*a^3,0,0,6.18,123.57221294016,,,,OISO_33,Coccolithophores,216061,E0,24
+OISO33-E0-N22,Haslea sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,9.5,79.63,6.41,1713.43585546632,,,,OISO_33,Diatoms,300,E0,24
+OISO33-E0-N22,Membraneis challengeri,Parallelepiped 1/2,a*b*c/2,15,172.75,33.05,48547.06875,,,,OISO_33,Diatoms,60,E0,24
+OISO33-E0-N22,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,14.595,8.465,553.627183066467,,,,OISO_33,Dinoflagellates,67848,E0,24
+OISO33-E0-N22,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,18.76,11.58,1295.2955936304,,,,OISO_33,Dinoflagellates,6587,E0,24
+OISO33-E0-N22,Navicula spp.,Parallelepiped 1/2,a*b*c/2,4.1,41.19,8.265,779.095875,,,,OISO_33,Diatoms,40,E0,24
+OISO33-E0-N22,Octactis speculum,Sphere,(3.14128/6)*a^11,0,0,20.01,4194.65903513688,,,,OISO_33,Flagellates,1976,E0,24
+OISO33-E0-N22,Octactis speculum,Sphere,(3.14128/6)*a^7,0,0,16.56,2377.58688350208,,,,OISO_33,Flagellates,1976,E0,24
+OISO33-E0-N22,Octactis speculum,Sphere,(3.14128/6)*a^5,0,0,16.04,2160.57074215765,,,,OISO_33,Flagellates,1976,E0,24
+OISO33-E0-N22,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,375.745,14.89,65130.1837173183,,,,OISO_33,Diatoms,40,E0,24
+OISO33-E0-N22,Proboscia inermis,Cylinder,3.14128*(a^2)/4*b,0,322.69,13.42,45639.1131414011,,,,OISO_33,Diatoms,20,E0,24
+OISO33-E0-N22,Prorocentrum spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7.25,16.835,15.81,999.258549749334,,,,OISO_33,Dinoflagellates,3294,E0,24
+OISO33-E0-N22,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,21.8,20.94,5004.5524722624,,,,OISO_33,Dinoflagellates,659,E0,24
+OISO33-E0-N22,Pseudo-nitzschia heimii,Parallelepiped 1/2,a*b*c/2,2,85.32,3.3,281.556,,,,OISO_33,Diatoms,80,E0,24
+OISO33-E0-N22,Rhizosolenia chunii,Cylinder,3.14128*(a^2)/4*b,0,45.45,14.155,7277.9334512936,,,,OISO_33,Diatoms,7246,E0,24
+OISO33-E0-N22,Thalassiosira gracilis,Cylinder,3.14128*(a^2)/4*b,0,7.91,14.01,1078.998816924,,,,OISO_33,Diatoms,14492,E0,24
+OISO33-E0-N22,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,11.11,13.505,1531.60024009018,,,,OISO_33,Diatoms,659,E0,24
+OISO33-E0-N22,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,20.525,21.04,4763.19775316229,,,,OISO_33,Dinoflagellates,659,E0,24
+OISO33-E0-N22,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,9.5,31.11,19.615,3080.17838681867,,,,OISO_33,Dinoflagellates,60,E0,24
+OISO33-E0-N22,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,11.95,6.925,317.545863159667,,,,OISO_33,Flagellates,659,E0,24
+OISO33-E0-N22,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,3.1,15.5969787466667,,,,OISO_33,Flagellates,198275,E0,24
+OISO33-FS-N20,Dactyliosolen fragilissimus,Cylinder,3.14128*(a^2)/4*b,0,65,5,1276.145,,,,OISO_33,Diatoms,659,FS,20
+OISO33-FS-N24,Azpeitia tabularis,Cylinder,3.14128*(a^2)/4*b,0,14,35.24,14006.155813248,,,,OISO_33,Diatoms,40,FS,23
+OISO33-FS-N24,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,8,10.35,26.83,1744.60722768,,,,OISO_33,Diatoms,9881,FS,23
+OISO33-FS-N24,Dactyliosolen fragilissimus,Cylinder,3.14128*(a^2)/4*b,0,84.21,5.775,2278.409865963,,,,OISO_33,Diatoms,659,FS,23
+OISO33-FS-N24,Fragilariopsis kerguelensis,Parallelepiped 1/2,a*b*c/2,10,5.48,26.34,721.716,,,,OISO_33,Diatoms,54674,FS,23
+OISO33-FS-N24,Membraneis challengeri,Parallelepiped 1/2,a*b*c/2,26.87,25,65.64,22046.835,,,,OISO_33,Diatoms,160,FS,23
+OISO33-FS-N24,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,293.99,17.41,69980.4544405171,,,,OISO_33,Diatoms,40,FS,23
+OISO33-FS-N24,Rhizosolenia simplex,Cylinder,3.14128*(a^2)/4*b,0,456.1,9.36,31380.3965659392,,,,OISO_33,Diatoms,20,FS,23
+OISO33-FS-N24,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,20,49.47,38437.97272776,,,,OISO_33,Diatoms,1976,FS,23
+OISO33-FS-N24,Thalassiosira tumida,Cylinder,3.14128*(a^2)/4*b,0,40,115.74,420797.94020928,,,,OISO_33,Diatoms,20,FS,23

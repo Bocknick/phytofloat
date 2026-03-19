@@ -1,0 +1,1259 @@
+cruise,station,bottle,common_name,taxon,shape,cells_L,formula,length_1,length_2,width,height,diam_1,diam_2,biovolume
+PERLE_0,1,4,,Ceratium horridum + allied species,Girdle diameter,20.2020202020202,0.32437*d^3.0474,0,0,0,0,44.2,0,33519.7294349771
+PERLE_0,1,4,,Ciliate (spheric),Sphere,50.5050505050505,π/6*d^3,0,0,0,0,28.05,0,14127.110415
+PERLE_0,1,4,,"Gymnodiniales (2 cones, large)",2 cones,30.3030303030303,π/12*d^2*h,0,0,0,79.05,21.675,0,9788.31729
+PERLE_0,1,4,,Gymnodiniales (small),Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,20.4,0,0,0,17.85,13.668,2605.991506272
+PERLE_0,1,4,,Gyrodinium spp. (small),2 cones,10.1010101010101,π/12*d^2*h,0,0,0,51,25.5,0,8677.58625
+PERLE_0,1,4,,Heterocapsa spp.,Cone + half sphere,10.1010101010101,π/12*d^2*(h+d/2),0,0,0,51,25.5,0,10852.5099375
+PERLE_0,1,4,,Microalgal colony,Sphere,50.5050505050505,π/6*d^3,0,0,0,0,51,0,69420.69
+PERLE_0,1,4,,Nitzschioid with bicapitated valve ends,Half parallelepiped,50.5050505050505,l*w*h*0.5,63.75,0,5.1,5.1,0,0,829.06875
+PERLE_0,1,4,,Peridiniales (large),Prolate spheroid,10.1010101010101,π/6*d^2*l,76.5,0,0,0,51,0,104131.035
+PERLE_0,1,4,,Peridiniales (small),sphere - 20 percent,10.1010101010101,π/6*d^3*0.8,0,0,0,0,40.8,0,28434.714624
+PERLE_0,1,4,,Thalassiosira spp.,Cylinder,10.1010101010101,π/4*d^2*h,0,0,0,25.5,51,0,52092.0477
+PERLE_0,1,4,,Thalassiothrix spp.,Parallelepiped,20.2020202020202,l*w*h,234.6,0,5.1,5.1,0,0,6101.946
+PERLE_0,1,4,,Tintinid,Prolate spheroid,20.2020202020202,π/6*d^2*l,35.7,0,0,0,30.6,0,17494.01388
+PERLE_0,1,4,,Unidentified Autotrophic cell,Prolate spheroid,20.2020202020202,π/6*d^2*l,29.325,0,0,0,22.95,0,8261.06211
+PERLE_0,1,4,,Unidentified cell,Prolate spheroid,101.010101010101,π/6*d^2*l,25.5,0,0,0,20.4,0,5553.6552
+PERLE_0,1,4,,Unidentified cell,Sphere,101.010101010101,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,1,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,272.727272727273,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_0,1,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,272.727272727273,π/6*d^2*l,45.9,0,0,0,35.7,0,30614.52429
+PERLE_0,1,6,,Ciliate (large cone),Cone,47.979797979798,π/12*d^2*h,0,0,0,61.2,40.8,0,24436.08288
+PERLE_0,1,6,,Ciliate (small cone),Cone,58.0808080808081,π/12*d^2*h,0,0,0,45.9,38.25,0,17650.2104325
+PERLE_0,1,6,,Ciliate (spheric),Prolate spheroid,169.191919191919,π/6*d^2*l,61.2,0,0,0,45.9,0,67476.91068
+PERLE_0,1,6,,Ciliate (spheric),Sphere,169.191919191919,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,1,6,,Cladopyxis spp.,Sphere,2.52525252525253,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_0,1,6,,Coscinodiscus spp.,Cylinder,2.52525252525253,π/4*d^2*h,0,0,0,30.6,61.2,0,90015.0584256
+PERLE_0,1,6,,Diplopsalis spp.,Sphere,7.57575757575758,π/6*d^3,0,0,0,0,33.15,0,19064.65699125
+PERLE_0,1,6,,Fragilaria spp.,Half parallelepiped,10.1010101010101,l*w*h*0.5,30.6,0,7.65,5.1,0,0,596.9295
+PERLE_0,1,6,,Gonyaulacales,Sphere - 10 percent,10.1010101010101,π/6*d^3*0.9,0,0,0,0,26.775,0,10578.4115180625
+PERLE_0,1,6,,Gonyaulacales,Prolate spheroid - 20 percent,10.1010101010101,π/6*d^2*l*0.8,25.5,0,0,0,20.4,0,4442.92416
+PERLE_0,1,6,,"Gymnodiniales (2 cones, small)",2 cones,25.2525252525253,π/12*d^2*h,0,0,0,30.6,12.75,0,1301.6379375
+PERLE_0,1,6,,Gymnodiniales (large),Flattended ellipsoid,15.1515151515152,π/6*l*d1*d2,71.4,0,0,0,30.6,20.502,23453.923556448
+PERLE_0,1,6,,Gymnodiniales (large),Cone + half sphere,15.1515151515152,π/12*d^2*(h+d/2),0,0,0,51,20.4,0,6667.7821056
+PERLE_0,1,6,,Gyrodinium spp. (large),Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,56.1,0,0,0,20.4,13.668,8190.259019712
+PERLE_0,1,6,,Gyrodinium spp. (small),2 cones,27.7777777777778,π/12*d^2*h,0,0,0,45.9,20.4,0,5275.97244
+PERLE_0,1,6,,Heterocapsa spp.,Cone + half sphere,2.52525252525253,π/12*d^2*(h+d/2),0,0,0,45.9,30.6,0,15002.5097376
+PERLE_0,1,6,,Kareniaceae,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,33.15,0,0,0,30.6,22.95,12189.5391618
+PERLE_0,1,6,,Licmophora spp. / Climacosphenia spp.,Half parallelepiped,7.57575757575758,l*w*h*0.5,76.5,0,10.2,5.1,0,0,1989.765
+PERLE_0,1,6,,Naviculoid (large),Parallelepiped - 40 percent,2.52525252525253,I*h*w*0.6,76.5,0,20.4,10.2,0,0,9550.872
+PERLE_0,1,6,,Oxytoxum spp. (large),2 cones,22.7272727272727,π/12*d^2*h,0,0,0,82.875,19.125,0,7909.619866875
+PERLE_0,1,6,,Peridiniales (large),Prolate spheroid - 20 percent,25.2525252525253,π/6*d^2*l*0.8,61.2,0,0,0,51,0,66643.8624
+PERLE_0,1,6,,Peridiniales (small),sphere - 20 percent,7.57575757575758,π/6*d^3*0.8,0,0,0,0,29.325,0,11096.8972965
+PERLE_0,1,6,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,20.2020202020202,l*w*h*0.5,84.15,0,2.55,2.55,0,0,290.1740625
+PERLE_0,1,6,,Pseudonitzschia spp. (seriata type),Half parallelepiped,15.1515151515152,l*w*h*0.5,76.5,0,5.1,5.1,0,0,994.8825
+PERLE_0,1,6,,Thalassiosira spp.,Cylinder,7.57575757575758,π/4*d^2*h,0,0,0,17.85,35.7,0,17867.5723611
+PERLE_0,1,6,,Tintinid,Sphere,10.1010101010101,π/6*d^3,0,0,0,0,51,0,69420.69
+PERLE_0,1,6,,Tintinid,Prolate spheroid,10.1010101010101,π/6*d^2*l,45.9,0,0,0,35.7,0,34016.1381
+PERLE_0,1,6,,Unidentified cell,Prolate spheroid,42.9292929292929,π/6*d^2*l,66.3,0,0,0,30.6,0,24297.2415
+PERLE_0,1,6,,Unidentified cell,Sphere,42.9292929292929,π/6*d^3,0,0,0,0,40.8,0,35543.39328
+PERLE_0,1,6,,Unidentified cell,Cone,42.9292929292929,π/12*d^2*h,0,0,0,35.7,25.5,0,6074.310375
+PERLE_0,1,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,361.111111111111,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,1,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,361.111111111111,π/6*d^2*l,35.7,0,0,0,20.4,0,8885.84832
+PERLE_0,1,6,,Unidentified pennal diatom (medium),Parallelepiped - 10 percent,15.1515151515152,l*w*h*0.8,81.6,0,10.2,10.2,0,0,6791.7312
+PERLE_0,1,6,,Unidentified pennal diatom (medium),Parallelepiped,15.1515151515152,l*w*h,127.5,0,7.65,3.825,0,0,3730.809375
+PERLE_0,1,6,,Unidentified pennal diatom (small),Parallelepiped,2.52525252525253,l*w*h,35.7,0,5.1,2.55,0,0,464.2785
+PERLE_0,1,12,,Alexandrium spp.,Prolate spheroid,40.4040404040404,π/6*d^2*l,26.775,0,0,0,22.95,0,7549.5000375
+PERLE_0,1,12,,Ceratium furca + allied species,Girdle diameter,20.2020202020202,2.3038*d^2.532,0,0,0,0,36.975,0,21547.0928676207
+PERLE_0,1,12,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,30.3030303030303,1.2375*d^2.5989,0,0,0,0,62.475,0,57515.0984621205
+PERLE_0,1,12,,Ceratocorys spp.,Sphere,5.05050505050505,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,1,12,,Ciliate (large cone),Cone,30.3030303030303,π/12*d^2*h,0,0,0,91.8,56.1,0,76223.91762
+PERLE_0,1,12,,Ciliate (small cone),Cone,85.8585858585859,π/12*d^2*h,0,0,0,38.25,28.05,0,8747.00694
+PERLE_0,1,12,,Dinophysis caudata,Flattended ellipsoid,30.3030303030303,π/6*l*d1*d2,66.3,0,0,0,40.8,24.48,34672.46694912
+PERLE_0,1,12,,Dinophysis spp.,Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,71.4,0,0,0,51,22.95,43757.320068
+PERLE_0,1,12,,Dinophysis tripos,Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,71.4,0,0,0,51,30.6,58343.093424
+PERLE_0,1,12,,Gonyaulacales,Sphere - 10 percent,75.7575757575758,π/6*d^3*0.9,0,0,0,0,51,0,62478.621
+PERLE_0,1,12,,Gonyaulacales,Prolate spheroid - 20 percent,75.7575757575758,π/6*d^2*l*0.8,40.8,0,0,0,38.25,0,24991.4484
+PERLE_0,1,12,,Gonyaulax spp. / Amylax spp.,Sphere - 25 percent,181.818181818182,π/6*d^3*0.75,0,0,0,0,51,0,52065.5175
+PERLE_0,1,12,,Gonyaulax spp. / Amylax spp.,(Cone + half sphere) - 25 percent,181.818181818182,π/12*d^2*(h+d/2)*0.75,0,0,0,66.3,43.35,0,32461.4850995531
+PERLE_0,1,12,,"Gymnodiniales (2 cones, large)",2 cones,106.060606060606,π/12*d^2*h,0,0,0,91.8,30.6,0,25199.71047
+PERLE_0,1,12,,"Gymnodiniales (2 cones, small)",2 cones,323.232323232323,π/12*d^2*h,0,0,0,35.7,15.3,0,2186.751735
+PERLE_0,1,12,,Gymnodiniales (small),Flattended ellipsoid,55.5555555555556,π/6*l*d1*d2,30.6,0,0,0,20.4,13.668,4467.414010752
+PERLE_0,1,12,,Gyrodinium spp. (large),2 cones,20.2020202020202,π/12*d^2*h,0,0,0,91.8,35.7,0,30614.52429
+PERLE_0,1,12,,Gyrodinium spp. (small),2 cones,90.9090909090909,π/12*d^2*h,0,0,0,25.5,12.75,0,1084.69828125
+PERLE_0,1,12,,Kareniaceae,Flattended ellipsoid,434.343434343434,π/6*l*d1*d2,30.6,0,0,0,25.5,19.125,7813.807155
+PERLE_0,1,12,,Oxytoxum spp. (large),2 cones,45.4545454545455,π/12*d^2*h,0,0,0,96.9,24.225,0,14921.109556875
+PERLE_0,1,12,,Oxytoxum spp. (small),2 cones,70.7070707070707,π/12*d^2*h,0,0,0,40.8,20.4,0,5553.6552
+PERLE_0,1,12,,Peridiniales (small),sphere - 20 percent,464.646464646465,π/6*d^3*0.8,0,0,0,0,25.5,0,6942.069
+PERLE_0,1,12,,Peridiniales (small),Prolate spheroid - 10 percent,464.646464646465,π/6*d^2*l*0.9,35.7,0,0,0,25.5,0,10933.758675
+PERLE_0,1,12,,Peridiniales (small),Prolate spheroid,464.646464646465,π/6*d^2*l,45.9,0,0,0,25.5,0,15619.65525
+PERLE_0,1,12,,Peridiniales (small),2 cones,464.646464646465,π/12*d^2*h,0,0,0,35.7,25.5,0,6074.310375
+PERLE_0,1,12,,Podolampas spp.,cone -10 percent,25.2525252525253,π/12*d^2*h*0.9,0,0,0,79.05,20.4,0,6693.022274625
+PERLE_0,1,12,,Prorocentrum gracile,Cone,25.2525252525253,π/12*d^2*h,0,0,0,40.8,15.3,0,2499.14484
+PERLE_0,1,12,,Protoperidinium spp.,Cone + half sphere,20.2020202020202,π/12*d^2*(h+d/2),0,0,0,66.3,51,0,62510.45724
+PERLE_0,1,12,,Pseudonitzschia spp. (seriata type),Half parallelepiped,30.3030303030303,l*w*h*0.5,102,0,5.1,5.1,0,0,1326.51
+PERLE_0,1,12,,Radiolarian,Sphere,5.05050505050505,π/6*d^3,0,0,0,0,44.37,0,45713.73262707
+PERLE_0,1,12,,Scrippsiella spp.,Cone + half sphere,161.616161616162,π/12*d^2*(h+d/2),0,0,0,33.15,25.5,0,7813.807155
+PERLE_0,1,12,,Thalassionema spp.,Parallelepiped,10.1010101010101,l*w*h,79.05,0,4.59,4.59,0,0,1793.44152
+PERLE_0,1,12,,Thalassiosira spp.,Cylinder,50.5050505050505,π/4*d^2*h,0,0,0,24.48,40.8,0,32005.35410688
+PERLE_0,1,12,,Unidentified cell,Sphere,55.5555555555556,π/6*d^3,0,0,0,0,61.2,0,119958.95232
+PERLE_0,1,12,,Unidentified cell,Prolate spheroid,55.5555555555556,π/6*d^2*l,66.3,0,0,0,40.8,0,57758.01408
+PERLE_0,1,12,,Unidentified dinoflagellate (conic),Cone,20.2020202020202,π/12*d^2*h,0,0,0,40.8,25.5,0,6942.069
+PERLE_0,1,12,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,838.383838383838,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,1,12,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid - 10 percent,838.383838383838,π/6*d^2*l*0.9,40.8,0,0,0,30.6,0,17993.842848
+PERLE_0,1,12,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,838.383838383838,π/6*d^2*l,35.7,0,0,0,20.4,0,7775.11728
+PERLE_0,1,12,,Warnowiaceae,Flattended ellipsoid,25.2525252525253,π/6*l*d1*d2,61.2,0,0,0,28.05,18.7935,16904.043118809
+PERLE_0,7,4,,Bacteriastrum spp.,Cylinder,80.8080808080808,π/4*d^2*h,0,0,0,51,20.4,0,16669.455264
+PERLE_0,7,4,,Chaetoceros spp.,Cylinder,171.717171717172,π/4*d^2*h,0,0,0,14.025,17.85,0,3509.7017137875
+PERLE_0,7,4,,Ciliate (large cone),Cone,40.4040404040404,π/12*d^2*h,0,0,0,76.5,20.4,0,8330.4828
+PERLE_0,7,4,,Ciliate (small cone),Cone,121.212121212121,π/12*d^2*h,0,0,0,35.7,25.5,0,6074.310375
+PERLE_0,7,4,,Ciliate (spheric),Sphere,60.6060606060606,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_0,7,4,,Fragilaria spp.,Half parallelepiped,30.3030303030303,l*w*h*0.5,40.8,0,7.65,7.65,0,0,1193.859
+PERLE_0,7,4,,Gymnodiniales (small),Flattended ellipsoid,151.515151515152,π/6*l*d1*d2,30.6,0,0,0,25.5,17.085,6980.3343918
+PERLE_0,7,4,,Licmophora spp. / Climacosphenia spp.,Half parallelepiped,30.3030303030303,l*w*h*0.5,45.9,0,9.5625,7.65,0,0,1492.32375
+PERLE_0,7,4,,Nitzschioid with bicapitated valve ends,Half parallelepiped,60.6060606060606,l*w*h*0.5,30.6,0,5.1,5.1,0,0,397.953
+PERLE_0,7,4,,Ostreopsidaceae,Flattended ellipsoid,111.111111111111,π/6*l*d1*d2,35.7,0,0,0,22.95,16.065,7195.64818896
+PERLE_0,7,4,,Oxytoxum spp. (small),Cone,10.1010101010101,π/12*d^2*h,0,0,0,45.9,15.3,0,2811.537945
+PERLE_0,7,4,,Peridiniales (large),sphere - 20 percent,10.1010101010101,π/6*d^3*0.8,0,0,0,0,56.1,0,73919.150712
+PERLE_0,7,4,,Thalassionema spp.,Parallelepiped,121.212121212121,l*w*h,66.3,0,6.12,6.4005,0,0,2597.041278
+PERLE_0,7,4,,Thalassiosira spp.,Cylinder,10.1010101010101,π/4*d^2*h,0,0,0,10.2,33.15,0,8803.5560613
+PERLE_0,7,4,,Thalassiothrix spp.,Parallelepiped,30.3030303030303,l*w*h,749.7,0,7.65,7.65,0,0,43874.31825
+PERLE_0,7,4,,Unidentified cell,Prolate spheroid,50.5050505050505,π/6*d^2*l,25.5,0,0,0,12.75,0,2169.3965625
+PERLE_0,7,4,,Unidentified pennal diatom (small),Half parallelepiped,10.1010101010101,l*w*h*0.5,38.25,0,17.85,17.85,0,0,6093.6553125
+PERLE_0,7,6,,Bacteriastrum spp.,Cylinder,27.7777777777778,π/4*d^2*h,0,0,0,57.375,22.95,0,23734.4392333125
+PERLE_0,7,6,,Ceratium horridum + allied species,Girdle diameter,2.52525252525253,0.32437*d^3.0474,0,0,0,0,45.9,0,37605.2654564736
+PERLE_0,7,6,,Ceratium tripos + allied species,Girdle diameter,5.05050505050505,0.32359*d^2.9953,0,0,0,0,61.2,0,86340.6205002288
+PERLE_0,7,6,,Chaetoceros spp.,Cylinder,25.2525252525253,π/4*d^2*h,0,0,0,38.25,24.225,0,19469.402827875
+PERLE_0,7,6,,Ciliate (small cone),Cone,75.7575757575758,π/12*d^2*h,0,0,0,28.05,19.125,0,2204.1069075
+PERLE_0,7,6,,Cladopyxis spp.,Sphere,2.52525252525253,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_0,7,6,,Coscinodiscus spp.,Cylinder,7.57575757575758,π/4*d^2*h,0,0,0,20.4,40.8,0,26671.1284224
+PERLE_0,7,6,,Diatoma vulgaris,Parallelepiped,7.57575757575758,l*w*h,22.95,0,6.12,6.4005,0,0,898.975827
+PERLE_0,7,6,,Foraminifera,Prolate spheroid,5.05050505050505,π/6*d^2*l,54.825,0,0,0,43.35,0,54547.3071675
+PERLE_0,7,6,,"Gymnodiniales (2 cones, small)",2 cones,47.979797979798,π/12*d^2*h,0,0,0,30.6,12.75,0,1084.69828125
+PERLE_0,7,6,,Gymnodiniales (small),Flattended ellipsoid,15.1515151515152,π/6*l*d1*d2,45.9,0,0,0,25.5,17.085,9307.1125224
+PERLE_0,7,6,,Gyrodinium spp. (large),2 cones,7.57575757575758,π/12*d^2*h,0,0,0,56.1,20.4,0,6109.02072
+PERLE_0,7,6,,Heterocapsa spp.,sphere - 20 percent,35.3535353535354,π/6*d^3*0.8,0,0,0,0,25.5,0,6942.069
+PERLE_0,7,6,,Heterocapsa spp.,Cone + half sphere,35.3535353535354,π/12*d^2*(h+d/2),0,0,0,35.7,29.325,0,11372.3451635062
+PERLE_0,7,6,,Large Synedra spp. or Tabularia spp.,Parallelepiped,7.57575757575758,l*w*h,163.2,0,7.65,7.65,0,0,9550.872
+PERLE_0,7,6,,Licmophora spp. / Climacosphenia spp.,Half parallelepiped,2.52525252525253,l*w*h*0.5,61.2,0,7.65,7.65,0,0,1790.7885
+PERLE_0,7,6,,Nitzschioid with constricted valve,Oval cylinder - 10 percent,2.52525252525253,π/4*d1*d2*h*0.9,0,0,0,40.8,10.2,10.2,3000.50194752
+PERLE_0,7,6,,Peridiniales (small),sphere - 20 percent,30.3030303030303,π/6*d^3*0.8,0,0,0,0,35.7,0,19049.037336
+PERLE_0,7,6,,Pseudonitzschia spp. (seriata type),Half parallelepiped,22.7272727272727,l*w*h*0.5,68.85,0,5.1,5.1,0,0,895.39425
+PERLE_0,7,6,,Radiolarian,Sphere,5.05050505050505,π/6*d^3,0,0,0,0,43.35,0,43075.538145
+PERLE_0,7,6,,Thalassiothrix spp.,Parallelepiped,10.1010101010101,l*w*h,377.4,0,6.12,6.4005,0,0,14783.158044
+PERLE_0,7,6,,Unidentified Autotrophic cell,Prolate spheroid,5.05050505050505,π/6*d^2*l,22.95,0,0,0,15.3,0,2811.537945
+PERLE_0,7,6,,Unidentified cell,Prolate spheroid,10.1010101010101,π/6*d^2*l,96.9,0,0,0,56.1,0,159598.16631
+PERLE_0,7,6,,Unidentified centric diatom (long cylinder),Cylinder,5.05050505050505,π/4*d^2*h,0,0,0,61.2,15.3,0,11251.8823032
+PERLE_0,7,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,113.636363636364,π/6*d^2*l,40.8,0,0,0,30.6,0,19993.15872
+PERLE_0,7,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,113.636363636364,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,7,6,,Unidentified pennal diatom (small),Parallelepiped,53.030303030303,l*w*h,25.5,0,12.75,12.75,0,0,4145.34375
+PERLE_0,7,6,,Unidentified pennal diatom (small),Half parallelepiped,53.030303030303,l*w*h*0.5,38.25,0,6.12,6.4005,0,0,649.2603195
+PERLE_0,7,6,,Warnowiaceae,Flattended ellipsoid,12.6262626262626,π/6*l*d1*d2,48.45,0,0,0,28.05,18.7935,16287.4469142
+PERLE_0,7,10,,Centrodinium spp.,2 cones,5.05050505050505,π/12*d^2*h,0,0,0,102,22.95,0,14057.689725
+PERLE_0,7,10,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,2.52525252525253,1.2375*d^2.5989,0,0,0,0,40.8,0,18988.4670567369
+PERLE_0,7,10,,Cladopyxis spp.,Prolate spheroid,10.1010101010101,π/6*d^2*l,33.15,0,0,0,25.5,0,11280.862125
+PERLE_0,7,10,,Cladopyxis spp.,Sphere,10.1010101010101,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_0,7,10,,Diatom piece (with cytoplasm),Cylinder,20.2020202020202,π/4*d^2*h,0,0,0,242.25,15.3,0,44538.7007835
+PERLE_0,7,10,,Dissodinium spp.,Sphere - 60 percent,2.52525252525253,π/6*d^3*0.4,0,0,0,0,76.5,0,93717.9315
+PERLE_0,7,10,,Gonyaulacales,Prolate spheroid - 20 percent,12.6262626262626,π/6*d^2*l*0.8,40.8,0,0,0,30.6,0,15994.526976
+PERLE_0,7,10,,"Gymnodiniales (2 cones, large)",2 cones,7.57575757575758,π/12*d^2*h,0,0,0,107.1,31.875,0,28518.887210625
+PERLE_0,7,10,,"Gymnodiniales (2 cones, small)",2 cones,50.5050505050505,π/12*d^2*h,0,0,0,30.6,15.3,0,1874.35863
+PERLE_0,7,10,,Gymnodiniales (large),Flattended ellipsoid,7.57575757575758,π/6*l*d1*d2,66.3,0,0,0,30.6,20.502,21778.643302416
+PERLE_0,7,10,,Gymnodiniales (small),Flattended ellipsoid,53.030303030303,π/6*l*d1*d2,30.6,0,0,0,20.4,13.668,3722.84500896
+PERLE_0,7,10,,Heterocapsa spp.,Cone + half sphere,88.3838383838384,π/12*d^2*(h+d/2),0,0,0,21.675,16.575,0,2160.73472855625
+PERLE_0,7,10,,Nitzschoid (large),Half parallelepiped,2.52525252525253,l*w*h*0.5,168.3,0,22.95,22.95,0,0,44322.015375
+PERLE_0,7,10,,Nitzschoid (medium),Half parallelepiped,2.52525252525253,l*w*h*0.5,66.3,0,15.3,15.3,0,0,7760.0835
+PERLE_0,7,10,,Oxytoxum spp. (large),2 cones,20.2020202020202,π/12*d^2*h,0,0,0,71.4,17.85,0,5952.8241675
+PERLE_0,7,10,,Oxytoxum spp. (small),Cone,7.57575757575758,π/12*d^2*h,0,0,0,40.8,15.3,0,2499.14484
+PERLE_0,7,10,,Peridiniales (small),sphere - 20 percent,20.2020202020202,π/6*d^3*0.8,0,0,0,0,38.25,0,31239.3105
+PERLE_0,7,10,,Proboscia spp.,Cylinder,27.7777777777778,π/4*d^2*h,0,0,0,336.6,10.2,0,17502.9280272
+PERLE_0,7,10,,Thalassionema spp.,Parallelepiped,265.151515151515,l*w*h,86.7,0,5.1,5.1,0,0,2255.067
+PERLE_0,7,10,,Thalassiosira spp.,Cylinder,17.6767676767677,π/4*d^2*h,0,0,0,10.2,20.4,0,3333.8910528
+PERLE_0,7,10,,Thalassiothrix spp.,Parallelepiped,2.52525252525253,l*w*h,423.3,0,7.65,7.65,0,0,24772.57425
+PERLE_0,7,10,,Unidentified cell,Sphere,30.3030303030303,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,7,10,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,116.161616161616,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,7,10,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,116.161616161616,π/6*d^2*l,51,0,0,0,30.6,0,17494.01388
+PERLE_0,7,10,,Unidentified pennal diatom (small),Half parallelepiped,12.6262626262626,l*w*h*0.5,40.8,0,15.3,15.3,0,0,4775.436
+PERLE_0,7,10,,Warnowiaceae,Flattended ellipsoid,22.7272727272727,π/6*l*d1*d2,51,0,0,0,20.4,13.668,11633.890653
+PERLE_0,8,4,,Amphora hyalina,Oval cylinder,2.52525252525253,π/4*d1*d2*h,0,0,0,25.5,25.5,10.2,5209.20477
+PERLE_0,8,4,,Ciliate (spheric),Sphere,12.6262626262626,π/6*d^3,0,0,0,0,40.8,0,35543.39328
+PERLE_0,8,4,,Gonyaulacales,Sphere - 10 percent,15.1515151515152,π/6*d^3*0.9,0,0,0,0,30.6,0,13495.382136
+PERLE_0,8,4,,Gonyaulacales,Prolate spheroid - 20 percent,15.1515151515152,π/6*d^2*l*0.8,44.625,0,0,0,33.15,0,22978.24839
+PERLE_0,8,4,,Gymnodiniales (large),Flattended ellipsoid,5.05050505050505,π/6*l*d1*d2,56.1,0,0,0,30.6,20.502,18428.082794352
+PERLE_0,8,4,,Gymnodiniales (small),Flattended ellipsoid,35.3535353535354,π/6*l*d1*d2,33.15,0,0,0,20.4,13.668,4839.698511648
+PERLE_0,8,4,,Heterocapsa spp.,Cone + half sphere,2.52525252525253,π/12*d^2*(h+d/2),0,0,0,56.1,30.6,0,17502.9280272
+PERLE_0,8,4,,Leptocylindrus spp.,Cylinder,2.52525252525253,π/4*d^2*h,0,0,0,122.4,5.1,0,2500.4182896
+PERLE_0,8,4,,Nitzschoid (large),Half parallelepiped,2.52525252525253,l*w*h*0.5,173.4,0,17.85,17.85,0,0,27624.57075
+PERLE_0,8,4,,Peridiniales (large),sphere - 20 percent,2.52525252525253,π/6*d^3*0.8,0,0,0,0,51,0,55536.552
+PERLE_0,8,4,,Peridiniales (small),sphere - 20 percent,25.2525252525253,π/6*d^3*0.8,0,0,0,0,22.95,0,5060.768301
+PERLE_0,8,4,,Protoperidinium spp.,sphere - 20 percent,2.52525252525253,π/6*d^3*0.8,0,0,0,0,40.8,0,28434.714624
+PERLE_0,8,4,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,10.1010101010101,l*w*h*0.5,145.35,0,4.08,4.08,0,0,1209.77712
+PERLE_0,8,4,,Thalassiosira spp.,Cylinder,42.9292929292929,π/4*d^2*h,0,0,0,19.125,40.8,0,25993.9318023
+PERLE_0,8,4,,Thoracosphaera spp.,Prolate spheroid,15.1515151515152,π/6*d^2*l,30.6,0,0,0,25.5,0,10413.1035
+PERLE_0,8,4,,Thoracosphaera spp.,Sphere,15.1515151515152,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_0,8,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,83.3333333333333,π/6*d^2*l,40.8,0,0,0,30.6,0,19993.15872
+PERLE_0,8,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,83.3333333333333,π/6*d^3,0,0,0,0,22.95,0,6560.255205
+PERLE_0,8,4,,Warnowiaceae,Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,51,0,0,0,25.5,17.085,11633.890653
+PERLE_0,8,6,,Ceratium fusus + allied species,Girdle diameter,5.10204081632653,35.198*d^1.9156,0,0,0,0,15.3,0,6545.04884253256
+PERLE_0,8,6,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,5.10204081632653,1.2375*d^2.5989,0,0,0,0,51,0,33911.6825619525
+PERLE_0,8,6,,Ceratoperidinium falcatum,2 cones,5.10204081632653,π/12*d^2*h,0,0,0,137.7,30.6,0,33738.45534
+PERLE_0,8,6,,Chaetoceros spp.,Cylinder,474.489795918367,π/4*d^2*h,0,0,0,22.95,14.025,0,4024.110684825
+PERLE_0,8,6,,Ciliate (large cone),Cone,61.2244897959184,π/12*d^2*h,0,0,0,91.8,86.7,0,180563.21469
+PERLE_0,8,6,,Ciliate (spheric),Sphere,40.8163265306122,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,8,6,,Corythodinium spp. + allied species,2 cones,25.5102040816327,π/12*d^2*h,0,0,0,47.175,30.6,0,12192.00868125
+PERLE_0,8,6,,Dictyocha spp.,Half sphere,5.10204081632653,π/6*d^3*0.5,0,0,0,0,25.5,0,4341.003975
+PERLE_0,8,6,,Fragilaria spp.,Half parallelepiped,10.2040816326531,l*w*h*0.5,33.15,0,6.12,6.4005,0,0,649.2603195
+PERLE_0,8,6,,Gymnodiniales (small),Flattended ellipsoid,61.2244897959184,π/6*l*d1*d2,45.9,0,0,0,30.6,20.502,15077.522286288
+PERLE_0,8,6,,Gyrodinium spp. (large),2 cones,40.8163265306122,π/12*d^2*h,0,0,0,61.2,20.4,0,6664.38624
+PERLE_0,8,6,,Gyrodinium spp. (small),Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,51,0,0,0,20.4,13.668,7445.69001792
+PERLE_0,8,6,,Large Synedra spp. or Tabularia spp.,Parallelepiped,5.10204081632653,l*w*h,175.95,0,10.2,10.2,0,0,18305.838
+PERLE_0,8,6,,Nitzschioid with bicapitated valve ends,Half parallelepiped,10.2040816326531,l*w*h*0.5,25.5,0,6.12,6.4005,0,0,499.431015
+PERLE_0,8,6,,Nitzschioid with constricted valve,Oval cylinder - 10 percent,5.10204081632653,π/4*d1*d2*h*0.9,0,0,0,43.35,10.2,10.2,3188.03331924
+PERLE_0,8,6,,Ostreopsidaceae,Flattended ellipsoid,56.1224489795918,π/6*l*d1*d2,30.6,0,0,0,17.85,12.495,3573.51447222
+PERLE_0,8,6,,Oxytoxum spp. (large),2 cones,20.4081632653061,π/12*d^2*h,0,0,0,66.3,15.3,0,4061.110365
+PERLE_0,8,6,,Oxytoxum spp. (small),Cone,45.9183673469388,π/12*d^2*h,0,0,0,35.7,10.2,0,1249.57242
+PERLE_0,8,6,,Thalassionema spp.,Parallelepiped,91.8367346938775,l*w*h,112.2,0,5.1,5.1,0,0,2918.322
+PERLE_0,8,6,,Thalassiosira spp.,Cylinder,91.8367346938775,π/4*d^2*h,0,0,0,12.75,25.5,0,6511.5059625
+PERLE_0,8,6,,Tintinid,Sphere,20.4081632653061,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,8,6,,Tintinid,Prolate spheroid,20.4081632653061,π/6*d^2*l,44.625,0,0,0,25.5,0,15966.7587
+PERLE_0,8,6,,Unidentified cell,Prolate spheroid - 20 percent,10.2040816326531,π/6*d^2*l*0.8,71.4,0,0,0,45.9,0,62978.449968
+PERLE_0,8,6,,Unidentified cell,Sphere,10.2040816326531,π/6*d^3,0,0,0,0,51,0,69420.69
+PERLE_0,8,6,,Unidentified cell (egg?),Sphere,5.10204081632653,π/6*d^3,0,0,0,0,178.5,0,2976412.08375
+PERLE_0,8,6,,Unidentified centric diatom (long cylinder),Cylinder,15.3061224489796,π/4*d^2*h,0,0,0,132.6,10.2,0,10835.1459216
+PERLE_0,8,6,,Unidentified centric diatom (short cylinder),Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,30.6,61.2,0,90015.0584256
+PERLE_0,8,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,352.040816326531,π/6*d^2*l,40.8,0,0,0,30.6,0,19993.15872
+PERLE_0,8,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,352.040816326531,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_0,8,6,,Unidentified pennal diatom (medium),Parallelepiped,56.1224489795918,l*w*h,76.5,0,10.2,10.2,0,0,7959.06
+PERLE_0,8,6,,Unidentified pennal diatom (small),Parallelepiped,25.5102040816327,l*w*h,35.7,0,12.75,12.75,0,0,5803.48125
+PERLE_0,8,6,,Warnowiaceae,Flattended ellipsoid,51.0204081632653,π/6*l*d1*d2,51,0,0,0,30.6,20.502,16752.80254032
+PERLE_0,8,11,,Alexandrium spp.,Prolate spheroid,27.7777777777778,π/6*d^2*l,33.15,0,0,0,30.6,0,16244.44146
+PERLE_0,8,11,,Amphisolenia spp.,Cylinder,5.05050505050505,π/4*d^2*h,0,0,0,204,20.4,0,66677.821056
+PERLE_0,8,11,,Ceratium cornutum,2 cones,2.52525252525253,π/12*d^2*h,51,0,0,51,51,0,34710.345
+PERLE_0,8,11,,Ceratium horridum + allied species,Girdle diameter,2.52525252525253,0.32437*d^3.0474,0,0,0,0,35.7,0,17484.0404507326
+PERLE_0,8,11,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,12.6262626262626,1.2375*d^2.5989,0,0,0,0,35.7,0,13420.6834982724
+PERLE_0,8,11,,Ceratium tripos + allied species,Girdle diameter,12.6262626262626,0.32359*d^2.9953,0,0,0,0,56.1,0,56061.3498246935
+PERLE_0,8,11,,Ceratocorys spp.,Sphere,2.52525252525253,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_0,8,11,,Ciliate (large cone),Cone,2.52525252525253,π/12*d^2*h,0,0,0,113.3,103,0,314523.254833333
+PERLE_0,8,11,,Ciliate (small cone),Cone,7.57575757575758,π/12*d^2*h,0,0,0,38.25,25.5,0,6508.1896875
+PERLE_0,8,11,,Ciliate (spheric),Prolate spheroid,2.52525252525253,π/6*d^2*l,51,0,0,0,30.6,0,24991.4484
+PERLE_0,8,11,,Cladopyxis spp.,Prolate spheroid,27.7777777777778,π/6*d^2*l,35.7,0,0,0,25.5,0,12148.62075
+PERLE_0,8,11,,Cladopyxis spp.,Sphere,27.7777777777778,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,8,11,,Diatom piece (with cytoplasm),Cylinder,7.57575757575758,π/4*d^2*h,0,0,0,232.05,20.4,0,112310.4548412
+PERLE_0,8,11,,Diplopsalis spp.,Sphere,2.52525252525253,π/6*d^3,0,0,0,0,40.8,0,35543.39328
+PERLE_0,8,11,,Gymnodiniales (large),Flattended ellipsoid,7.57575757575758,π/6*l*d1*d2,63.75,0,0,0,28.05,18.7935,20824.66426887
+PERLE_0,8,11,,Gyrodinium spp. (large),2 cones,5.05050505050505,π/12*d^2*h,0,0,0,66.3,22.95,0,9137.49832125
+PERLE_0,8,11,,Gyrodinium spp. (small),2 cones,17.6767676767677,π/12*d^2*h,0,0,0,35.7,12.75,0,1084.69828125
+PERLE_0,8,11,,Heterocapsa spp.,Cone + half sphere,25.2525252525253,π/12*d^2*(h+d/2),0,0,0,25.5,17.85,0,2871.5741294625
+PERLE_0,8,11,,Kareniaceae,Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,25.5,0,0,0,25.5,19.125,6511.5059625
+PERLE_0,8,11,,Oxytoxum spp. (large),2 cones,2.52525252525253,π/12*d^2*h,0,0,0,68.85,17.85,0,5740.223304375
+PERLE_0,8,11,,Peridiniales (small),Prolate spheroid,10.1010101010101,π/6*d^2*l,35.7,0,0,0,30.6,0,17494.01388
+PERLE_0,8,11,,Peridiniales (small),sphere - 20 percent,10.1010101010101,π/6*d^3*0.8,0,0,0,0,28.05,0,9468.982116
+PERLE_0,8,11,,Peridiniales (small),Prolate spheroid - 20 percent,10.1010101010101,π/6*d^2*l*0.8,40.8,0,0,0,30.6,0,15994.526976
+PERLE_0,8,11,,Podolampas spp.,Cone,7.57575757575758,π/12*d^2*h,0,0,0,86.7,28.05,0,13649.84317125
+PERLE_0,8,11,,Pronoctiluca spp.,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,30.6,0,0,0,20.4,16.32,5334.22568448
+PERLE_0,8,11,,Protoperidinium spp.,2 cones - 30 percent,7.57575757575758,π/12*d^2*h*0.7,0,0,0,76.5,76.5,0,82003.1900625
+PERLE_0,8,11,,Protoperidinium spp.,Cone + half sphere,7.57575757575758,π/12*d^2*(h+d/2),0,0,0,45.9,35.7,0,21270.9194775
+PERLE_0,8,11,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,32.8282828282828,l*w*h*0.5,81.6,0,2.55,2.55,0,0,265.302
+PERLE_0,8,11,,Thalassionema spp.,Parallelepiped,186.868686868687,l*w*h,91.8,0,2.55,2.55,0,0,596.9295
+PERLE_0,8,11,,Thalassiothrix spp.,Parallelepiped,2.52525252525253,l*w*h,306,0,5.1,5.1,0,0,7959.06
+PERLE_0,8,11,,Unidentified cell,Prolate spheroid,2.52525252525253,π/6*d^2*l,61.2,0,0,0,45.9,0,67476.91068
+PERLE_0,8,11,,Unidentified cell (egg?),Prolate spheroid,2.52525252525253,π/6*d^2*l,81.6,0,0,0,56.1,0,134398.45584
+PERLE_0,8,11,,Unidentified dinoflagellate (conic),2 cones - 10 percent,2.52525252525253,π/12*d^2*h*0.9,0,0,0,96.9,53.55,0,65438.545669875
+PERLE_0,8,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,108.585858585859,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,8,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,108.585858585859,π/6*d^2*l,40.8,0,0,0,35.7,0,33321.9312
+PERLE_0,8,11,,Warnowiaceae,Flattended ellipsoid,7.57575757575758,π/6*l*d1*d2,34.425,0,0,0,17.85,23.06475,7748.171174898
+PERLE_0,9,6,,Akashiwo spp.,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,51,0,0,0,20.4,10.2,5556.485088
+PERLE_0,9,6,,Amphisolenia spp.,Cylinder,2.52525252525253,π/4*d^2*h,0,0,0,382.5,14.28,0,61260.2480952
+PERLE_0,9,6,,Asterolampra spp.,Cylinder,5.05050505050505,π/4*d^2*h,0,0,0,13.1815,26.35,0,7747.809140841
+PERLE_0,9,6,,Black particles,sphere - 20 percent,520.20202020202,π/6*d^3*0.8,0,0,0,0,30.6,0,11995.895232
+PERLE_0,9,6,,Centrodinium spp.,2 cones,2.52525252525253,π/12*d^2*h,0,0,0,122.4,40.8,0,53315.08992
+PERLE_0,9,6,,Chaetoceros spp.,Cylinder,42.9292929292929,π/4*d^2*h,0,0,0,16.7,11.7,0,1932.586656
+PERLE_0,9,6,,Ciliate (cylindric),Cylinder,7.57575757575758,π/4*d^2*h,0,0,0,54.6,7.8,10.4,2608.9919856
+PERLE_0,9,6,,Ciliate (large cone),Cone,2.52525252525253,π/12*d^2*h,0,0,0,31.2,23.4,0,4470.27984
+PERLE_0,9,6,,Ciliate (spheric),Sphere,2.52525252525253,π/6*d^3,0,0,0,0,81.6,0,284347.14624
+PERLE_0,9,6,,Corythodinium spp. + allied species,2 cones,2.52525252525253,π/12*d^2*h,0,0,0,66.3,45.9,0,36549.993285
+PERLE_0,9,6,,Gymnodiniales (large),Flattended ellipsoid,7.57575757575758,π/6*l*d1*d2,32.5,0,0,0,19.5,21.775,7198.65522376
+PERLE_0,9,6,,Gymnodiniales (small),Prolate spheroid,5.05050505050505,π/6*d^2*l,22.1,0,0,0,20.8,0,5003.77002666667
+PERLE_0,9,6,,Gymnodiniales (small),Flattended ellipsoid,5.05050505050505,π/6*l*d1*d2,26,0,0,0,20.8,17.42,4932.6973696
+PERLE_0,9,6,,Gyrodinium spp. (large),Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,56.1,0,0,0,15.3,10.251,4607.020698588
+PERLE_0,9,6,,Gyrodinium spp. (small),Flattended ellipsoid,25.2525252525253,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5211.983012544
+PERLE_0,9,6,,Halosphaera spp.,sphere - 20 percent,7.57575757575758,π/6*d^3*0.8,0,0,0,10.2,73.95,0,169914.080844
+PERLE_0,9,6,,Heterocapsa spp.,Cone + half sphere,12.6262626262626,π/12*d^2*(h+d/2),0,0,0,23.4,13,0,1322.90158
+PERLE_0,9,6,,Katodinium spp.,Half cone + cut flattended ellipsoid,12.6262626262626,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,28.6,13,6.5,1173.356184
+PERLE_0,9,6,,Melosira spp.,Cylinder,10.1010101010101,π/4*d^2*h,0,0,0,58.5,26,0,30955.896972
+PERLE_0,9,6,,Nitzschioid with bicapitated valve ends,Half parallelepiped,5.05050505050505,l*w*h*0.5,26,0,4.55,4.55,0,0,274.625
+PERLE_0,9,6,,Ornithocercus spp.,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,45.9,0,0,0,30.6,13.77,10126.69407288
+PERLE_0,9,6,,Oxytoxum spp. (large),2 cones,10.1010101010101,π/12*d^2*h,0,0,0,65,15.3,0,4685.896575
+PERLE_0,9,6,,Oxytoxum spp. (small),2 cones,2.52525252525253,π/12*d^2*h,0,0,0,23.4,6.5,0,258.69675
+PERLE_0,9,6,,Peridiniales (large),Prolate spheroid - 20 percent,5.05050505050505,π/6*d^2*l*0.8,57.2,0,0,0,46.8,0,52451.283456
+PERLE_0,9,6,,Peridiniales (small),Prolate spheroid,2.52525252525253,π/6*d^2*l,31.2,0,0,0,26,0,11037.728
+PERLE_0,9,6,,Proboscia spp.,Cylinder,5.05050505050505,π/4*d^2*h,0,0,0,232.7,5.2,0,4941.9001632
+PERLE_0,9,6,,Prorocentrum spp.,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,23.4,0,0,0,13,6.5,1035.31428
+PERLE_0,9,6,,Protoperidinium spp.,(Cone + half sphere) - 25 percent,7.57575757575758,π/12*d^2*(h+d/2)*0.75,0,0,0,51,40.8,0,23337.2373696
+PERLE_0,9,6,,Protoperidinium spp.,sphere - 20 percent,7.57575757575758,π/6*d^3*0.8,0,0,0,0,31.9,0,16764.3159786667
+PERLE_0,9,6,,Radiolarian,Sphere,5.05050505050505,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_0,9,6,,Thalassiosira spp.,Cylinder,25.2525252525253,π/4*d^2*h,0,0,0,15.3,30.6,0,11251.8823032
+PERLE_0,9,6,,Tintinid,Prolate spheroid,5.05050505050505,π/6*d^2*l,50.7,0,0,0,31.2,0,26766.4904
+PERLE_0,9,6,,Torodinium spp.,Prolate spheroid,2.52525252525253,π/6*d^2*l,57.2,0,0,0,20.8,0,12950.9341866667
+PERLE_0,9,6,,Unidentified cell,Cone,20.2020202020202,π/12*d^2*h,0,0,0,91,31.2,0,23179.2288
+PERLE_0,9,6,,Unidentified cell,Sphere,20.2020202020202,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,9,6,,Unidentified cell (egg?),Prolate spheroid,2.52525252525253,π/6*d^2*l,39.1,0,0,0,36.8,0,27710.9102933333
+PERLE_0,9,6,,Unidentified centric diatom (short cylinder),Cylinder,5.05050505050505,π/4*d^2*h,0,0,0,12.85,25.7,0,7392.8775228
+PERLE_0,9,6,,Unidentified dinoflagellate (conic),Cone,5.05050505050505,π/12*d^2*h,0,0,0,49.4,23.4,0,7496.45693333333
+PERLE_0,9,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,353.535353535354,π/6*d^3,0,0,0,0,22.75,0,6177.10350833333
+PERLE_0,9,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,353.535353535354,π/6*d^2*l,35.7,0,0,0,28.05,0,15689.07594
+PERLE_0,9,6,,Unidentified pennal diatom (medium),Parallelepiped - 10 percent,2.52525252525253,l*w*h*0.8,102,0,15.3,15.3,0,0,19101.744
+PERLE_0,9,6,,Unidentified pennal diatom (medium),Half parallelepiped,2.52525252525253,l*w*h*0.5,28.6,0,23.4,11.7,0,0,3915.054
+PERLE_0,9,11,,Akashiwo spp.,Flattended ellipsoid,5.05050505050505,π/6*l*d1*d2,68.85,0,0,0,45.9,22.95,37975.1027733
+PERLE_0,9,11,,Amphidinium spp.,Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,30.6,0,0,0,20.4,14.28,4667.44747392
+PERLE_0,9,11,,Asterolampra spp.,Cylinder,10.1010101010101,π/4*d^2*h,0,0,0,30.6,61.2,0,90015.0584256
+PERLE_0,9,11,,Centrodinium spp.,Prolate spheroid,10.1010101010101,π/6*d^2*l,35.7,0,0,0,20.4,0,7775.11728
+PERLE_0,9,11,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,5.05050505050505,1.2375*d^2.5989,0,0,0,0,38.25,0,16056.32150498
+PERLE_0,9,11,,Ceratium tripos + allied species,Girdle diameter,5.05050505050505,0.32359*d^2.9953,0,0,0,0,51,0,42138.5939682968
+PERLE_0,9,11,,Cladopyxis spp.,Prolate spheroid,25.2525252525253,π/6*d^2*l,38.25,0,0,0,24.225,0,11697.386265
+PERLE_0,9,11,,Cladopyxis spp.,Sphere,25.2525252525253,π/6*d^3,0,0,0,0,29.325,0,13272.368169375
+PERLE_0,9,11,,Corythodinium spp. + allied species,2 cones,10.1010101010101,π/12*d^2*h,0,0,0,56.1,40.8,0,24436.08288
+PERLE_0,9,11,,Gonyaulax spp. / Amylax spp.,Cone + half sphere,10.1010101010101,π/12*d^2*(h+d/2),0,0,0,45.9,33.15,0,17973.9269584875
+PERLE_0,9,11,,"Gymnodiniales (2 cones, small)",2 cones,50.5050505050505,π/12*d^2*h,0,0,0,51,25.5,0,8677.58625
+PERLE_0,9,11,,Gymnodiniales (large),Flattended ellipsoid,35.3535353535354,π/6*l*d1*d2,56.1,0,0,0,45.9,30.753,41463.186287292
+PERLE_0,9,11,,Gymnodiniales (small),Flattended ellipsoid,80.8080808080808,π/6*l*d1*d2,51,0,0,0,30.6,20.502,16752.80254032
+PERLE_0,9,11,,Gyrodinium spp. (large),2 cones,5.05050505050505,π/12*d^2*h,0,0,0,112.2,33.15,0,32263.2656775
+PERLE_0,9,11,,Kareniaceae,Flattended ellipsoid,202.020202020202,π/6*l*d1*d2,33.15,0,0,0,15.3,11.475,1875.3137172
+PERLE_0,11,4,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,7.62340384981894,1.2375*d^2.5989,0,0,0,0,45.9,0,25788.7442981771
+PERLE_0,11,4,,Ceratoperidinium falcatum,Sphere,3.81170192490947,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,11,4,,Ciliate (cylindric),Cylinder,7.62340384981894,π/4*d^2*h,0,0,0,53.55,15.3,0,9845.3970153
+PERLE_0,11,4,,Ciliate (large cone),Cone,22.8702115494568,π/12*d^2*h,0,0,0,71.4,38.25,0,27716.2104825
+PERLE_0,11,4,,Ciliate (small cone),Cone,213.45530779493,π/12*d^2*h,0,0,0,33.15,25.5,0,5206.55175
+PERLE_0,11,4,,Ciliate (spheric),Prolate spheroid,106.727653897465,π/6*d^2*l,35.7,0,0,0,30.6,0,17494.01388
+PERLE_0,11,4,,Ciliate (spheric),Sphere,106.727653897465,π/6*d^3,0,0,0,0,45.9,0,52482.04164
+PERLE_0,11,4,,Cochlodinium spp.,Flattended ellipsoid,15.2468076996379,π/6*l*d1*d2,43.35,0,0,0,20.4,13.668,6328.836515232
+PERLE_0,11,4,,Corythodinium spp. + allied species,2 cones,19.0585096245474,π/12*d^2*h,0,0,0,51,45.9,0,28115.37945
+PERLE_0,11,4,,Coscinodiscus spp.,Cylinder,15.2468076996379,π/4*d^2*h,0,0,0,26.775,53.55,0,60713.28159435
+PERLE_0,11,4,,Dictyocha spp.,Half sphere,7.62340384981894,π/6*d^3*0.5,0,0,0,0,22.95,0,3281.7990051
+PERLE_0,11,4,,Foraminifera,Prolate spheroid,3.81170192490947,π/6*d^2*l,86.7,0,0,0,51,0,118015.173
+PERLE_0,11,4,,Gonyaulacales,Sphere - 10 percent,3.81170192490947,π/6*d^3*0.9,0,0,0,0,40.8,0,31989.053952
+PERLE_0,11,4,,Gonyaulax spp. / Amylax spp.,(Cone + half sphere) - 25 percent,3.81170192490947,π/12*d^2*(h+d/2)*0.75,0,0,0,81.6,45.9,0,43249.422602925
+PERLE_0,11,4,,"Gymnodiniales (2 cones, large)",2 cones - 10 percent,11.4351057747284,π/12*d^2*h*0.9,0,0,0,105.825,21.675,0,11699.12178225
+PERLE_0,11,4,,"Gymnodiniales (2 cones, large)",2 cones,11.4351057747284,π/12*d^2*h,0,0,0,81.6,12.75,0,3471.0345
+PERLE_0,11,4,,"Gymnodiniales (2 cones, small)",2 cones,22.8702115494568,π/12*d^2*h,0,0,0,30.6,12.75,0,1193.168109375
+PERLE_0,11,4,,Gymnodiniales (large),Prolate spheroid,15.2468076996379,π/6*d^2*l,66.3,0,0,0,45.9,0,73099.98657
+PERLE_0,11,4,,Gymnodiniales (small),Prolate spheroid,80.0457404230989,π/6*d^2*l,51,0,0,0,45.9,0,56230.7589
+PERLE_0,11,4,,Gymnodiniales (small),Flattended ellipsoid,80.0457404230989,π/6*l*d1*d2,40.8,0,0,0,20.4,13.668,6701.121016128
+PERLE_0,11,4,,Gyrodinium spp. (small),2 cones,30.4936153992758,π/12*d^2*h,0,0,0,45.9,20.4,0,5553.6552
+PERLE_0,11,4,,Kareniaceae,Flattended ellipsoid,19.0585096245474,π/6*l*d1*d2,25.5,0,0,0,17.85,13.3875,3190.637921625
+PERLE_0,11,4,,Katodinium spp.,Half cone + cut flattended ellipsoid,3.81170192490947,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,51,28.05,14.025,8929.445176575
+PERLE_0,11,4,,Ostreopsidaceae,Flattended ellipsoid,60.9872307985516,π/6*l*d1*d2,25.5,0,0,0,20.4,14.28,3889.5395616
+PERLE_0,11,4,,Oxyphysis spp.,2 cones,7.62340384981894,π/12*d^2*h,0,0,0,96.9,30.6,0,23741.87598
+PERLE_0,11,4,,Oxytoxum spp. (small),Cone,11.4351057747284,π/12*d^2*h,0,0,0,40.8,20.4,0,4651.18623
+PERLE_0,11,4,,Oxytoxum spp. (small),2 cones,11.4351057747284,π/12*d^2*h,0,0,0,33.15,20.4,0,3609.87588
+PERLE_0,11,4,,Peridiniales (large),Sphere - 10 percent,3.81170192490947,π/6*d^3*0.9,0,0,0,0,51,0,62478.621
+PERLE_0,11,4,,Peridiniales (small),sphere - 20 percent,60.9872307985516,π/6*d^3*0.8,0,0,0,0,24.225,0,6001.4186505
+PERLE_0,11,4,,Peridiniales (small),Sphere - 10 percent,60.9872307985516,π/6*d^3*0.9,0,0,0,0,36.975,0,23894.1676186875
+PERLE_0,11,4,,Podolampas spp.,Cone + half sphere,3.81170192490947,π/12*d^2*(h+d/2),0,0,0,35.7,25.5,0,8247.9075525
+PERLE_0,11,4,,Prorocentrum spp.,Flattended ellipsoid,7.62340384981894,π/6*l*d1*d2,33.15,0,0,0,25.5,12.75,5643.3051675
+PERLE_0,11,4,,Protoperidinium spp.,2 cones - 30 percent,15.2468076996379,π/12*d^2*h*0.7,0,0,0,61.2,68.85,0,53138.0671605
+PERLE_0,11,4,,Protoperidinium spp.,Cone + half sphere,15.2468076996379,π/12*d^2*(h+d/2),0,0,0,48.45,45.9,0,39381.5880612
+PERLE_0,11,4,,Pseudonitzschia spp. (seriata type),Half parallelepiped,11.4351057747284,l*w*h*0.5,51,0,5.1,5.1,0,0,663.255
+PERLE_0,11,4,,Thalassionema spp.,Parallelepiped,72.42233657328,l*w*h,122.4,0,4.08,4.08,0,0,2037.51936
+PERLE_0,11,4,,Thalassiosira spp.,Cylinder,3.81170192490947,π/4*d^2*h,0,0,0,12.75,25.5,0,6511.5059625
+PERLE_0,11,4,,Tintinid,Prolate spheroid,114.351057747284,π/6*d^2*l,56.1,0,0,0,35.7,0,44220.97953
+PERLE_0,11,4,,Torodinium spp.,Flattended ellipsoid,22.8702115494568,π/6*l*d1*d2,35.7,0,0,0,15.3,10.251,2931.740444556
+PERLE_0,11,4,,Unidentified cell (egg?),Prolate spheroid,19.0585096245474,π/6*d^2*l,76.5,0,0,0,61.2,0,149948.6904
+PERLE_0,11,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,266.819134743663,π/6*d^2*l,51,0,0,0,45.9,0,56230.7589
+PERLE_0,11,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,266.819134743663,π/6*d^3,0,0,0,0,33.15,0,19403.082855
+PERLE_0,11,4,,Unidentified pennal diatom (medium),Parallelepiped,7.62340384981894,l*w*h,96.9,0,8.16,8.30025,0,0,6773.16006
+PERLE_0,11,4,,Unidentified pennal diatom (small),Parallelepiped,15.2468076996379,l*w*h,25.5,0,5.61,5.75025,0,0,831.058515
+PERLE_0,11,4,,Warnowiaceae,Flattended ellipsoid,53.3638269487326,π/6*l*d1*d2,53.55,0,0,0,28.05,18.7935,14193.34659666
+PERLE_0,11,6,,Alexandrium spp.,Sphere - 10 percent,5.05050505050505,π/6*d^3*0.9,0,0,0,0,24.225,0,6751.5959818125
+PERLE_0,11,6,,Amphidinium spp.,Flattended ellipsoid,30.3030303030303,π/6*l*d1*d2,30.6,0,0,0,20.4,14.28,4667.44747392
+PERLE_0,11,6,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,2.52525252525253,1.2375*d^2.5989,0,0,0,0,45.9,0,25788.7442981771
+PERLE_0,11,6,,Ceratoperidinium falcatum,2 cones,15.1515151515152,π/12*d^2*h,0,0,0,114.75,28.05,0,23342.7070125
+PERLE_0,11,6,,Chaetoceros spp.,Cylinder,7.57575757575758,π/4*d^2*h,0,0,0,17.85,12.75,0,2279.027086875
+PERLE_0,11,6,,Ciliate (small cone),Cone,429.292929292929,π/12*d^2*h,0,0,0,35.7,25.5,0,6074.310375
+PERLE_0,11,6,,Ciliate (spheric),Sphere,73.2323232323232,π/6*d^3,0,0,0,0,28.05,0,11836.227645
+PERLE_0,11,6,,Ciliate (spheric),Prolate spheroid,73.2323232323232,π/6*d^2*l,33.15,0,0,0,22.95,0,9406.503495
+PERLE_0,11,6,,Corythodinium spp. + allied species,2 cones,10.1010101010101,π/12*d^2*h,0,0,0,58.65,25.5,0,9979.2241875
+PERLE_0,11,6,,Coscinodiscus spp.,Cylinder,2.52525252525253,π/4*d^2*h,0,0,0,25.5,66.3,0,88035.560613
+PERLE_0,11,6,,Diatom piece (with cytoplasm),Cylinder,2.52525252525253,π/4*d^2*h,0,0,0,112.2,15.3,0,20628.4508892
+PERLE_0,11,6,,Dinophysis spp.,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,51,0,0,0,35.7,16.065,15315.0620238
+PERLE_0,11,6,,Filamentous algae,Cylinder,7.57575757575758,π/4*d^2*h,0,0,0,637.5,7.65,0,36334.20327075
+PERLE_0,11,6,,Gonyaulacales,Sphere - 10 percent,22.7272727272727,π/6*d^3*0.9,0,0,0,0,28.05,0,10652.6048805
+PERLE_0,11,6,,Gonyaulax spp. / Amylax spp.,(Cone + half sphere) - 25 percent,10.1010101010101,π/12*d^2*(h+d/2)*0.75,0,0,0,48.45,40.8,0,22503.7646064
+PERLE_0,11,6,,"Gymnodiniales (2 cones, large)",2 cones,10.1010101010101,π/12*d^2*h,0,0,0,58.65,35.7,0,22422.88287
+PERLE_0,11,6,,"Gymnodiniales (2 cones, small)",2 cones,60.6060606060606,π/12*d^2*h,0,0,0,35.7,12.75,0,1518.57759375
+PERLE_0,11,6,,Gymnodiniales (large),Flattended ellipsoid,7.57575757575758,π/6*l*d1*d2,56.1,0,0,0,30.6,20.502,18428.082794352
+PERLE_0,11,6,,Gymnodiniales (small),Flattended ellipsoid,73.2323232323232,π/6*l*d1*d2,30.6,0,0,0,25.5,17.085,6980.3343918
+PERLE_0,11,6,,Gyrodinium spp. (large),2 cones,25.2525252525253,π/12*d^2*h,0,0,0,76.5,25.5,0,13016.379375
+PERLE_0,11,6,,Gyrodinium spp. (small),2 cones,15.1515151515152,π/12*d^2*h,0,0,0,45.9,20.4,0,4998.28968
+PERLE_0,11,6,,Heterocapsa spp.,Cone + half sphere,47.979797979798,π/12*d^2*(h+d/2),0,0,0,30.6,25.5,0,7379.7067575
+PERLE_0,11,6,,Kareniaceae,Flattended ellipsoid,5.05050505050505,π/6*l*d1*d2,26.775,0,0,0,22.95,17.2125,5782.2172947
+PERLE_0,11,6,,Nitzschia longissima var. closterium,Prolate spheroid,5.05050505050505,π/6*d^2*l,35.7,0,0,0,4.08,0,311.0046912
+PERLE_0,11,6,,Nitzschioid with bicapitated valve ends,Half parallelepiped,2.52525252525253,l*w*h*0.5,25.5,0,5.1,5.1,0,0,331.6275
+PERLE_0,11,6,,Oxyphysis spp.,2 cones,5.05050505050505,π/12*d^2*h,0,0,0,57.375,22.95,0,8200.31900625
+PERLE_0,11,6,,Oxytoxum spp. (large),2 cones,10.1010101010101,π/12*d^2*h,0,0,0,68.85,15.3,0,4217.3069175
+PERLE_0,11,6,,Oxytoxum spp. (small),2 cones,37.8787878787879,π/12*d^2*h,0,0,0,28.05,15.3,0,1718.1620775
+PERLE_0,11,6,,Peridiniales (small),Prolate spheroid,53.030303030303,π/6*d^2*l,33.15,0,0,0,28.05,0,13953.55869
+PERLE_0,11,6,,Peridiniales (small),Cone + half sphere,53.030303030303,π/12*d^2*(h+d/2),0,0,0,30.6,22.95,0,5801.7518125875
+PERLE_0,11,6,,Peridiniales (small),sphere - 20 percent,53.030303030303,π/6*d^3*0.8,0,0,0,0,30.6,0,11995.895232
+PERLE_0,11,6,,Prorocentrum gracile,Cone,2.52525252525253,π/12*d^2*h,0,0,0,81.6,12.75,0,3471.0345
+PERLE_0,11,6,,Protoperidinium spp.,Cone + half sphere,27.7777777777778,π/12*d^2*(h+d/2),0,0,0,31.875,24.225,0,6807.77948379375
+PERLE_0,11,6,,Protoperidinium steinii,(Cone + half sphere) - 25 percent,22.7272727272727,π/12*d^2*(h+d/2)*0.75,0,0,0,40.8,30.6,0,10314.2254446
+PERLE_0,11,6,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,22.7272727272727,l*w*h*0.5,73.95,0,2.55,2.55,0,0,240.4299375
+PERLE_0,11,6,,Radiolarian,2 spheres,2.52525252525253,(π/6*d^3)+(π/6*d2^3),0,0,0,0,12.75,12.75,2169.3965625
+PERLE_0,11,6,,Scrippsiella spp.,Cone + half sphere,10.1010101010101,π/12*d^2*(h+d/2),0,0,0,22.95,30.6,0,9376.568586
+PERLE_0,11,6,,Thalassionema spp.,Parallelepiped,12.6262626262626,l*w*h,51,0,5.1,5.1,0,0,1326.51
+PERLE_0,11,6,,Thalassiosira spp.,Cylinder,15.1515151515152,π/4*d^2*h,0,0,0,15.3,33.15,0,13205.33409195
+PERLE_0,11,6,,Tintinid,Prolate spheroid,103.535353535354,π/6*d^2*l,56.1,0,0,0,25.5,0,22561.72425
+PERLE_0,11,6,,Tintinid,Sphere,103.535353535354,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_0,11,6,,Torodinium spp.,Prolate spheroid,17.6767676767677,π/6*d^2*l,51,0,0,0,25.5,0,17355.1725
+PERLE_0,11,6,,Unidentified Autotrophic cell,Prolate spheroid,5.05050505050505,π/6*d^2*l,35.7,0,0,0,22.95,0,9961.869015
+PERLE_0,11,6,,Unidentified cell,Sphere,12.6262626262626,π/6*d^3,0,0,0,0,30.6,0,16244.44146
+PERLE_0,11,6,,Unidentified cell,Prolate spheroid,12.6262626262626,π/6*d^2*l,81.6,0,0,0,25.5,0,27768.276
+PERLE_0,11,6,,Unidentified cell,2 spheres,12.6262626262626,(π/6*d^3)+(π/6*d2^3),0,0,0,0,20.4,20.4,8885.84832
+PERLE_0,11,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,189.393939393939,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,11,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,189.393939393939,π/6*d^2*l,38.25,0,0,0,30.6,0,18743.5863
+PERLE_0,11,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid - 20 percent,189.393939393939,π/6*d^2*l*8,25.5,0,0,0,15.3,0,2499.14484
+PERLE_0,11,6,,Unidentified pennal diatom (medium),Parallelepiped,2.52525252525253,l*w*h,153,0,5.1,5.1,0,0,3979.53
+PERLE_0,11,6,,Unidentified pennal diatom (small),Half parallelepiped,5.05050505050505,l*w*h*0.5,35.7,0,7.65,7.65,0,0,1044.626625
+PERLE_0,11,6,,Warnowiaceae,Prolate spheroid - 10 percent,12.6262626262626,π/6*d^2*l*0.9,38.25,0,0,0,20.4,0,7497.43452
+PERLE_0,11,11,,Amphiprora spp.,Oval cylinder,2.52525252525253,π/4*d1*d2*h,0,0,0,51,51,12.75,26046.02385
+PERLE_0,11,11,,Bacteriastrum spp.,Cylinder,2.52525252525253,π/4*d^2*h,0,0,0,51,20.4,0,16669.455264
+PERLE_0,11,11,,Black particles,Sphere,833.333333333333,π/6*d^3,0,0,0,0,28.05,0,11549.86729875
+PERLE_0,11,11,,Black particles,Prolate spheroid,833.333333333333,π/6*d^2*l,30.6,0,0,0,25.5,0,10413.1035
+PERLE_0,11,11,,Ceratium fusus + allied species,Girdle diameter,2.52525252525253,35.198*d^1.9156,0,0,0,0,15.3,0,6545.04884253256
+PERLE_0,11,11,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,12.6262626262626,1.2375*d^2.5989,0,0,0,0,56.1,0,43443.4981048585
+PERLE_0,11,11,,Ciliate (small cone),Cone,5.05050505050505,π/12*d^2*h,0,0,0,42.075,30.6,0,10074.67763625
+PERLE_0,11,11,,Ciliate (spheric),Sphere,7.57575757575758,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_0,11,11,,Cladopyxis spp.,Sphere,5.05050505050505,π/6*d^3,0,0,0,0,26.775,0,10113.726774375
+PERLE_0,11,11,,Dinophysis caudata,Flattended ellipsoid,7.57575757575758,π/6*l*d1*d2,81.6,0,0,0,35.7,21.42,32672.13231744
+PERLE_0,11,11,,Gonyaulax spp. / Amylax spp.,(Cone + half sphere) - 25 percent,2.52525252525253,π/12*d^2*(h+d/2)*0.75,0,0,0,51,43.35,0,26816.0094300656
+PERLE_0,11,11,,"Gymnodiniales (2 cones, small)",2 cones,65.6565656565657,π/12*d^2*h,0,0,0,25.5,15.3,0,1561.965525
+PERLE_0,11,11,,Gymnodiniales (small),Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,39.525,0,0,0,33.15,26.48175,18608.4080994735
+PERLE_0,11,11,,Gyrodinium spp. (small),2 cones,2.52525252525253,π/12*d^2*h,0,0,0,45.9,20.4,0,4998.28968
+PERLE_0,11,11,,Heterocapsa spp.,Cone + half sphere,88.3838383838384,π/12*d^2*(h+d/2),0,0,0,38.25,28.05,0,11293.1218409625
+PERLE_0,11,11,,Kareniaceae,Flattended ellipsoid,25.2525252525253,π/6*l*d1*d2,25.5,0,0,0,22.95,17.2125,5274.319829625
+PERLE_0,11,11,,Katodinium spp.,Half cone + cut flattended ellipsoid,20.2020202020202,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,45.9,21.675,10.8375,4815.25865926875
+PERLE_0,11,11,,Mastogloia spp.,Oval cylinder,2.52525252525253,π/4*d1*d2*h,0,0,0,51,51,20.4,41673.63816
+PERLE_0,11,11,,Naviculoid (small),Parallelepiped - 40 percent,2.52525252525253,I*h*w*0.6,35.7,0,12.75,7.65,0,0,2089.25325
+PERLE_0,11,11,,Nitzschioid with constricted valve,Oval cylinder - 10 percent,5.05050505050505,π/4*d1*d2*h*0.9,0,0,0,35.7,20.4,20.4,10501.75681632
+PERLE_0,11,11,,Oxytoxum spp. (large),2 cones,17.6767676767677,π/12*d^2*h,0,0,0,61.2,17.85,0,6386.70348
+PERLE_0,11,11,,Oxytoxum spp. (small),2 cones,7.57575757575758,π/12*d^2*h,0,0,0,28.05,20.4,0,3054.51036
+PERLE_0,11,11,,Peridiniales (large),sphere - 20 percent,7.57575757575758,π/6*d^3*0.8,0,0,0,0,62.475,0,108341.3998485
+PERLE_0,11,11,,Peridiniales (large),Cone + half sphere,7.57575757575758,π/12*d^2*(h+d/2),0,0,0,76.5,40.8,0,42229.2866688
+PERLE_0,11,11,,Peridiniales (small),Cone + half sphere,37.8787878787879,π/12*d^2*(h+d/2),0,0,0,40.8,33.15,0,16506.6676149375
+PERLE_0,11,11,,Peridiniales (small),Prolate spheroid,37.8787878787879,π/6*d^2*l,30.6,0,0,0,20.4,0,6664.38624
+PERLE_0,11,11,,Phalachroma spp.,Flattended ellipsoid,2.52525252525253,π/6*l*d1*d2,30.6,0,0,0,20.4,9.18,3000.50194752
+PERLE_0,11,11,,Podolampas spp.,Cone,2.52525252525253,π/12*d^2*h,0,0,0,81.6,15.3,0,4998.28968
+PERLE_0,11,11,,Prorocentrum spp.,Flattended ellipsoid,12.6262626262626,π/6*l*d1*d2,35.7,0,0,0,28.05,14.025,8751.4640136
+PERLE_0,11,11,,Protoperidinium spp.,(Cone + half sphere) - 25 percent,2.52525252525253,π/12*d^2*(h+d/2)*0.75,0,0,0,66.3,45.9,0,36920.238807375
+PERLE_0,11,11,,Protoperidinium steinii,(Cone + half sphere) - 25 percent,5.05050505050505,π/12*d^2*(h+d/2)*0.75,0,0,0,45.9,35.7,0,15953.189608125
+PERLE_0,11,11,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,15.1515151515152,l*w*h*0.5,104.55,0,2.55,2.55,0,0,339.9181875
+PERLE_0,11,11,,Scrippsiella spp.,Cone + half sphere,17.6767676767677,π/12*d^2*(h+d/2),0,0,0,25.5,19.125,0,3380.55684553125
+PERLE_0,11,11,,Sticholonche zanclea,Prolate spheroid,1358.58585858586,π/6*d^2*l,36.975,0,0,0,25.5,0,12582.5000625
+PERLE_0,11,11,,Sticholonche zanclea,Sphere,1358.58585858586,π/6*d^3,0,0,0,0,24.225,0,7501.773313125
+PERLE_0,11,11,,Thalassionema spp.,Parallelepiped,20.2020202020202,l*w*h,135.15,0,4.4625,4.4625,0,0,2731.78153125
+PERLE_0,11,11,,Thalassiosira spp.,Cylinder,10.1010101010101,π/4*d^2*h,0,0,0,15.3,30.6,0,11251.8823032
+PERLE_0,11,11,,Thalassiothrix spp.,Parallelepiped,5.05050505050505,l*w*h,126.3,0,2.575,2.575,0,0,839.34225
+PERLE_0,11,11,,Unidentified Autotrophic cell,Sphere,118.686868686869,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_0,11,11,,Unidentified Autotrophic cell,Prolate spheroid,118.686868686869,π/6*d^2*l,26.775,0,0,0,22.95,0,7549.5000375
+PERLE_0,11,11,,Unidentified cell,Sphere,5.05050505050505,π/6*d^3,0,0,0,0,96.9,0,476156.51271
+PERLE_0,11,11,,Unidentified cell,Prolate spheroid - 10 percent,5.05050505050505,π/6*d^2*l*0.9,66.3,0,0,0,35.7,0,39798.881577
+PERLE_0,11,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,154.040404040404,π/6*d^2*l,40.8,0,0,0,35.7,0,27212.91048
+PERLE_0,11,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,154.040404040404,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_0,11,11,,Unidentified pennal diatom (small),Half parallelepiped,2.52525252525253,l*w*h*0.5,25.5,0,5.1,5.1,0,0,331.6275
+PERLE_1,6,7,,Chaetoceros spp.,Cylinder,15.3061224489796,π/4*d^2*h,0,0,0,30.6,20.4,0,10001.6731584
+PERLE_1,6,7,,Ciliate (large cone),Cone,10.2040816326531,π/12*d^2*h,0,0,0,51,30.6,0,12495.7242
+PERLE_1,6,7,,Ciliate (spheric),Sphere,25.5102040816327,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_1,6,7,,Cladopyxis spp.,Prolate spheroid,5.10204081632653,π/6*d^2*l,40.8,0,0,0,28.05,0,16799.80698
+PERLE_1,6,7,,Cochlodinium spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,30.6,0,0,0,25.5,17.085,6980.3343918
+PERLE_1,6,7,,Dinophysis spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,33.15,0,0,0,33.15,14.9175,8583.4671597675
+PERLE_1,6,7,,Fecal pellet,Prolate spheroid,,π/6*d^2*l,73.95,0,0,0,40.8,0,64422.40032
+PERLE_1,6,7,,"Gymnodiniales (2 cones, large)",2 cones,5.10204081632653,π/12*d^2*h,0,0,0,56.1,20.4,0,6109.02072
+PERLE_1,6,7,,"Gymnodiniales (2 cones, small)",2 cones,30.6122448979592,π/12*d^2*h,0,0,0,30.6,10.2,0,833.04828
+PERLE_1,6,7,,Gymnodiniales (large),Flattended ellipsoid,20.4081632653061,π/6*l*d1*d2,76.5,0,0,0,35.7,23.919,34203.63851982
+PERLE_1,6,7,,Gymnodiniales (small),Flattended ellipsoid,20.4081632653061,π/6*l*d1*d2,51,0,0,0,33.15,22.2105,19661.27520357
+PERLE_1,6,7,,Heterocapsa spp.,Cone + half sphere,5.10204081632653,π/12*d^2*(h+d/2),0,0,0,25.5,15.3,0,2031.5898603
+PERLE_1,6,7,,Kareniaceae,Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,22.95,0,0,0,20.4,15.3,3750.6274344
+PERLE_1,6,7,,Leptocylindrus spp.,Cylinder,10.2040816326531,π/4*d^2*h,0,0,0,410.55,6.4005,0,13209.4506660195
+PERLE_1,6,7,,Nitzschioid with bicapitated valve ends,Half parallelepiped,5.10204081632653,l*w*h*0.5,25.5,0,5.1,5.1,0,0,331.6275
+PERLE_1,6,7,,Nitzschioid with constricted valve,Oval cylinder - 10 percent,15.3061224489796,π/4*d1*d2*h*0.9,0,0,0,25.5,11.475,11.475,2508.232096755
+PERLE_1,6,7,,Nitzschoid (medium),Half parallelepiped,15.3061224489796,l*w*h*0.5,53.55,0,7.65,5.1,0,0,1044.626625
+PERLE_1,6,7,,Ostreopsidaceae,Flattended ellipsoid,35.7142857142857,π/6*l*d1*d2,25.5,0,0,0,12.75,8.925,1519.35139125
+PERLE_1,6,7,,Oxytoxum spp. (small),Cone,5.10204081632653,π/12*d^2*h,0,0,0,30.6,7.65,0,468.5896575
+PERLE_1,6,7,,Peridiniales (small),sphere - 20 percent,15.3061224489796,π/6*d^3*0.8,0,0,0,0,30.6,0,11995.895232
+PERLE_1,6,7,,Peridiniales (small),Prolate spheroid,15.3061224489796,π/6*d^2*l,38.25,0,0,0,30.6,0,18743.5863
+PERLE_1,6,7,,Pronoctiluca spp.,Flattended ellipsoid,10.2040816326531,π/6*l*d1*d2,48.45,0,0,0,22.95,18.36,10689.28818804
+PERLE_1,6,7,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,10.2040816326531,l*w*h*0.5,107.1,0,2.55,2.55,0,0,348.208875
+PERLE_1,6,7,,Radiolarian,Prolate spheroid,5.10204081632653,π/6*d^2*l,40.8,0,0,0,25.5,0,13884.138
+PERLE_1,6,7,,Scrippsiella spp.,Cone + half sphere,15.3061224489796,π/12*d^2*(h+d/2),0,0,0,25.5,17.85,0,2871.5741294625
+PERLE_1,6,7,,Thalassionema spp.,Parallelepiped,35.7142857142857,l*w*h,95.625,0,4.59,4.59,0,0,2129.04855
+PERLE_1,6,7,,Thalassiosira spp.,Cylinder,66.3265306122449,π/4*d^2*h,0,0,0,11.475,25.5,0,5209.20477
+PERLE_1,6,7,,Tintinid,Prolate spheroid,10.2040816326531,π/6*d^2*l,117.3,0,0,0,14.025,0,11697.386265
+PERLE_1,6,7,,Torodinium spp.,Flattended ellipsoid,30.6122448979592,π/6*l*d1*d2,33.15,0,0,0,15.3,10.251,2722.330412802
+PERLE_1,6,7,,Unidentified cell,Sphere,30.6122448979592,π/6*d^3,0,0,0,0,24.225,0,7501.773313125
+PERLE_1,6,7,,Unidentified cell,Prolate spheroid,30.6122448979592,π/6*d^2*l,61.2,0,0,0,30.6,0,33321.9312
+PERLE_1,6,7,,Unidentified dinoflagellate (conic),2 cones,15.3061224489796,π/12*d^2*h,0,0,0,33.15,12.75,0,1509.9000075
+PERLE_1,6,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,183.673469387755,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,6,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere - 10 percent,183.673469387755,π/6*d^3*0.9,0,0,0,0,45.9,0,45546.914709
+PERLE_1,6,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,183.673469387755,π/6*d^2*l,31.875,0,0,0,25.5,0,10846.9828125
+PERLE_1,6,7,,Unidentified pennal diatom (medium),Parallelepiped,20.4081632653061,l*w*h,102,0,6.12,6.4005,0,0,3995.44812
+PERLE_1,6,7,,Unidentified pennal diatom (small),Half parallelepiped,30.6122448979592,l*w*h*0.5,20.4,0,5.1,5.1,0,0,265.302
+PERLE_1,6,7,,Warnowiaceae,Flattended ellipsoid,10.2040816326531,π/6*l*d1*d2,76.5,0,0,0,35.7,23.919,34203.63851982
+PERLE_1,6,11,,Amphisolenia spp.,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,288.4,18.025,0,73593.03263235
+PERLE_1,6,11,,Ciliate (large cone),Cone,20.4081632653061,π/12*d^2*h,0,0,0,66.3,51,0,45123.4485
+PERLE_1,6,11,,Ciliate (spheric),Sphere,5.10204081632653,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_1,6,11,,Foraminifera,Prolate spheroid,5.10204081632653,π/6*d^2*l,40.8,0,0,0,35.7,0,27212.91048
+PERLE_1,6,11,,"Gymnodiniales (2 cones, small)",2 cones,30.6122448979592,π/12*d^2*h,0,0,0,43.35,15.3,0,2499.14484
+PERLE_1,6,11,,Gymnodiniales (large),Flattended ellipsoid,10.2040816326531,π/6*l*d1*d2,61.2,0,0,0,35.7,23.919,27362.910815856
+PERLE_1,6,11,,Gymnodiniales (small),Flattended ellipsoid,96.9387755102041,π/6*l*d1*d2,25.5,0,0,0,16.575,11.10525,3699.577227654
+PERLE_1,6,11,,Heterocapsa spp.,2 cones,15.3061224489796,π/12*d^2*h,0,0,0,25.5,10.2,0,694.2069
+PERLE_1,6,11,,Mesoporos spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,30.6,0,0,0,30.6,15.3,7501.2548688
+PERLE_1,6,11,,Oxytoxum spp. (small),2 cones,30.6122448979592,π/12*d^2*h,0,0,0,22.95,10.2,0,624.78621
+PERLE_1,6,11,,Prorocentrum spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,40.8,0,0,0,25.5,12.75,6945.60636
+PERLE_1,6,11,,Protoperidinium spp.,(Cone + half sphere) - 25 percent,10.2040816326531,π/12*d^2*(h+d/2)*0.75,0,0,0,58.65,45.9,0,33755.6469096
+PERLE_1,6,11,,Thalassiosira spp.,Cylinder,20.4081632653061,π/4*d^2*h,0,0,0,15.3,30.6,0,12189.5391618
+PERLE_1,6,11,,Tintinid,Prolate spheroid,10.2040816326531,π/6*d^2*l,61.2,0,0,0,35.7,0,40819.36572
+PERLE_1,6,11,,Unidentified cell,Cone,10.2040816326531,π/12*d^2*h,0,0,0,40.8,12.75,0,1735.51725
+PERLE_1,6,11,,Unidentified cell,Sphere,10.2040816326531,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,6,11,,Unidentified centric diatom (short cylinder),Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,20.4,10.2,0,1666.9455264
+PERLE_1,6,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,188.775510204082,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,6,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,188.775510204082,π/6*d^2*l,30.6,0,0,0,20.4,0,6664.38624
+PERLE_1,6,11,,Unidentified pennal diatom (large),Parallelepiped - 40 percent,5.10204081632653,I*h*w*0.6,357,0,48.45,48.45,0,0,502813.6155
+PERLE_1,6,11,,Unidentified pennal diatom (small),Parallelepiped,10.2040816326531,l*w*h,40.8,0,10.2,10.2,0,0,4244.832
+PERLE_1,6,21,,Alexandrium spp.,Sphere - 10 percent,15.3061224489796,π/6*d^3*0.9,0,0,0,0,22.95,0,5693.364338625
+PERLE_1,6,21,,Ceratium fusus + allied species,Girdle diameter,10.2040816326531,35.198*d^1.9156,0,0,0,0,14.025,0,5580.35169356075
+PERLE_1,6,21,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,15.3061224489796,1.2375*d^2.5989,0,0,0,0,38.25,0,16056.32150498
+PERLE_1,6,21,,Ciliate (large cone),Cone,30.6122448979592,π/12*d^2*h,0,0,0,51,30.6,0,12495.7242
+PERLE_1,6,21,,Ciliate (small cone),Cone,51.0204081632653,π/12*d^2*h,0,0,0,35.7,22.95,0,5137.13106
+PERLE_1,6,21,,Ciliate (spheric),Prolate spheroid,51.0204081632653,π/6*d^2*l,39.525,0,0,0,25.5,0,13450.2586875
+PERLE_1,6,21,,Ciliate (spheric),Sphere,51.0204081632653,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_1,6,21,,Cochlodinium spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,35.7,0,0,0,30.6,20.502,11726.961778224
+PERLE_1,6,21,,Dinophysiales,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,40.8,0,0,0,20.4,9.18,4000.66926336
+PERLE_1,6,21,,Gonyaulacales,Prolate spheroid - 20 percent,5.10204081632653,π/6*d^2*l*0.8,48.45,0,0,0,40.8,0,33766.223616
+PERLE_1,6,21,,"Gymnodiniales (2 cones, small)",2 cones,45.9183673469388,π/12*d^2*h,0,0,0,24.225,11.475,0,854.742245625
+PERLE_1,6,21,,Gymnodiniales (small),Flattended ellipsoid,45.9183673469388,π/6*l*d1*d2,30.6,0,0,0,17.85,11.9595,3705.3941729805
+PERLE_1,6,21,,Gyrodinium spp. (large),2 cones,5.10204081632653,π/12*d^2*h,0,0,0,71.4,25.5,0,12148.62075
+PERLE_1,6,21,,Gyrodinium spp. (small),2 cones,35.7142857142857,π/12*d^2*h,0,0,0,25.5,15.3,0,1561.965525
+PERLE_1,6,21,,Heterocapsa spp.,Cone + half sphere,30.6122448979592,π/12*d^2*(h+d/2),0,0,0,28.05,21.675,0,4845.64568709375
+PERLE_1,6,21,,Kareniaceae,Flattended ellipsoid,45.9183673469388,π/6*l*d1*d2,26.775,0,0,0,20.4,15.3,4961.767543425
+PERLE_1,6,21,,Katodinium spp.,Half cone + cut flattended ellipsoid,5.10204081632653,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,51,25.5,12.75,7379.7067575
+PERLE_1,6,21,,Oxytoxum spp. (small),Cone,5.10204081632653,π/12*d^2*h,0,0,0,20.4,7.65,0,312.393105
+PERLE_1,6,21,,Peridiniales (small),sphere - 20 percent,102.040816326531,π/6*d^3*0.8,0,0,0,0,30.6,0,11995.895232
+PERLE_1,6,21,,Scrippsiella spp.,Cone + half sphere,30.6122448979592,π/12*d^2*(h+d/2),0,0,0,30.6,25.5,0,7379.7067575
+PERLE_1,6,21,,Thalassionema spp.,Parallelepiped,5.10204081632653,l*w*h,45.9,0,6.12,6.4005,0,0,1797.951654
+PERLE_1,6,21,,Thalassiosira spp.,Cylinder,10.2040816326531,π/4*d^2*h,0,0,0,17.2125,34.425,0,16614.1074633188
+PERLE_1,6,21,,Tintinid,Prolate spheroid - 10 percent,5.10204081632653,π/6*d^2*l*0.9,76.5,0,0,0,25.5,0,23429.482875
+PERLE_1,6,21,,Unidentified cell,Flattended ellipsoid,25.5102040816327,π/6*l*d1*d2,40.8,0,0,0,15.3,10.251,3350.560508064
+PERLE_1,6,21,,Unidentified cell,Sphere,25.5102040816327,π/6*d^3,0,0,0,0,28.05,0,11836.227645
+PERLE_1,6,21,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,265.30612244898,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,6,21,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,265.30612244898,π/6*d^2*l,25.5,0,0,0,15.3,0,3401.61381
+PERLE_1,6,21,,Warnowiaceae,Flattended ellipsoid,35.7142857142857,π/6*l*d1*d2,40.8,0,0,0,20.4,13.668,5956.552014336
+PERLE_1,13,5,,Chaetoceros spp.,Cylinder,10.2040816326531,π/4*d^2*h,0,0,0,20.4,10.2,0,1666.9455264
+PERLE_1,13,5,,Ciliate (small cone),Cone,5.10204081632653,π/12*d^2*h,0,0,0,35.7,25.5,0,6074.310375
+PERLE_1,13,5,,Ciliate (spheric),Prolate spheroid,5.10204081632653,π/6*d^2*l,40.8,0,0,0,30.6,0,19993.15872
+PERLE_1,13,5,,Cladopyxis spp.,Sphere,5.10204081632653,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,13,5,,Fragilaria spp.,Half parallelepiped,10.2040816326531,l*w*h*0.5,28.05,0,5.1,5.1,0,0,364.79025
+PERLE_1,13,5,,Gonyaulax spp. / Amylax spp.,(Cone + half sphere) - 25 percent,20.4081632653061,π/12*d^2*(h+d/2)*0.75,0,0,0,44.625,30.6,0,11172.1163551594
+PERLE_1,13,5,,"Gymnodiniales (2 cones, small)",2 cones,15.3061224489796,π/12*d^2*h,0,0,0,40.8,17.85,0,3401.61381
+PERLE_1,13,5,,Gymnodiniales (small),Flattended ellipsoid,25.5102040816327,π/6*l*d1*d2,20.4,0,0,0,10.2,6.834,744.569001792
+PERLE_1,13,5,,Heterocapsa spp.,Cone + half sphere,117.34693877551,π/12*d^2*(h+d/2),0,0,0,20.4,15.3,0,1719.0375741
+PERLE_1,13,5,,Kareniaceae,Flattended ellipsoid,25.5102040816327,π/6*l*d1*d2,25.5,0,0,0,20.4,15.3,4167.363816
+PERLE_1,13,5,,Katodinium spp.,Half cone + cut flattended ellipsoid,5.10204081632653,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,45.9,17.85,8.925,3254.4506800575
+PERLE_1,13,5,,Naviculoid (large),Parallelepiped - 40 percent,5.10204081632653,I*h*w*0.6,109.65,0,25.5,25.5,0,0,42779.9475
+PERLE_1,13,5,,Naviculoid (small),Parallelepiped - 40 percent,5.10204081632653,I*h*w*0.6,35.7,0,15.3,15.3,0,0,5014.2078
+PERLE_1,13,5,,Peridiniales (large),sphere - 20 percent,5.10204081632653,π/6*d^3*0.8,0,0,0,0,61.2,0,95967.161856
+PERLE_1,13,5,,Podolampas spp.,Cone,10.2040816326531,π/12*d^2*h,0,0,0,81.6,12.75,0,3471.0345
+PERLE_1,13,5,,Proboscia spp.,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,673.2,10.2,0,55009.2023712
+PERLE_1,13,5,,Pronoctiluca spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,45.9,0,0,0,30.6,24.48,18003.01168512
+PERLE_1,13,5,,Pseudonitzschia spp. (seriata type),Half parallelepiped,30.6122448979592,l*w*h*0.5,45.9,0,5.1,5.1,0,0,596.9295
+PERLE_1,13,5,,Scrippsiella spp.,Cone + half sphere,5.10204081632653,π/12*d^2*(h+d/2),0,0,0,35.7,22.95,0,6504.9944565375
+PERLE_1,13,5,,Tintinid,Prolate spheroid,5.10204081632653,π/6*d^2*l,45.9,0,0,0,15.3,0,5623.07589
+PERLE_1,13,5,,Unidentified cell,Prolate spheroid,10.2040816326531,π/6*d^2*l,22.95,0,0,0,12.75,0,1952.45690625
+PERLE_1,13,5,,Unidentified cell,Sphere,10.2040816326531,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_1,13,5,,Unidentified cell (egg?),Prolate spheroid,5.10204081632653,π/6*d^2*l,112.2,0,0,0,56.1,0,184797.87678
+PERLE_1,13,5,,Unidentified centric diatom (long cylinder),Cylinder,20.4081632653061,π/4*d^2*h,0,0,0,66.3,19.125,0,19326.1496967
+PERLE_1,13,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,117.34693877551,π/6*d^2*l,28.05,0,0,0,20.4,0,6109.02072
+PERLE_1,13,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Flattended ellipsoid,117.34693877551,π/6*l*d1*d2,20.4,0,0,0,15.3,10.251,1675.280254032
+PERLE_1,13,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,117.34693877551,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,13,5,,Unidentified pennal diatom (small),Parallelepiped,20.4081632653061,l*w*h,45.9,0,5.1,5.1,0,0,530.604
+PERLE_1,13,5,,Warnowiaceae,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,58.65,0,0,0,33.15,22.2105,22610.4664841055
+PERLE_1,13,20,,Ceratium horridum + allied species,Girdle diameter,5.10204081632653,0.32437*d^3.0474,0,0,0,0,45.9,0,37605.2654564736
+PERLE_1,13,20,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,5.10204081632653,1.2375*d^2.5989,0,0,0,0,38.25,0,16056.32150498
+PERLE_1,13,20,,Ciliate (large cone),Cone,5.10204081632653,π/12*d^2*h,0,0,0,56.1,40.8,0,24436.08288
+PERLE_1,13,20,,Ciliate (small cone),Cone,153.061224489796,π/12*d^2*h,0,0,0,35.7,30.6,0,8747.00694
+PERLE_1,13,20,,Ciliate (spheric),Sphere,61.2244897959184,π/6*d^3,0,0,0,0,31.875,0,17029.763015625
+PERLE_1,13,20,,Diatom piece (with cytoplasm),Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,1020,20.4,0,333389.10528
+PERLE_1,13,20,,Diatoma vulgaris,Parallelepiped,158.163265306122,l*w*h,20.4,0,5.1,5.1,0,0,530.604
+PERLE_1,13,20,,Dinophysiales,Flattended ellipsoid,10.2040816326531,π/6*l*d1*d2,45.9,0,0,0,36.975,16.63875,14803.2576551475
+PERLE_1,13,20,,Foraminifera,Prolate spheroid,10.2040816326531,π/6*d^2*l,33.15,0,0,0,21.675,0,8252.38452375
+PERLE_1,13,20,,Gonyaulacales,Sphere - 25 percent,25.5102040816327,π/6*d^3*0.75,0,0,0,0,81.6,0,213260.35968
+PERLE_1,13,20,,Gonyaulacales,Prolate spheroid - 20 percent,25.5102040816327,π/6*d^2*l*0.8,51,0,0,0,30.6,0,21992.474592
+PERLE_1,13,20,,"Gymnodiniales (2 cones, large)",2 cones,10.2040816326531,π/12*d^2*h,0,0,0,53.55,38.25,0,20500.797515625
+PERLE_1,13,20,,"Gymnodiniales (2 cones, small)",2 cones,25.5102040816327,π/12*d^2*h,0,0,0,30.6,12.75,0,1301.6379375
+PERLE_1,13,20,,Gymnodiniales (large),Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,66.3,0,0,0,51,34.17,72130.1220486
+PERLE_1,13,20,,Gymnodiniales (small),Flattended ellipsoid,132.65306122449,π/6*l*d1*d2,38.25,0,0,0,17.85,11.9595,4275.4548149775
+PERLE_1,13,20,,Heterocapsa spp.,2 cones,20.4081632653061,π/12*d^2*h,0,0,0,25.5,22.95,0,3514.42243125
+PERLE_1,13,20,,Kareniaceae,Flattended ellipsoid,71.4285714285714,π/6*l*d1*d2,25.5,0,0,0,22.95,17.2125,5538.03582110625
+PERLE_1,13,20,,Mesoporos spp.,Flattended ellipsoid,35.7142857142857,π/6*l*d1*d2,30.6,0,0,0,30.6,15.3,7501.2548688
+PERLE_1,13,20,,Peridiniales (small),sphere - 20 percent,15.3061224489796,π/6*d^3*0.8,0,0,0,0,33.15,0,15522.466284
+PERLE_1,13,20,,Phalachroma spp.,Flattended ellipsoid,10.2040816326531,π/6*l*d1*d2,35.7,0,0,0,28.05,12.6225,6618.294660285
+PERLE_1,13,20,,Podolampas spp.,Cone + half sphere,20.4081632653061,π/12*d^2*(h+d/2),0,0,0,35.7,28.05,0,10242.5988790125
+PERLE_1,13,20,,Podolampas spp.,cone -10 percent,20.4081632653061,π/12*d^2*h*0.9,0,0,0,61.2,22.95,0,7591.1524515
+PERLE_1,13,20,,Protoperidinium spp.,(Cone + half sphere) - 25 percent,10.2040816326531,π/12*d^2*(h+d/2)*0.75,0,0,0,39.525,45.9,0,39856.9279964625
+PERLE_1,13,20,,Pseudosolenia calcar-avis,Cylinder,15.3061224489796,π/4*d^2*h,0,0,0,790.5,30.6,0,581347.252332
+PERLE_1,13,20,,Rhizosolenia spp.,Cylinder,10.2040816326531,π/4*d^2*h,0,0,0,1173,10.2,0,95849.367768
+PERLE_1,13,20,,Scrippsiella spp.,Cone + half sphere,20.4081632653061,π/12*d^2*(h+d/2),0,0,0,25.5,17.85,0,2871.5741294625
+PERLE_1,13,20,,Thalassionema spp.,Parallelepiped,15.3061224489796,l*w*h,107.1,0,4.08,4.08,0,0,1782.82944
+PERLE_1,13,20,,Thalassiosira spp.,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,10.2,20.4,0,3333.8910528
+PERLE_1,13,20,,Thalassiothrix spp.,Parallelepiped,5.10204081632653,l*w*h,586.5,0,4.08,4.08,0,0,9763.1136
+PERLE_1,13,20,,Torodinium spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,40.8,0,0,0,25.5,17.085,9307.1125224
+PERLE_1,13,20,,Unidentified Autotrophic cell,Sphere,10.2040816326531,π/6*d^3,0,0,0,0,35.7,0,23811.29667
+PERLE_1,13,20,,Unidentified cell,Cone,5.10204081632653,π/12*d^2*h,0,0,0,45.9,17.85,0,3826.81553625
+PERLE_1,13,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,193.877551020408,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,13,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,193.877551020408,π/6*d^2*l,30.6,0,0,0,17.85,0,4651.18623
+PERLE_1,13,20,,Unidentified pennal diatom (small),Half parallelepiped,15.3061224489796,l*w*h*0.5,28.05,0,8.16,7.65,0,0,902.0268
+PERLE_1,13,20,,Warnowiaceae,Flattended ellipsoid,10.2040816326531,π/6*l*d1*d2,30.6,0,0,0,25.5,17.085,6980.3343918
+PERLE_1,14,4,,Centrodinium spp.,2 cones,2.02061022428774,π/12*d^2*h,0,0,0,58.65,33.15,0,16864.888876875
+PERLE_1,14,4,,Ciliate (cylindric),Cylinder,6.06183067286321,π/4*d^2*h,0,0,0,73.95,10.2,0,6042.6775332
+PERLE_1,14,4,,Ciliate (small cone),Cone,26.2679329157406,π/12*d^2*h,0,0,0,40.8,25.5,0,6942.069
+PERLE_1,14,4,,Ciliate (spheric),Prolate spheroid,32.3297635886038,π/6*d^2*l,56.1,0,0,0,20.4,0,12218.04144
+PERLE_1,14,4,,Ciliate (spheric),Sphere,32.3297635886038,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,14,4,,Coscinodiscus spp.,Cylinder,2.02061022428774,π/4*d^2*h,0,0,0,40.8,81.6,0,213369.0273792
+PERLE_1,14,4,,"Gymnodiniales (2 cones, small)",2 cones,4.04122044857547,π/12*d^2*h,0,0,0,43.35,22.95,0,5974.518133125
+PERLE_1,14,4,,Gymnodiniales (small),Flattended ellipsoid,30.309153364316,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,4467.414010752
+PERLE_1,14,4,,Heterocapsa spp.,Flattended ellipsoid,12.1236613457264,π/6*l*d1*d2,25.5,0,0,0,15.3,10.251,2094.10031754
+PERLE_1,14,4,,Kareniaceae,Flattended ellipsoid,12.1236613457264,π/6*l*d1*d2,20.4,0,0,0,20.4,15.3,3333.8910528
+PERLE_1,14,4,,Katodinium spp.,Half cone + cut flattended ellipsoid,4.04122044857547,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,40.8,15.3,7.65,2125.35554616
+PERLE_1,14,4,,Nitzschia longissima var. closterium,Prolate spheroid,8.08244089715094,π/6*d^2*l,20.4,0,0,0,6.4005,0,437.357289069
+PERLE_1,14,4,,Nitzschioid with bicapitated valve ends,Half parallelepiped,22.2267124671651,l*w*h*0.5,45.9,0,5.1,4.08,0,0,477.5436
+PERLE_1,14,4,,Oxytoxum spp. (small),2 cones,8.08244089715094,π/12*d^2*h,0,0,0,33.15,16.575,0,2876.619841875
+PERLE_1,14,4,,Pseudonitzschia spp. (seriata type),Half parallelepiped,10.1030511214387,l*w*h*0.5,99.45,0,5.1,5.1,0,0,1293.34725
+PERLE_1,14,4,,Scrippsiella spp.,Cone + half sphere,12.1236613457264,π/12*d^2*(h+d/2),0,0,0,24.225,14.025,0,1639.81425155625
+PERLE_1,14,4,,Thalassionema spp.,Parallelepiped,16.1648817943019,l*w*h,96.9,0,5.1,5.1,0,0,2520.369
+PERLE_1,14,4,,Thalassiosira spp.,Cylinder,8.08244089715094,π/4*d^2*h,0,0,0,10.2,20.4,0,3333.8910528
+PERLE_1,14,4,,Thalassiothrix spp.,Parallelepiped,12.1236613457264,l*w*h,293.25,0,5.1,5.1,0,0,7627.4325
+PERLE_1,14,4,,Unidentified cell,Prolate spheroid,4.04122044857547,π/6*d^2*l,61.2,0,0,0,25.5,0,20826.207
+PERLE_1,14,4,,Unidentified dinoflagellate (conic),Cone,12.1236613457264,π/12*d^2*h,0,0,0,40.8,30.6,0,9996.57936
+PERLE_1,14,4,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,72.7419680743585,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,14,4,,Unidentified pennal diatom (medium),Parallelepiped,20.2061022428774,l*w*h,153,0,6.12,6.4005,0,0,5993.17218
+PERLE_1,14,4,,Unidentified pennal diatom (medium),Half parallelepiped,20.2061022428774,l*w*h*0.5,71.4,0,6.12,6.4005,0,0,1398.406842
+PERLE_1,14,10,,Actiniscus pentasterias,Sphere,15.3061224489796,π/6*d^3,0,0,0,0,28.05,0,11549.86729875
+PERLE_1,14,10,,Asterolampra spp.,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,17.85,35.7,0,17867.5723611
+PERLE_1,14,10,,Ceratium furca + allied species,Girdle diameter,5.10204081632653,2.3038*d^2.532,0,0,0,0,35.7,0,19669.8341065216
+PERLE_1,14,10,,Ceratium horridum + allied species,Girdle diameter,5.10204081632653,0.32437*d^3.0474,0,0,0,0,40.8,0,26264.3381845007
+PERLE_1,14,10,,Ciliate (large cone),Cone,15.3061224489796,π/12*d^2*h,0,0,0,51,33.15,0,14665.1207625
+PERLE_1,14,10,,Ciliate (small cone),Cone,66.3265306122449,π/12*d^2*h,0,0,0,40.8,25.5,0,6942.069
+PERLE_1,14,10,,Ciliate (spheric),Sphere,158.163265306122,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_1,14,10,,Ciliate (spheric),Prolate spheroid,158.163265306122,π/6*d^2*l,34.425,0,0,0,31.875,0,20392.3276875
+PERLE_1,14,10,,Cladopyxis spp.,Prolate spheroid,5.10204081632653,π/6*d^2*l,30.6,0,0,0,22.95,0,8434.613835
+PERLE_1,14,10,,Cochlodinium spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,61.2,0,0,0,38.25,25.6275,31411.5047631
+PERLE_1,14,10,,Corythodinium spp. + allied species,2 cones,5.10204081632653,π/12*d^2*h,0,0,0,66.3,38.25,0,25381.93978125
+PERLE_1,14,10,,Dinophysis spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,25.5,0,0,0,20.4,9.18,2500.4182896
+PERLE_1,14,10,,Filamentous algae,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,571.2,7.65,0,26254.3920408
+PERLE_1,14,10,,"Gymnodiniales (2 cones, large)",2 cones - 10 percent,25.5102040816327,π/12*d^2*h*0.9,0,0,0,71.4,22.95,0,8856.34452675
+PERLE_1,14,10,,"Gymnodiniales (2 cones, small)",2 cones,35.7142857142857,π/12*d^2*h,0,0,0,40.8,15.3,0,2499.14484
+PERLE_1,14,10,,Gymnodiniales (large),Flattended ellipsoid,30.6122448979592,π/6*l*d1*d2,51,0,0,0,45.9,30.753,37693.80571572
+PERLE_1,14,10,,Gymnodiniales (large),Prolate spheroid - 20 percent,30.6122448979592,π/6*d^2*l*0.8,86.7,0,0,0,45.9,0,76473.832104
+PERLE_1,14,10,,Gymnodiniales (large),Prolate spheroid,30.6122448979592,π/6*d^2*l,56.1,0,0,0,43.35,0,55172.0933775
+PERLE_1,14,10,,Gymnodiniales (small),Flattended ellipsoid,56.1224489795918,π/6*l*d1*d2,38.25,0,0,0,21.675,14.52225,8411.302942119
+PERLE_1,14,10,,Heterocapsa spp.,Cone + half sphere,86.734693877551,π/12*d^2*(h+d/2),0,0,0,28.05,19.125,0,3658.38109993125
+PERLE_1,14,10,,Kareniaceae,Flattended ellipsoid,66.3265306122449,π/6*l*d1*d2,22.95,0,0,0,17.85,13.3875,3021.3387666
+PERLE_1,14,10,,Katodinium spp.,Half cone + cut flattended ellipsoid,35.7142857142857,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,33.15,15.3,7.65,1726.851381255
+PERLE_1,14,10,,Nitzschoid (medium),Half parallelepiped,10.2040816326531,l*w*h*0.5,56.1,0,5.1,5.1,0,0,729.5805
+PERLE_1,14,10,,Oxytoxum spp. (small),Cone,45.9183673469388,π/12*d^2*h,0,0,0,28.05,10.2,0,763.62759
+PERLE_1,14,10,,Peridiniales (small),sphere - 20 percent,76.530612244898,π/6*d^3*0.8,0,0,0,0,24.225,0,6001.4186505
+PERLE_1,14,10,,Prorocentrum spp.,Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,51,0,0,0,21.675,10.8375,6220.658696175
+PERLE_1,14,10,,Radiolarian,Sphere,5.10204081632653,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,14,10,,Scrippsiella spp.,Cone + half sphere,35.7142857142857,π/12*d^2*(h+d/2),0,0,0,20.4,12.75,0,1139.5135434375
+PERLE_1,14,10,,Thalassiosira spp.,Cylinder,20.4081632653061,π/4*d^2*h,0,0,0,16.575,33.15,0,14559.72733215
+PERLE_1,14,10,,Tintinid,Prolate spheroid,40.8163265306122,π/6*d^2*l,61.2,0,0,0,28.05,0,23099.7345975
+PERLE_1,14,10,,Torodinium spp.,Flattended ellipsoid,20.4081632653061,π/6*l*d1*d2,35.7,0,0,0,25.5,17.085,8457.838504731
+PERLE_1,14,10,,Unidentified cell,Prolate spheroid,15.3061224489796,π/6*d^2*l,38.25,0,0,0,30.6,0,23325.35184
+PERLE_1,14,10,,Unidentified cell,Sphere,15.3061224489796,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_1,14,10,,Unidentified dinoflagellate (conic),Cone,10.2040816326531,π/12*d^2*h,0,0,0,51,12.75,0,2169.3965625
+PERLE_1,14,10,,Unidentified dinoflagellate (conic),cone -10 percent,10.2040816326531,π/12*d^2*h*0.9,0,0,0,40.8,28.05,0,7559.913141
+PERLE_1,14,10,,Unidentified dinoflagellate (sphere or prolate spheroid),Cone + half sphere,474.489795918367,π/12*d^2*(h+d/2),0,0,0,20.4,12.75,0,1139.5135434375
+PERLE_1,14,10,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,474.489795918367,π/6*d^2*l,28.05,0,0,0,17.85,0,4651.18623
+PERLE_1,14,10,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,474.489795918367,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,14,10,,Unidentified pennal diatom (medium),Parallelepiped,5.10204081632653,l*w*h,112.2,0,6.12,6.4005,0,0,4394.992932
+PERLE_1,14,10,,Unidentified pennal diatom (small),Parallelepiped,25.5102040816327,l*w*h,25.5,0,5.1,5.1,0,0,663.255
+PERLE_1,14,10,,Warnowiaceae,Flattended ellipsoid,40.8163265306122,π/6*l*d1*d2,45.9,0,0,0,22.95,15.3765,8481.106286037
+PERLE_1,14,19,,Ceratium furca + allied species,Girdle diameter,8.05055750110695,2.3038*d^2.532,0,0,0,0,21.675,0,5895.85666310916
+PERLE_1,14,19,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,4.02527875055348,1.2375*d^2.5989,0,0,0,0,40.8,0,18988.4670567369
+PERLE_1,14,19,,Ciliate (cylindric),Cylinder,4.02527875055348,π/4*d^2*h,0,0,0,45.9,10.2,0,3750.6274344
+PERLE_1,14,19,,Ciliate (large cone),Cone,4.02527875055348,π/12*d^2*h,0,0,0,81.6,45.9,0,44984.60712
+PERLE_1,14,19,,Ciliate (small cone),Cone,8.05055750110695,π/12*d^2*h,0,0,0,35.7,30.6,0,8747.00694
+PERLE_1,14,19,,Cochlodinium spp.,Flattended ellipsoid,12.0758362516604,π/6*l*d1*d2,45.9,0,0,0,30.6,20.502,15077.522286288
+PERLE_1,14,19,,Dictyocha spp.,Half sphere,4.02527875055348,π/6*d^3*0.5,0,0,0,0,35.7,0,11911.7149074
+PERLE_1,14,19,,Foraminifera,Prolate spheroid,4.02527875055348,π/6*d^2*l,48.45,0,0,0,25.5,0,16487.413875
+PERLE_1,14,19,,"Gymnodiniales (2 cones, large)",2 cones,20.1263937527674,π/12*d^2*h,0,0,0,126.225,34.425,0,59491.3619334375
+PERLE_1,14,19,,"Gymnodiniales (2 cones, small)",2 cones,84.530853761623,π/12*d^2*h,0,0,0,40.8,17.85,0,4252.0172625
+PERLE_1,14,19,,Gymnodiniales (small),Flattended ellipsoid,88.5561325121765,π/6*l*d1*d2,26.775,0,0,0,16.575,11.10525,2652.527068884
+PERLE_1,14,19,,Heterocapsa spp.,Cone + half sphere,48.3033450066417,π/12*d^2*(h+d/2),0,0,0,22.95,15.3,0,1875.3137172
+PERLE_1,14,19,,Kareniaceae,Flattended ellipsoid,56.3539025077487,π/6*l*d1*d2,22.95,0,0,0,19.125,14.34375,3359.93707665
+PERLE_1,14,19,,Oxytoxum spp. (large),2 cones,4.02527875055348,π/12*d^2*h,0,0,0,86.7,20.4,0,9441.21384
+PERLE_1,14,19,,Oxytoxum spp. (small),2 cones,12.0758362516604,π/12*d^2*h,0,0,0,30.6,12.75,0,1301.6379375
+PERLE_1,14,19,,Peridiniales (small),Cone + half sphere,32.2022300044278,π/12*d^2*(h+d/2),0,0,0,25.5,20.4,0,3889.5395616
+PERLE_1,14,19,,Peridiniales (small),sphere - 20 percent,32.2022300044278,π/6*d^3*0.8,0,0,0,0,30.6,0,11995.895232
+PERLE_1,14,19,,Phalachroma spp.,Flattended ellipsoid,4.02527875055348,π/6*l*d1*d2,40.8,0,0,0,35.7,16.065,12252.04961904
+PERLE_1,14,19,,Pseudosolenia calcar-avis,Cylinder,4.02527875055348,π/4*d^2*h,0,0,0,1147.5,35.7,0,1148629.651785
+PERLE_1,14,19,,Scrippsiella spp.,Cone + half sphere,88.5561325121765,π/12*d^2*(h+d/2),0,0,0,21.675,14.025,0,1507.41363031875
+PERLE_1,14,19,,Thalassionema spp.,Parallelepiped,16.1011150022139,l*w*h,91.8,0,5.1,5.1,0,0,1528.13952
+PERLE_1,14,19,,Thalassiothrix spp.,Parallelepiped,4.02527875055348,l*w*h,714,0,5.1,5.1,0,0,18571.14
+PERLE_1,14,19,,Unidentified cell,Sphere,16.1011150022139,π/6*d^3,0,0,0,0,51,0,69420.69
+PERLE_1,14,19,,Unidentified cell,Prolate spheroid,16.1011150022139,π/6*d^2*l,51,0,0,0,22.95,0,12651.9207525
+PERLE_1,14,19,,Unidentified dinoflagellate (conic),Cone,16.1011150022139,π/12*d^2*h,0,0,0,51,36.975,0,18817.345783125
+PERLE_1,14,19,,Unidentified dinoflagellate (conic),2 cones,16.1011150022139,π/12*d^2*h,0,0,0,25.5,15.3,0,1561.965525
+PERLE_1,14,19,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,277.74423378819,π/6*d^2*l,25.5,0,0,0,19.125,0,4902.83623125
+PERLE_1,14,19,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,277.74423378819,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,14,19,,Unidentified pennal diatom (small),Oval cylinder,32.2022300044278,π/4*d1*d2*h,0,0,0,22.95,8.925,8.925,1562.761431
+PERLE_1,14,19,,Warnowiaceae,Flattended ellipsoid,16.1011150022139,π/6*l*d1*d2,40.8,0,0,0,20.4,13.668,5956.552014336
+PERLE_1,18,9,,Chaetoceros spp.,Cylinder,64.6595271772075,π/4*d^2*h,0,0,0,25.5,15.3,0,5834.3093424
+PERLE_1,18,9,,Ciliate (large cone),Cone,12.1236613457264,π/12*d^2*h,0,0,0,81.6,20.4,0,8885.84832
+PERLE_1,18,9,,Ciliate (large cone),Truncated cone,12.1236613457264,π/3*h*(d2+d2/2*d1/2+d1),0,0,0,79.05,61.2,25.5,41819.3597052
+PERLE_1,18,9,,Ciliate (spheric),Sphere,84.8656294200849,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,18,9,,Corythodinium spp. + allied species,2 cones,8.08244089715094,π/12*d^2*h,0,0,0,72.675,31.875,0,19650.394063125
+PERLE_1,18,9,,"Gymnodiniales (2 cones, small)",2 cones,20.2061022428774,π/12*d^2*h,0,0,0,35.7,15.3,0,2186.751735
+PERLE_1,18,9,,Gymnodiniales (small),Flattended ellipsoid,36.3709840371792,π/6*l*d1*d2,30.6,0,0,0,20.4,13.668,4467.414010752
+PERLE_1,18,9,,Heterocapsa spp.,Cone + half sphere,32.3297635886038,π/12*d^2*(h+d/2),0,0,0,20.4,12.75,0,1139.5135434375
+PERLE_1,18,9,,Heterocapsa spp.,Prolate spheroid - 20 percent,32.3297635886038,π/6*d^2*l*0.8,35.7,0,0,0,25.5,0,9718.8966
+PERLE_1,18,9,,Kareniaceae,Flattended ellipsoid,12.1236613457264,π/6*l*d1*d2,21.675,0,0,0,15.3,11.475,1992.520824525
+PERLE_1,18,9,,Mastogloia spp.,Oval cylinder,4.04122044857547,π/4*d1*d2*h,0,0,0,28.05,28.05,6.375,3939.4611073125
+PERLE_1,18,9,,Nitzschioid with bicapitated valve ends,Half parallelepiped,12.1236613457264,l*w*h*0.5,30.6,0,5.1,5.1,0,0,397.953
+PERLE_1,18,9,,Ostreopsidaceae,Flattended ellipsoid,44.4534249343302,π/6*l*d1*d2,25.5,0,0,0,20.4,14.28,3889.5395616
+PERLE_1,18,9,,Oxytoxum spp. (large),2 cones,4.04122044857547,π/12*d^2*h,0,0,0,99.45,15.3,0,6091.6655475
+PERLE_1,18,9,,Peridiniales (small),sphere - 20 percent,16.1648817943019,π/6*d^3*0.8,0,0,0,0,33.15,0,15522.466284
+PERLE_1,18,9,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,4.04122044857547,l*w*h*0.5,142.8,0,2.55,2.55,0,0,464.2785
+PERLE_1,18,9,,Pseudonitzschia spp. (seriata type),Half parallelepiped,16.1648817943019,l*w*h*0.5,48.45,0,4.08,4.08,0,0,403.25904
+PERLE_1,18,9,,Scrippsiella spp.,Cone + half sphere,4.04122044857547,π/12*d^2*(h+d/2),0,0,0,25.5,20.4,0,3889.5395616
+PERLE_1,18,9,,Thalassionema spp.,Parallelepiped,28.2885431400283,l*w*h,135.15,0,5.1,5.1,0,0,3515.2515
+PERLE_1,18,9,,Thalassiosira spp.,Cylinder,20.2061022428774,π/4*d^2*h,0,0,0,11.475,22.95,0,4746.8878466625
+PERLE_1,18,9,,Unidentified dinoflagellate (conic),2 cones,60.6183067286321,π/12*d^2*h,0,0,0,28.05,11.475,0,1431.80173125
+PERLE_1,18,9,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid - 20 percent,177.813699737321,π/6*d^2*l*0.8,33.15,0,0,0,30.6,0,12995.553168
+PERLE_1,18,9,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,177.813699737321,π/6*d^3,0,0,0,0,21.675,0,5384.442268125
+PERLE_1,18,9,,Unidentified dinoflagellate (sphere or prolate spheroid),sphere - 20 percent,177.813699737321,π/6*d^3*0.8,0,0,0,0,45.9,0,40486.146408
+PERLE_1,18,9,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,177.813699737321,π/6*d^2*l,25.5,0,0,0,20.4,0,5553.6552
+PERLE_1,18,9,,Unidentified pennal diatom (medium),Parallelepiped,8.08244089715094,l*w*h,81.6,0,6.12,6.4005,0,0,3196.358496
+PERLE_1,18,9,,Warnowiaceae,Flattended ellipsoid,12.1236613457264,π/6*l*d1*d2,38.25,0,0,0,25.5,17.085,9307.1125224
+PERLE_1,18,20,,Ceratium horridum + allied species,Girdle diameter,20.4081632653061,0.32437*d^3.0474,0,0,0,0,45.9,0,37605.2654564736
+PERLE_1,18,20,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,102.040816326531,1.2375*d^2.5989,0,0,0,0,35.7,0,13562.9344088978
+PERLE_1,18,20,,Ceratocorys spp.,Sphere,20.4081632653061,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,18,20,,Chaetoceros spp.,Cylinder,20.4081632653061,π/4*d^2*h,0,0,0,40.8,15.3,0,7501.2548688
+PERLE_1,18,20,,Ciliate (large cone),Cone,20.4081632653061,π/12*d^2*h,0,0,0,61.2,40.8,0,26657.54496
+PERLE_1,18,20,,Ciliate (small cone),Cone,306.122448979592,π/12*d^2*h,0,0,0,35.7,25.5,0,6074.310375
+PERLE_1,18,20,,Ciliate (spheric),Prolate spheroid,469.387755102041,π/6*d^2*l,40.8,0,0,0,25.5,0,13884.138
+PERLE_1,18,20,,Ciliate (spheric),Sphere,469.387755102041,π/6*d^3,0,0,0,0,26.775,0,10113.726774375
+PERLE_1,18,20,,Coscinodiscus spp.,Cylinder,61.2244897959184,π/4*d^2*h,0,0,0,22.3125,44.625,0,34983.0657835313
+PERLE_1,18,20,,Diatom piece (with cytoplasm),Cylinder,0,π/4*d^2*h,0,0,0,204,15.3,0,37506.274344
+PERLE_1,18,20,,Dictyocha spp.,Half prolate spheroid,20.4081632653061,π/6*d^2*l*0.5,35.7,0,0,0,25.5,0,6074.310375
+PERLE_1,18,20,,Gonyaulax spp. / Amylax spp.,(Cone + half sphere) - 25 percent,40.8163265306122,π/12*d^2*(h+d/2)*0.75,0,0,0,56.1,40.8,0,25004.182896
+PERLE_1,18,20,,"Gymnodiniales (2 cones, large)",2 cones,142.857142857143,π/12*d^2*h,0,0,0,61.2,25.5,0,10413.1035
+PERLE_1,18,20,,"Gymnodiniales (2 cones, small)",2 cones,61.2244897959184,π/12*d^2*h,0,0,0,45.9,15.3,0,2811.537945
+PERLE_1,18,20,,Gymnodiniales (large),Flattended ellipsoid,61.2244897959184,π/6*l*d1*d2,67.575,0,0,0,42.075,28.19025,43033.761525447
+PERLE_1,18,20,,Gymnodiniales (small),Flattended ellipsoid,959.183673469388,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5025.840762096
+PERLE_1,18,20,,Heterocapsa spp.,sphere - 20 percent,714.285714285714,π/6*d^3*0.8,0,0,0,0,20.4,0,3554.339328
+PERLE_1,18,20,,Heterocapsa spp.,Cone + half sphere,714.285714285714,π/12*d^2*(h+d/2),0,0,0,25.5,12.75,0,1356.5637421875
+PERLE_1,18,20,,Kareniaceae,Flattended ellipsoid,265.30612244898,π/6*l*d1*d2,25.5,0,0,0,17.85,13.3875,3190.637921625
+PERLE_1,18,20,,Oxytoxum spp. (large),2 cones,40.8163265306122,π/12*d^2*h,0,0,0,79.05,17.85,0,6590.626756875
+PERLE_1,18,20,,Oxytoxum spp. (small),2 cones,183.673469387755,π/12*d^2*h,0,0,0,31.875,15.3,0,1928.5935440625
+PERLE_1,18,20,,Peridiniales (small),sphere - 20 percent,224.489795918367,π/6*d^3*0.8,0,0,0,0,27.54,0,8745.007624128
+PERLE_1,18,20,,Phalachroma spp.,Flattended ellipsoid,40.8163265306122,π/6*l*d1*d2,30.6,0,0,0,30.6,13.77,6751.12938192
+PERLE_1,18,20,,Podolampas spp.,Cone,20.4081632653061,π/12*d^2*h,0,0,0,66.3,25.5,0,11280.862125
+PERLE_1,18,20,,Proboscia spp.,Cylinder,20.4081632653061,π/4*d^2*h,0,0,0,443.7,6.375,0,14162.5254684375
+PERLE_1,18,20,,Prorocentrum spp.,Flattended ellipsoid,40.8163265306122,π/6*l*d1*d2,38.25,0,0,0,51,19.125,19534.5178875
+PERLE_1,18,20,,Protoperidinium spp.,Prolate spheroid - 20 percent,183.673469387755,π/6*d^2*l*0.8,36.975,0,0,0,30.6,0,14495.040072
+PERLE_1,18,20,,Radiolarian,Prolate spheroid,40.8163265306122,π/6*d^2*l,30.6,0,0,0,22.95,0,8538.74487
+PERLE_1,18,20,,Rhizosolenia spp.,Cylinder,20.4081632653061,π/4*d^2*h,0,0,0,484.5,15.3,0,89077.401567
+PERLE_1,18,20,,Scrippsiella spp.,Cone + half sphere,142.857142857143,π/12*d^2*(h+d/2),0,0,0,30.6,17.85,0,3296.9925190125
+PERLE_1,18,20,,Thalassiosira spp.,Cylinder,163.265306122449,π/4*d^2*h,0,0,0,15.3,30.6,0,11251.8823032
+PERLE_1,18,20,,Torodinium spp.,Flattended ellipsoid,40.8163265306122,π/6*l*d1*d2,40.8,0,0,0,17.85,11.9595,4560.485135976
+PERLE_1,18,20,,Unidentified cell,Prolate spheroid,20.4081632653061,π/6*d^2*l,25.5,0,0,0,17.85,0,4252.0172625
+PERLE_1,18,20,,Unidentified dinoflagellate (conic),2 cones,224.489795918367,π/12*d^2*h,0,0,0,20.4,10.2,0,555.36552
+PERLE_1,18,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2510.20408163265,π/6*d^2*l,22.95,0,0,0,20.4,0,5553.6552
+PERLE_1,18,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2510.20408163265,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,18,20,,Warnowiaceae,Flattended ellipsoid,122.448979591837,π/6*l*d1*d2,45.9,0,0,0,20.4,13.668,5130.545777973
+PERLE_1,24,5,,Ciliate (large cone),Cone,4.0016006402561,π/12*d^2*h,0,0,0,66.3,40.8,0,28879.00704
+PERLE_1,24,5,,Ciliate (small cone),Cone,4.0016006402561,π/12*d^2*h,0,0,0,30.6,25.5,0,5206.55175
+PERLE_1,24,5,,Ciliate (spheric),Sphere,32.0128051220488,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,24,5,,Cladopyxis spp.,Sphere,8.0032012805122,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,24,5,,Dactyliosolen spp.,Cylinder,16.0064025610244,π/4*d^2*h,0,0,0,150.45,25.5,0,76835.7703575
+PERLE_1,24,5,,Diatom piece (with cytoplasm),Cylinder,4.0016006402561,π/4*d^2*h,0,0,0,357,51,0,729288.6678
+PERLE_1,24,5,,Filamentous algae,Cylinder,4.0016006402561,π/4*d^2*h,0,0,0,280.5,6.375,0,8953.3206984375
+PERLE_1,24,5,,Gonyaulacales,Prolate spheroid - 20 percent,8.0032012805122,π/6*d^2*l*0.8,38.25,0,0,0,30.6,0,16411.051116
+PERLE_1,24,5,,"Gymnodiniales (2 cones, small)",2 cones,16.0064025610244,π/12*d^2*h,0,0,0,35.7,14.025,0,1804.93794
+PERLE_1,24,5,,Gymnodiniales (small),(Cone + half sphere) - 25 percent,40.016006402561,π/12*d^2*(h+d/2)*0.75,0,0,0,28.05,22.95,0,4087.59786795937
+PERLE_1,24,5,,Gymnodiniales (small),Flattended ellipsoid,40.016006402561,π/6*l*d1*d2,25.5,0,0,0,16.575,11.10525,2472.2017637625
+PERLE_1,24,5,,Heterocapsa spp.,Cone + half sphere,4.0016006402561,π/12*d^2*(h+d/2),0,0,0,30.6,12.75,0,1573.6139409375
+PERLE_1,24,5,,Oxytoxum spp. (small),2 cones,8.0032012805122,π/12*d^2*h,0,0,0,26.775,14.025,0,1659.5883703125
+PERLE_1,24,5,,Peridiniales (small),sphere - 20 percent,12.0048019207683,π/6*d^3*0.8,0,0,0,0,25.5,0,6942.069
+PERLE_1,24,5,,Prorocentrum spp.,Flattended ellipsoid,4.0016006402561,π/6*l*d1*d2,30.6,0,0,0,17.85,8.925,2552.5103373
+PERLE_1,24,5,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,28.0112044817927,l*w*h*0.5,76.5,0,2.55,2.55,0,0,248.720625
+PERLE_1,24,5,,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.0016006402561,l*w*h*0.5,51,0,5.1,5.1,0,0,663.255
+PERLE_1,24,5,,Rhizosolenia spp.,Cylinder,4.0016006402561,π/4*d^2*h,0,0,0,300.9,5.1,0,6146.8616286
+PERLE_1,24,5,,Scrippsiella spp.,Cone + half sphere,20.0080032012805,π/12*d^2*(h+d/2),0,0,0,25.5,17.85,0,2960.56471095
+PERLE_1,24,5,,Thalassionema spp.,Parallelepiped,8.0032012805122,l*w*h,89.25,0,4.59,4.59,0,0,2034.86634
+PERLE_1,24,5,,Thalassiosira spp.,Cylinder,24.0096038415366,π/4*d^2*h,0,0,0,13.3875,26.775,0,7589.16019929375
+PERLE_1,24,5,,Thoracosphaera spp.,Sphere,12.0048019207683,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,24,5,,Unidentified cell,Prolate spheroid,4.0016006402561,π/6*d^2*l,28.05,0,0,0,22.95,0,7983.37935
+PERLE_1,24,5,,Unidentified dinoflagellate (conic),2 cones,40.016006402561,π/12*d^2*h,0,0,0,25.5,12.75,0,1084.69828125
+PERLE_1,24,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,80.0320128051221,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,24,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid - 20 percent,80.0320128051221,π/6*d^2*l*0.8,35.7,0,0,0,30.6,0,13995.211104
+PERLE_1,24,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,80.0320128051221,π/6*d^2*l,30.6,0,0,0,20.4,0,6664.38624
+PERLE_1,24,5,,Unidentified pennal diatom (medium),Parallelepiped,8.0032012805122,l*w*h,85.425,0,8.415,8.415,0,0,5984.2182375
+PERLE_1,24,8,,Alexandrium spp.,Sphere - 10 percent,15.3061224489796,π/6*d^3*0.9,0,0,0,0,33.15,0,17462.7745695
+PERLE_1,24,8,,Corythodinium spp. + allied species,2 cones,5.10204081632653,π/12*d^2*h,0,0,0,35.7,30.6,0,8747.00694
+PERLE_1,24,8,,Fecal pellet,Prolate spheroid,15.3061224489796,π/6*d^2*l,94.35,0,0,0,42.075,0,95861.29530375
+PERLE_1,24,8,,Foraminifera,Prolate spheroid,5.10204081632653,π/6*d^2*l,30.6,0,0,0,20.4,0,6664.38624
+PERLE_1,24,8,,Gymnodiniales (large),Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,76.5,0,0,0,35.7,23.919,34203.63851982
+PERLE_1,24,8,,Podolampas spp.,Cone,5.10204081632653,π/12*d^2*h,0,0,0,61.2,30.6,0,14994.86904
+PERLE_1,24,8,,Radiolarian,Sphere,5.10204081632653,π/6*d^3,0,0,0,0,81.6,0,284347.14624
+PERLE_1,24,8,,Rhizosolenia spp.,Cylinder,10.2040816326531,π/4*d^2*h,0,0,0,369.75,8.925,0,25017.205907925
+PERLE_1,24,8,,Thalassionema spp.,Parallelepiped,25.5102040816327,l*w*h,45.9,0,5.1,5.1,0,0,1193.859
+PERLE_1,24,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere - 10 percent,382.65306122449,π/6*d^3*0.9,0,0,0,0,20.4,0,3998.631744
+PERLE_1,24,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,382.65306122449,π/6*d^2*l,25.5,0,0,0,15.3,0,3123.93105
+PERLE_1,24,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,382.65306122449,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,24,8,,Unidentified pennal diatom (medium),Half parallelepiped,5.10204081632653,l*w*h*0.5,61.2,0,10.2,10.2,0,0,3183.624
+PERLE_1,24,19,,Ceratium fusus + allied species,Girdle diameter,4.01735497348546,35.198*d^1.9156,0,0,0,0,28.05,0,20901.5351248917
+PERLE_1,24,19,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,8.03470994697091,1.2375*d^2.5989,0,0,0,0,38.25,0,16056.32150498
+PERLE_1,24,19,,Chaetoceros spp.,Cylinder,8.03470994697091,π/4*d^2*h,0,0,0,31.875,14.025,0,5000.8365792
+PERLE_1,24,19,,Ciliate (large cone),Cone,12.0520649204564,π/12*d^2*h,0,0,0,81.6,20.4,0,8885.84832
+PERLE_1,24,19,,Fecal pellet,Cylinder,,π/4*d^2*h,0,0,0,229.5,53.55,0,516883.34330325
+PERLE_1,24,19,,"Gymnodiniales (2 cones, large)",2 cones,16.0694198939418,π/12*d^2*h,0,0,0,53.55,17.85,0,4464.618125625
+PERLE_1,24,19,,Heterocapsa spp.,Cone + half sphere,56.2429696287964,π/12*d^2*(h+d/2),0,0,0,20.4,12.75,0,1356.5637421875
+PERLE_1,24,19,,Peridiniales (small),sphere - 20 percent,76.3297444962237,π/6*d^3*0.8,0,0,0,0,22.95,0,5060.768301
+PERLE_1,24,19,,Phalachroma spp.,Flattended ellipsoid,4.01735497348546,π/6*l*d1*d2,38.25,0,0,0,28.05,12.6225,7091.0299931625
+PERLE_1,24,19,,Podolampas spp.,Cone,8.03470994697091,π/12*d^2*h,0,0,0,68.85,20.4,0,7497.43452
+PERLE_1,24,19,,Pseudosolenia calcar-avis,Cylinder,4.01735497348546,π/4*d^2*h,0,0,0,749.7,66.3,0,2588245.4820222
+PERLE_1,24,19,,Thalassiosira spp.,Cylinder,4.01735497348546,π/4*d^2*h,0,0,0,15.3,30.6,0,11251.8823032
+PERLE_1,24,19,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,325.405752852322,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,24,19,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,325.405752852322,π/6*d^2*l,22.95,0,0,0,12.75,0,1735.51725
+PERLE_1,24,19,,Unidentified pennal diatom (medium),Parallelepiped - 20 percent,4.01735497348546,I*h*w*0.6,56.1,0,10.2,10.2,0,0,3501.9864
+PERLE_1,26,8,,Ciliate (small cone),Truncated cone,15.9127978676851,π/3*h*(d2+d2/2*d1/2+d1),0,0,0,38.25,30.6,20.4,8293.871124
+PERLE_1,26,8,,Ciliate (small cone),Cone,15.9127978676851,π/12*d^2*h,0,0,0,33.15,21.675,0,4312.76036625
+PERLE_1,26,8,,Ciliate (spheric),Prolate spheroid,63.6511914707404,π/6*d^2*l,34.425,0,0,0,30.6,0,16869.22767
+PERLE_1,26,8,,Ciliate (spheric),Sphere,63.6511914707404,π/6*d^3,0,0,0,0,28.05,0,11836.227645
+PERLE_1,26,8,,Filamentous algae,Cylinder,3.97819946692127,π/4*d^2*h,0,0,0,40.8,5.1,0,833.4727632
+PERLE_1,26,8,,"Gymnodiniales (2 cones, small)",2 cones,39.7819946692127,π/12*d^2*h,0,0,0,38.25,22.95,0,4920.19140375
+PERLE_1,26,8,,Gymnodiniales (large),Flattended ellipsoid,3.97819946692127,π/6*l*d1*d2,56.1,0,0,0,30.6,20.502,18428.082794352
+PERLE_1,26,8,,Gymnodiniales (small),Flattended ellipsoid,75.5857898715042,π/6*l*d1*d2,25.5,0,0,0,12.75,8.5425,1454.236331625
+PERLE_1,26,8,,Gymnodiniales (small),Sphere - 10 percent,75.5857898715042,π/6*d^3*0.9,0,0,0,0,25.5,0,7809.827625
+PERLE_1,26,8,,Heterocapsa spp.,Prolate spheroid - 20 percent,35.8037952022915,π/6*d^2*l*0.8,20.4,0,0,0,15.3,0,1999.315872
+PERLE_1,26,8,,Kareniaceae,Flattended ellipsoid,3.97819946692127,π/6*l*d1*d2,25.5,0,0,0,20.4,15.3,4167.363816
+PERLE_1,26,8,,Leptocylindrus spp.,Cylinder,3.97819946692127,π/4*d^2*h,0,0,0,214.2,7.65,0,9845.3970153
+PERLE_1,26,8,,Nitzschia longissima var. closterium,Prolate spheroid,7.95639893384254,π/6*d^2*l,51,0,0,0,5.1,0,694.2069
+PERLE_1,26,8,,Nitzschoid (medium),Half parallelepiped,19.8909973346064,l*w*h*0.5,91.8,0,5.1,5.1,0,0,1193.859
+PERLE_1,26,8,,Ostreopsidaceae,Flattended ellipsoid,27.8473962684489,π/6*l*d1*d2,31.875,0,0,0,22.95,16.065,6284.03735421
+PERLE_1,26,8,,Oxytoxum spp. (small),2 cones,11.9345984007638,π/12*d^2*h,0,0,0,34.425,14.025,0,2078.281906875
+PERLE_1,26,8,,Podolampas spp.,Cone + half sphere,3.97819946692127,π/12*d^2*(h+d/2),0,0,0,45.9,15.3,0,3281.7990051
+PERLE_1,26,8,,Proboscia spp.,Cylinder,3.97819946692127,π/4*d^2*h,0,0,0,204,7.65,0,9376.568586
+PERLE_1,26,8,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,7.95639893384254,l*w*h*0.5,73.95,0,2.55,2.55,0,0,240.4299375
+PERLE_1,26,8,,Pseudonitzschia spp. (seriata type),Half parallelepiped,47.7383936030553,l*w*h*0.5,96.9,0,4.08,4.08,0,0,806.51808
+PERLE_1,26,8,,Thalassionema spp.,Parallelepiped,51.7165930699765,l*w*h,127.5,0,5.1,5.1,0,0,2801.58912
+PERLE_1,26,8,,Unidentified cell (egg?),Sphere,3.97819946692127,π/6*d^3,0,0,0,0,61.2,0,119958.95232
+PERLE_1,26,8,,Unidentified centric diatom (short cylinder),Cylinder,15.9127978676851,π/4*d^2*h,0,0,0,34.425,11.475,0,3633.420327075
+PERLE_1,26,8,,Unidentified dinoflagellate (conic),Cone,107.411385606874,π/12*d^2*h,0,0,0,25.5,10.2,0,555.36552
+PERLE_1,26,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,135.258781875323,π/6*d^3,0,0,0,0,21.675,0,5384.442268125
+PERLE_1,26,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,135.258781875323,π/6*d^2*l,30.6,0,0,0,20.4,0,6664.38624
+PERLE_1,26,8,,Unidentified pennal diatom (medium),Oval cylinder,23.8691968015276,π/4*d1*d2*h,0,0,0,91.8,6.4005,6.12,2824.2224581032
+PERLE_1,26,8,,Unidentified pennal diatom (medium),Oval cylinder - 10 percent,23.8691968015276,π/4*d1*d2*h*0.9,0,0,0,58.65,9.69,9.69,3921.2809826652
+PERLE_1,26,8,,Warnowiaceae,Flattended ellipsoid,7.95639893384254,π/6*l*d1*d2,45.9,0,0,0,28.05,18.7935,12901.984734177
+PERLE_1,26,10,,Ciliate (small cone),Cone,39.6275014860313,π/12*d^2*h,0,0,0,35.7,35.7,0,10204.84143
+PERLE_1,26,10,,Coscinodiscus spp.,Cylinder,7.92550029720626,π/4*d^2*h,0,0,0,22.95,45.9,0,37975.1027733
+PERLE_1,26,10,,Diatom piece (with cytoplasm),Cylinder,3.96275014860313,π/4*d^2*h,0,0,0,382.5,35.7,0,382876.550595
+PERLE_1,26,10,,"Gymnodiniales (2 cones, small)",2 cones,15.8510005944125,π/12*d^2*h,0,0,0,45.9,20.4,0,4998.28968
+PERLE_1,26,10,,Heterocapsa spp.,Cone + half sphere,3.96275014860313,π/12*d^2*(h+d/2),0,0,0,25.5,17.85,0,2871.5741294625
+PERLE_1,26,10,,Nitzschioid with constricted valve,Oval cylinder - 10 percent,3.96275014860313,π/4*d1*d2*h*0.9,0,0,0,80.58,17.85,17.85,18148.348498203
+PERLE_1,26,10,,Oxytoxum spp. (small),2 cones,3.96275014860313,π/12*d^2*h,0,0,0,51,12.75,0,2169.3965625
+PERLE_1,26,10,,Unidentified dinoflagellate (conic),Cone,35.6647513374282,π/12*d^2*h,0,0,0,20.4,7.65,0,312.393105
+PERLE_1,26,10,,Unidentified pennal diatom (medium),Parallelepiped,3.96275014860313,l*w*h,122.4,0,6.12,6.375,0,0,4775.436
+PERLE_1,26,20,,Amphidinium spp.,Flattended ellipsoid,11.9345984007638,π/6*l*d1*d2,35.7,0,0,0,35.7,24.99,16676.40087036
+PERLE_1,26,20,,Ceratium furca + allied species,Girdle diameter,27.8473962684489,2.3038*d^2.532,0,0,0,0,30.6,0,13313.4749598765
+PERLE_1,26,20,,Ceratium fusus + allied species,Girdle diameter,3.97819946692127,35.198*d^1.9156,0,0,0,0,15.3,0,6545.04884253256
+PERLE_1,26,20,,Ceratium horridum + allied species,Girdle diameter,3.97819946692127,0.32437*d^3.0474,0,0,0,0,35.7,0,17484.0404507326
+PERLE_1,26,20,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,11.9345984007638,1.2375*d^2.5989,0,0,0,0,25.5,0,6062.43772384853
+PERLE_1,26,20,,Ciliate (large cone),Cone,3.97819946692127,π/12*d^2*h,0,0,0,56.1,45.9,0,30926.917395
+PERLE_1,26,20,,Ciliate (small cone),Cone,71.6075904045829,π/12*d^2*h,0,0,0,35.7,25.5,0,6508.1896875
+PERLE_1,26,20,,Ciliate (spheric),Sphere,39.7819946692127,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_1,26,20,,Ciliate (spheric),Prolate spheroid,39.7819946692127,π/6*d^2*l,29.325,0,0,0,22.95,0,8573.455215
+PERLE_1,26,20,,Cochlodinium spp.,Flattended ellipsoid,3.97819946692127,π/6*l*d1*d2,45.9,0,0,0,40.8,27.336,26804.484064512
+PERLE_1,26,20,,Corythodinium spp. + allied species,2 cones,15.9127978676851,π/12*d^2*h,0,0,0,44.625,31.875,0,11909.987128125
+PERLE_1,26,20,,Dinophysis spp.,Flattended ellipsoid,3.97819946692127,π/6*l*d1*d2,30.6,0,0,0,30.6,13.77,6751.12938192
+PERLE_1,26,20,,Foraminifera,Prolate spheroid,3.97819946692127,π/6*d^2*l,45.9,0,0,0,40.8,0,39986.31744
+PERLE_1,26,20,,Gonyaulacales,Sphere - 10 percent,15.9127978676851,π/6*d^3*0.9,0,0,0,0,25.5,0,7809.827625
+PERLE_1,26,20,,Guinardia spp.,Cylinder,19.8909973346064,π/4*d^2*h,0,0,0,204,25.5,0,104184.0954
+PERLE_1,26,20,,"Gymnodiniales (2 cones, large)",2 cones,15.9127978676851,π/12*d^2*h,0,0,0,66.3,25.5,0,11280.862125
+PERLE_1,26,20,,"Gymnodiniales (2 cones, small)",2 cones,79.5639893384254,π/12*d^2*h,0,0,0,33.15,15.3,0,2030.5551825
+PERLE_1,26,20,,Gymnodiniales (large),Flattended ellipsoid,7.95639893384254,π/6*l*d1*d2,66.3,0,0,0,56.1,37.587,73200.439988676
+PERLE_1,26,20,,Gymnodiniales (large),Prolate spheroid,7.95639893384254,π/6*d^2*l,102,0,0,0,38.25,0,78098.27625
+PERLE_1,26,20,,Gymnodiniales (small),Flattended ellipsoid,51.7165930699765,π/6*l*d1*d2,30.6,0,0,0,15.3,10.251,2512.920381048
+PERLE_1,26,20,,Heterocapsa spp.,Cone + half sphere,91.4985877391893,π/12*d^2*(h+d/2),0,0,0,25.5,15.3,0,2031.5898603
+PERLE_1,26,20,,Kareniaceae,Flattended ellipsoid,79.5639893384254,π/6*l*d1*d2,21.675,0,0,0,15.3,11.475,1992.520824525
+PERLE_1,26,20,,Naviculoid (large),Parallelepiped - 40 percent,3.97819946692127,I*h*w*0.6,56.1,0,25.5,25.5,0,0,21887.415
+PERLE_1,26,20,,Naviculoid (small),Parallelepiped - 40 percent,3.97819946692127,I*h*w*0.6,48.45,0,20.4,20.4,0,0,12097.7712
+PERLE_1,26,20,,Oxytoxum spp. (small),2 cones,3.97819946692127,π/12*d^2*h,0,0,0,45.9,12.75,0,1952.45690625
+PERLE_1,26,20,,Peridiniales (small),sphere - 20 percent,39.7819946692127,π/6*d^3*0.8,0,0,0,0,25.5,0,6942.069
+PERLE_1,26,20,,Proboscia spp.,Cylinder,7.95639893384254,π/4*d^2*h,0,0,0,566.1,20.4,0,232955.6373144
+PERLE_1,26,20,,Protoperidinium spp.,sphere - 20 percent,3.97819946692127,π/6*d^3*0.8,0,0,0,0,35.7,0,19049.037336
+PERLE_1,26,20,,Pseudonitzschia spp. (seriata type),Half parallelepiped,23.8691968015276,l*w*h*0.5,71.4,0,5.1,5.1,0,0,862.2315
+PERLE_1,26,20,,Pseudosolenia calcar-avis,Cylinder,7.95639893384254,π/4*d^2*h,0,0,0,793.05,48.45,0,1501175.60760667
+PERLE_1,26,20,,Rhizosolenia spp.,Cylinder,11.9345984007638,π/4*d^2*h,0,0,0,357,6.375,0,11395.135434375
+PERLE_1,26,20,,Scrippsiella spp.,Cone + half sphere,39.7819946692127,π/12*d^2*(h+d/2),0,0,0,20.4,14.025,0,1429.27555876875
+PERLE_1,26,20,,Thalassiosira spp.,Cylinder,11.9345984007638,π/4*d^2*h,0,0,0,7.65,30.6,0,5625.9411516
+PERLE_1,26,20,,Thoracosphaera spp.,Sphere,11.9345984007638,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,26,20,,Tintinid,Prolate spheroid,3.97819946692127,π/6*d^2*l,45.9,0,0,0,33.15,0,26397.2173725
+PERLE_1,26,20,,Torodinium spp.,Flattended ellipsoid,19.8909973346064,π/6*l*d1*d2,53.55,0,0,0,25.5,17.085,12215.58518565
+PERLE_1,26,20,,Unidentified cell,Sphere,3.97819946692127,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_1,26,20,,Unidentified dinoflagellate (conic),Cone,91.4985877391893,π/12*d^2*h,0,0,0,25.5,7.65,0,468.5896575
+PERLE_1,26,20,,Unidentified dinoflagellate (conic),2 cones,91.4985877391893,π/12*d^2*h,0,0,0,25.5,22.95,0,3514.42243125
+PERLE_1,26,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,417.710944026734,π/6*d^2*l,25.5,0,0,0,20.4,0,5553.6552
+PERLE_1,26,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,417.710944026734,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_1,26,20,,Warnowiaceae,Flattended ellipsoid,27.8473962684489,π/6*l*d1*d2,38.25,0,0,0,26.775,17.93925,9702.664804602
+PERLE_1,29,21,,Centrodinium spp.,2 cones,3.96275014860313,π/12*d^2*h,0,0,0,61.2,38.25,0,23429.482875
+PERLE_1,29,21,,Ceratium furca + allied species,Girdle diameter,11.8882504458094,2.3038*d^2.532,0,0,0,0,38.25,0,23424.3516287198
+PERLE_1,29,21,,Ceratium fusus + allied species,Girdle diameter,3.96275014860313,35.198*d^1.9156,0,0,0,0,17.85,0,8793.38649413477
+PERLE_1,29,21,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,3.96275014860313,1.2375*d^2.5989,0,0,0,0,35.7,0,13420.6834982724
+PERLE_1,29,21,,Ceratoperidinium falcatum,Prolate spheroid,3.96275014860313,π/6*d^2*l,45.9,0,0,0,25.5,0,15619.65525
+PERLE_1,29,21,,Ciliate (large cone),Cone,15.8510005944125,π/12*d^2*h,0,0,0,127.5,61.2,0,124957.242
+PERLE_1,29,21,,Ciliate (spheric),Sphere,71.3295026748564,π/6*d^3,0,0,0,0,28.05,0,11549.86729875
+PERLE_1,29,21,,Cochlodinium spp.,Flattended ellipsoid,3.96275014860313,π/6*l*d1*d2,40.8,0,0,0,30.6,20.502,13402.242032256
+PERLE_1,29,21,,Corythodinium spp. + allied species,2 cones,3.96275014860313,π/12*d^2*h,0,0,0,51,30.6,0,12495.7242
+PERLE_1,29,21,,Coscinodiscus spp.,Cylinder,3.96275014860313,π/4*d^2*h,0,0,0,89.25,178.5,0,2233446.5451375
+PERLE_1,29,21,,Dinophysiales,Flattended ellipsoid,3.96275014860313,π/6*l*d1*d2,30.6,0,0,0,30.6,13.77,6751.12938192
+PERLE_1,29,21,,Fecal pellet,Cylinder,3.96275014860313,π/4*d^2*h,0,0,0,61.2,15.3,0,11251.8823032
+PERLE_1,29,21,,"Gymnodiniales (2 cones, large)",2 cones,27.7392510402219,π/12*d^2*h,0,0,0,81.6,30.6,0,22492.30356
+PERLE_1,29,21,,"Gymnodiniales (2 cones, small)",2 cones,43.5902516346344,π/12*d^2*h,0,0,0,35.7,10.2,0,1110.73104
+PERLE_1,29,21,,Gymnodiniales (small),Flattended ellipsoid,3.96275014860313,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5211.983012544
+PERLE_1,29,21,,Kareniaceae,Flattended ellipsoid,51.5157519318407,π/6*l*d1*d2,25.5,0,0,0,20.4,15.3,4167.363816
+PERLE_1,29,21,,Ornithocercus spp.,Flattended ellipsoid,3.96275014860313,π/6*l*d1*d2,30.6,0,0,0,30.6,13.77,6751.12938192
+PERLE_1,29,21,,Oxytoxum spp. (large),2 cones,3.96275014860313,π/12*d^2*h,0,0,0,61.2,20.4,0,6664.38624
+PERLE_1,29,21,,Peridiniales (small),Cone + half sphere,55.4785020804438,π/12*d^2*(h+d/2),0,0,0,29.325,21.675,0,4984.55781429375
+PERLE_1,29,21,,Peridiniales (small),Prolate spheroid - 10 percent,55.4785020804438,π/6*d^2*l*0.9,31.875,0,0,0,25.5,0,9762.28453125
+PERLE_1,29,21,,Podolampas spp.,Cone + half sphere,15.8510005944125,π/12*d^2*(h+d/2),0,0,0,48.45,17.85,0,4853.24244405
+PERLE_1,29,21,,Proboscia spp.,Cylinder,3.96275014860313,π/4*d^2*h,0,0,0,1147.5,6.375,0,36627.2210390625
+PERLE_1,29,21,,Pronoctiluca spp.,Flattended ellipsoid,7.92550029720626,π/6*l*d1*d2,38.25,0,0,0,28.05,22.44,12863.26297872
+PERLE_1,29,21,,Prorocentrum spp.,Flattended ellipsoid,11.8882504458094,π/6*l*d1*d2,28.05,0,0,0,28.05,14.025,5777.876290725
+PERLE_1,29,21,,Scrippsiella spp.,Cone + half sphere,11.8882504458094,π/12*d^2*(h+d/2),0,0,0,22.95,15.3,0,1875.3137172
+PERLE_1,29,21,,Thalassionema spp.,Parallelepiped,3.96275014860313,l*w*h,81.6,0,3.825,3.825,0,0,1193.859
+PERLE_1,29,21,,Thalassiosira spp.,Cylinder,11.8882504458094,π/4*d^2*h,0,0,0,16.575,33.15,0,20654.49691305
+PERLE_1,29,21,,Torodinium spp.,Flattended ellipsoid,19.8137507430157,π/6*l*d1*d2,43.35,0,0,0,20.4,13.668,6328.836515232
+PERLE_1,29,21,,Torodinium spp.,Prolate spheroid,19.8137507430157,π/6*d^2*l,52,0,0,0,24.7,0,16602.5825333333
+PERLE_1,29,21,,Unidentified cell,Prolate spheroid,7.92550029720626,π/6*d^2*l,61.2,0,0,0,51,0,83304.828
+PERLE_1,29,21,,Unidentified cell,Sphere,7.92550029720626,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_1,29,21,,Unidentified dinoflagellate (conic),2 cones - 10 percent,67.3667525262532,π/12*d^2*h*0.9,0,0,0,66.3,45.9,0,32894.9939565
+PERLE_1,29,21,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,249.653259361997,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_1,29,21,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,249.653259361997,π/6*d^2*l,30.6,0,0,0,20.4,0,5553.6552
+PERLE_1,29,21,,Warnowiaceae,Flattended ellipsoid,3.96275014860313,π/6*l*d1*d2,40.8,0,0,0,30.6,20.502,13402.242032256
+PERLE_2,0,11,,Ciliate (large cone),Cone,5.10204081632653,π/12*d^2*h,0,0,0,53.55,51,0,37209.48984
+PERLE_2,0,11,,Ciliate (small cone),Cone,30.6122448979592,π/12*d^2*h,0,0,0,25.5,20.4,0,2776.8276
+PERLE_2,0,11,,Ciliate (spheric),Sphere,45.9183673469388,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,0,11,,Diatom piece (with cytoplasm),Cylinder,7.6530612244898,π/4*d^2*h,0,0,0,367.2,22.95,0,151900.4110932
+PERLE_2,0,11,,Dinophysis spp.,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,35.7,0,0,0,28.05,12.6225,6844.89506778
+PERLE_2,0,11,,Fecal pellet,Cylinder,7.6530612244898,π/4*d^2*h,0,0,0,51,40.8,0,66677.821056
+PERLE_2,0,11,,Foraminifera,Prolate spheroid,7.6530612244898,π/6*d^2*l,40.8,0,0,0,25.5,0,13884.138
+PERLE_2,0,11,,"Gymnodiniales (2 cones, large)",2 cones,5.10204081632653,π/12*d^2*h,0,0,0,137.7,45.9,0,75911.524515
+PERLE_2,0,11,,"Gymnodiniales (2 cones, small)",2 cones,7.6530612244898,π/12*d^2*h,0,0,0,28.05,10.2,0,763.62759
+PERLE_2,0,11,,Gymnodiniales (small),Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,38.25,0,0,0,24.225,16.23075,8312.4148715685
+PERLE_2,0,11,,Kareniaceae,Flattended ellipsoid,2.55102040816327,π/6*l*d1*d2,20.4,0,0,0,15.3,11.475,1875.3137172
+PERLE_2,0,11,,Large Synedra spp. or Tabularia spp.,Parallelepiped,2.55102040816327,l*w*h,179.4,0,9.88,9.88,0,0,17512.02336
+PERLE_2,0,11,,Microalgal colony,Prolate spheroid,2.55102040816327,π/6*d^2*l,51,0,0,0,51,0,69420.69
+PERLE_2,0,11,,Nitzschoid (medium),Half parallelepiped,2.55102040816327,l*w*h*0.5,53.55,0,8.925,8.925,0,0,2132.779359375
+PERLE_2,0,11,,Peridiniales (small),Sphere,10.2040816326531,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,0,11,,Proboscia spp.,Cylinder,2.55102040816327,π/4*d^2*h,0,0,0,663,4.08,0,8668.11673728
+PERLE_2,0,11,,Protoperidinium spp.,sphere - 20 percent,5.10204081632653,π/6*d^3*0.8,0,0,0,0,28.05,0,11301.688332
+PERLE_2,0,11,,Pseudonitzschia spp. (seriata type),Half parallelepiped,33.1632653061225,l*w*h*0.5,91.8,0,5.1,5.1,0,0,1193.859
+PERLE_2,0,11,,Radiolarian,Sphere,2.55102040816327,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,0,11,,Surirella spp.,Oval cylinder,2.55102040816327,π/4*d1*d2*h,0,0,0,52,52,11.7,24847.54272
+PERLE_2,0,11,,Thalassionema spp.,Parallelepiped,20.4081632653061,l*w*h,73.95,0,4.08,4.08,0,0,1231.00128
+PERLE_2,0,11,,Thalassiosira spp.,Cylinder,10.2040816326531,π/4*d^2*h,0,0,0,29.325,26.775,0,19840.5586677375
+PERLE_2,0,11,,Thoracosphaera spp.,Sphere,2.55102040816327,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,0,11,,Tintinid,Sphere,10.2040816326531,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_2,0,11,,Tintinid,Prolate spheroid,10.2040816326531,π/6*d^2*l,51,0,0,0,25.5,0,22492.30356
+PERLE_2,0,11,,Torodinium spp.,Flattended ellipsoid,7.6530612244898,π/6*l*d1*d2,38.25,0,0,0,21.675,14.52225,7242.0969314925
+PERLE_2,0,11,,Unidentified cell,Prolate spheroid,5.10204081632653,π/6*d^2*l,38.25,0,0,0,25.5,0,13189.9311
+PERLE_2,0,11,,Unidentified cell (egg?),Prolate spheroid,2.55102040816327,π/6*d^2*l,56.1,0,0,0,37.0005,0,40193.5572903397
+PERLE_2,0,11,,Unidentified centric diatom (short cylinder),Cylinder,2.55102040816327,π/4*d^2*h,0,0,0,51,15.3,0,9376.568586
+PERLE_2,0,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,43.3673469387755,π/6*d^2*l,22.95,0,0,0,15.3,0,2499.14484
+PERLE_2,0,11,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,43.3673469387755,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,0,11,,Unidentified pennal diatom (small),Parallelepiped,7.6530612244898,l*w*h,30.6,0,10.2,6.375,0,0,1989.765
+PERLE_2,0,11,,Warnowiaceae,Flattended ellipsoid,2.55102040816327,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5211.983012544
+PERLE_2,3,20,,Ceratium horridum + allied species,Girdle diameter,3.87251674863494,0.32437*d^3.0474,0,0,0,0,43.35,0,31593.7567222262
+PERLE_2,3,20,,Ciliate (small cone),Cone,30.9801339890795,π/12*d^2*h,0,0,0,30.6,25.5,0,5206.55175
+PERLE_2,3,20,,Cochlodinium spp.,Flattended ellipsoid,3.87251674863494,π/6*l*d1*d2,38.25,0,0,0,22.95,15.3765,7067.5885716975
+PERLE_2,3,20,,Coscinodiscus spp.,Cylinder,3.87251674863494,π/4*d^2*h,0,0,0,25.5,51,0,52092.0477
+PERLE_2,3,20,,Diatom piece (with cytoplasm),Cylinder,7.74503349726988,π/4*d^2*h,0,0,0,191.25,42.075,0,267232.204701
+PERLE_2,3,20,,Dissodinium spp.,Sphere - 60 percent,3.87251674863494,π/6*d^3*0.4,0,0,0,0,61.2,0,47983.580928
+PERLE_2,3,20,,Fecal pellet,Prolate spheroid,11.6175502459048,π/6*d^2*l,,0,0,0,43.35,0,0
+PERLE_2,3,20,,Guinardia spp.,Cylinder,11.6175502459048,π/4*d^2*h,0,0,0,331.5,19.7625,0,100277.1918225
+PERLE_2,3,20,,"Gymnodiniales (2 cones, large)",2 cones,3.87251674863494,π/12*d^2*h,0,0,0,56.1,30.6,0,13745.29662
+PERLE_2,3,20,,Large Synedra spp. or Tabularia spp.,Parallelepiped,3.87251674863494,l*w*h,185.4,0,18.025,18.025,0,0,60236.575875
+PERLE_2,3,20,,Leptocylindrus spp.,Cylinder,15.4900669945398,π/4*d^2*h,0,0,0,188.7,6.375,0,6023.1430153125
+PERLE_2,3,20,,Mastogloia spp.,Oval cylinder,3.87251674863494,π/4*d1*d2*h,0,0,0,30.6,30.6,10.2,7501.2548688
+PERLE_2,3,20,,Nitzschoid (medium),Half parallelepiped,3.87251674863494,l*w*h*0.5,89.25,0,5.1,5.1,0,0,1160.69625
+PERLE_2,3,20,,Peridiniales (small),Prolate spheroid - 20 percent,34.8526507377144,,25.5,0,0,0,17.85,0,3401.61381
+PERLE_2,3,20,,Peridiniales (small),Prolate spheroid,34.8526507377144,π/6*d^2*l,,0,0,0,22.95,0,0
+PERLE_2,3,20,,Proboscia spp.,Cylinder,3.87251674863494,π/4*d^2*h,0,0,0,637.5,29.58,0,438094.121157
+PERLE_2,3,20,,Prorocentrum spp.,Flattended ellipsoid,3.87251674863494,π/6*l*d1*d2,38.25,0,0,0,30.6,15.3,9376.568586
+PERLE_2,3,20,,Pseudosolenia calcar-avis,Cylinder,3.87251674863494,π/4*d^2*h,0,0,0,370.8,51.5,0,772405.00722
+PERLE_2,3,20,,Radiolarian,Truncated cone,7.74503349726988,π/3*h*(d2+d2/2*d1/2+d1),0,0,0,76.5,45.9,12.75,16419.2091525
+PERLE_2,3,20,,Radiolarian,Prolate spheroid - 20 percent,7.74503349726988,π/6*d^2*l*0.8,56.1,0,0,0,45.9,0,49483.067832
+PERLE_2,3,20,,Rhizosolenia spp.,Cylinder,15.4900669945398,π/4*d^2*h,0,0,0,586.5,6.375,0,18720.5796421875
+PERLE_2,3,20,,Thalassionema spp.,Parallelepiped,27.1076172404446,l*w*h,99.45,0,2.55,2.55,0,0,696.41775
+PERLE_2,3,20,,Tintinid,Prolate spheroid,11.6175502459048,π/6*d^2*l,143.8,0,0,0,25.575,0,40079.770905
+PERLE_2,3,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,96.8129187158734,π/6*d^2*l,20.4,0,0,0,15.3,0,2499.14484
+PERLE_2,3,20,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,96.8129187158734,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,3,20,,Unidentified pennal diatom (small),Parallelepiped,3.87251674863494,l*w*h,51,0,6.375,6.375,0,0,2072.671875
+PERLE_2,3,20,,Warnowiaceae,Flattended ellipsoid,7.74503349726988,π/6*l*d1*d2,48.45,0,0,0,28.05,18.7935,13373.1573056235
+PERLE_2,24,7,,Ciliate (small cone),Cone,222.634508348794,π/12*d^2*h,0,0,0,30.6,25.5,0,5206.55175
+PERLE_2,24,7,,Ciliate (spheric),Prolate spheroid,103.896103896104,π/6*d^2*l,43.35,0,0,0,30.6,0,21242.73114
+PERLE_2,24,7,,Eucampia spp. / Ceratulina spp.,Cylinder,11.1317254174397,π/4*d^2*h,0,0,0,40.8,20.4,0,13335.5642112
+PERLE_2,24,7,,Fecal pellet,Prolate spheroid,22.2634508348794,π/6*d^2*l,,0,0,0,38.25,0,0
+PERLE_2,24,7,,Foraminifera,Prolate spheroid,3.71057513914657,π/6*d^2*l,40.8,0,0,0,20.4,0,8885.84832
+PERLE_2,24,7,,Guinardia spp.,Cylinder,37.1057513914657,π/4*d^2*h,0,0,0,201.45,21.675,0,74699.9964018
+PERLE_2,24,7,,"Gymnodiniales (2 cones, small)",2 cones,7.42115027829314,π/12*d^2*h,0,0,0,45.9,15.3,0,2811.537945
+PERLE_2,24,7,,Gymnodiniales (large),Prolate spheroid - 20 percent,3.71057513914657,,76.5,0,0,0,40.8,0,53315.08992
+PERLE_2,24,7,,Kareniaceae,Flattended ellipsoid,3.71057513914657,π/6*l*d1*d2,22.95,0,0,0,22.95,17.2125,4746.8878466625
+PERLE_2,24,7,,Melosira spp.,Cylinder,3.71057513914657,π/4*d^2*h,0,0,0,76.5,25.5,0,39069.035775
+PERLE_2,24,7,,Naviculoid (large),Parallelepiped - 40 percent,3.71057513914657,I*h*w*0.6,102,0,25.5,25.5,0,0,39795.3
+PERLE_2,24,7,,Naviculoid (small),Parallelepiped - 40 percent,3.71057513914657,I*h*w*0.6,38.25,0,7.65,7.65,0,0,1343.091375
+PERLE_2,24,7,,Nitzschia longissima var. closterium,Prolate spheroid,14.8423005565863,π/6*d^2*l,25.5,0,0,0,3.825,0,195.245690625
+PERLE_2,24,7,,Ostreopsidaceae,Flattended ellipsoid,3.71057513914657,π/6*l*d1*d2,25.5,0,0,0,20.4,14.28,3889.5395616
+PERLE_2,24,7,,Oxytoxum spp. (large),2 cones,3.71057513914657,π/12*d^2*h,0,0,0,102,15.3,0,6247.8621
+PERLE_2,24,7,,Oxytoxum spp. (small),Cone,22.2634508348794,π/12*d^2*h,0,0,0,26.775,8.925,0,546.68793375
+PERLE_2,24,7,,Peridiniales (small),Prolate spheroid,74.2115027829314,π/6*d^2*l,,0,0,0,35.7,0,0
+PERLE_2,24,7,,Peridiniales (small),sphere - 20 percent,74.2115027829314,π/6*d^3*0.8,0,0,0,0,30.6,0,11995.895232
+PERLE_2,24,7,,Proboscia spp.,Cylinder,3.71057513914657,π/4*d^2*h,0,0,0,255,7.65,0,11720.7107325
+PERLE_2,24,7,,Pseudonitzschia spp. (seriata type),Half parallelepiped,11.1317254174397,l*w*h*0.5,81.6,0,5.1,2.55,0,0,530.604
+PERLE_2,24,7,,Rhizosolenia spp.,Cylinder,3.71057513914657,π/4*d^2*h,0,0,0,535.5,26.52,0,295799.48365968
+PERLE_2,24,7,,Scrippsiella spp.,Cone + half sphere,3.71057513914657,π/12*d^2*(h+d/2),0,0,0,40.8,25.5,0,9116.1083475
+PERLE_2,24,7,,Thalassionema spp.,Parallelepiped,215.213358070501,l*w*h,81.6,0,3.825,3.825,0,0,1193.859
+PERLE_2,24,7,,Thalassiothrix spp.,Parallelepiped,22.2634508348794,l*w*h,290.7,0,5.1,5.1,0,0,7428.456
+PERLE_2,24,7,,Tintinid,Prolate spheroid,18.5528756957328,π/6*d^2*l,51,0,0,0,30.6,0,19090.68975
+PERLE_2,24,7,,Unidentified cell,Prolate spheroid,7.42115027829314,π/6*d^2*l,45.9,0,0,0,20.4,0,9996.57936
+PERLE_2,24,7,,Unidentified cell,sphere - 20 percent,7.42115027829314,π/6*d^3*0.8,0,0,0,0,35.7,0,19049.037336
+PERLE_2,24,7,,Unidentified centric diatom (long cylinder),Cylinder,7.42115027829314,π/4*d^2*h,0,0,0,76.5,15.3,0,14064.852879
+PERLE_2,24,7,,Unidentified centric diatom (short cylinder),Cylinder,3.71057513914657,π/4*d^2*h,0,0,0,51,48.45,0,94026.1460985
+PERLE_2,24,7,,Unidentified dinoflagellate (conic),2 cones,22.2634508348794,π/12*d^2*h,0,0,0,56.1,25.5,0,9545.344875
+PERLE_2,24,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,148.423005565863,π/6*d^2*l,25.5,0,0,0,20.4,0,5553.6552
+PERLE_2,24,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,148.423005565863,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,24,7,,Unidentified pennal diatom (medium),Parallelepiped,14.8423005565863,l*w*h,127.5,0,6.375,6.375,0,0,5181.6796875
+PERLE_2,24,7,,Unidentified pennal diatom (medium),Oval cylinder,14.8423005565863,π/4*d1*d2*h,76.5,0,0,76.5,7.65,7.65,3516.21321975
+PERLE_2,24,8,,Ciliate (small cone),Cone,71.4285714285714,π/12*d^2*h,0,0,0,30.6,22.95,0,4703.2517475
+PERLE_2,24,8,,Ciliate (spheric),Sphere,20.4081632653061,π/6*d^3,0,0,0,0,40.8,0,35543.39328
+PERLE_2,24,8,,Ciliate (spheric),Prolate spheroid,20.4081632653061,π/6*d^2*l,40.8,0,0,0,35.7,0,27212.91048
+PERLE_2,24,8,,"Gymnodiniales (2 cones, small)",2 cones,15.3061224489796,π/12*d^2*h,0,0,0,43.35,10.2,0,1180.15173
+PERLE_2,24,8,,Gymnodiniales (small),Flattended ellipsoid,30.6122448979592,π/6*l*d1*d2,35.7,0,0,0,35.7,23.919,15961.697975916
+PERLE_2,24,8,,Naviculoid (large),Parallelepiped - 40 percent,5.10204081632653,I*h*w*0.6,61.2,0,12.75,12.75,0,0,5969.295
+PERLE_2,24,8,,Nitzschoid (medium),Half parallelepiped,20.4081632653061,l*w*h*0.5,81.6,0,5.1,5.1,0,0,1061.208
+PERLE_2,24,8,,Oxytoxum spp. (small),2 cones,30.6122448979592,π/12*d^2*h,0,0,0,45.9,10.2,0,1249.57242
+PERLE_2,24,8,,Peridiniales (small),sphere - 20 percent,30.6122448979592,π/6*d^3*0.8,0,0,0,0,28.05,0,9468.982116
+PERLE_2,24,8,,Podolampas spp.,Cone,5.10204081632653,π/12*d^2*h,0,0,0,137.7,20.4,0,14994.86904
+PERLE_2,24,8,,Tintinid,Prolate spheroid,10.2040816326531,π/6*d^2*l,71.4,0,0,0,35.7,0,59285.26926
+PERLE_2,24,8,,Unidentified cell,Sphere,15.3061224489796,π/6*d^3,0,0,0,0,61.2,0,119958.95232
+PERLE_2,24,8,,Unidentified cell,Prolate spheroid,15.3061224489796,π/6*d^2*l,51,0,0,0,30.6,0,25685.6553
+PERLE_2,24,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,173.469387755102,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,24,8,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,173.469387755102,π/6*d^2*l,30.6,0,0,0,25.5,0,10413.1035
+PERLE_2,46,3,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,3.90960982093987,1.2375*d^2.5989,0,0,0,0,30.6,0,8990.55749866439
+PERLE_2,46,3,,Ciliate (small cone),Cone,23.4576589256392,π/12*d^2*h,0,0,0,30.6,33.15,0,8625.5207325
+PERLE_2,46,3,,Ciliate (spheric),Sphere,58.6441473140981,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_2,46,3,,Ciliate (spheric),Prolate spheroid,58.6441473140981,π/6*d^2*l,29.325,0,0,0,24.225,0,9601.749185625
+PERLE_2,46,3,,Corythodinium spp. + allied species,2 cones,3.90960982093987,π/12*d^2*h,0,0,0,76.5,43.35,0,37617.33639375
+PERLE_2,46,3,,Coscinodiscus spp.,Cylinder,3.90960982093987,π/4*d^2*h,0,0,0,26.775,53.55,0,60303.0567187125
+PERLE_2,46,3,,Dictyocha spp.,Half sphere,3.90960982093987,π/6*d^3*0.5,0,0,0,0,20.4,0,2222.5940352
+PERLE_2,46,3,,Fecal pellet,Prolate spheroid,31.276878567519,π/6*d^2*l,,0,0,0,30.6,0,0
+PERLE_2,46,3,,"Gymnodiniales (2 cones, small)",2 cones,3.90960982093987,π/12*d^2*h,0,0,0,28.05,15.3,0,1718.1620775
+PERLE_2,46,3,,Gymnodiniales (small),Flattended ellipsoid,11.7288294628196,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5211.983012544
+PERLE_2,46,3,,Nitzschioid with bicapitated valve ends,Half parallelepiped,3.90960982093987,l*w*h*0.5,25.5,0,7.65,7.65,0,0,746.161875
+PERLE_2,46,3,,Oxytoxum spp. (large),2 cones,3.90960982093987,π/12*d^2*h,0,0,0,76.5,35.7,0,25512.103575
+PERLE_2,46,3,,Oxytoxum spp. (small),2 cones,7.81921964187974,π/12*d^2*h,0,0,0,20.4,8.925,0,425.20172625
+PERLE_2,46,3,,Peridiniales (small),Sphere - 10 percent,23.4576589256392,π/6*d^3*0.9,0,0,0,0,21.675,0,4845.9980413125
+PERLE_2,46,3,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,31.276878567519,l*w*h*0.5,56.1,0,2.55,2.55,0,0,182.395125
+PERLE_2,46,3,,Pseudonitzschia spp. (seriata type),Half parallelepiped,11.7288294628196,l*w*h*0.5,89.25,0,4.08,4.08,0,0,742.8456
+PERLE_2,46,3,,Radiolarian,Prolate spheroid,7.81921964187974,π/6*d^2*l,81.6,0,0,0,30.6,0,39986.31744
+PERLE_2,46,3,,Thalassionema spp.,Parallelepiped,43.0057080303386,l*w*h,91.8,0,4.08,4.08,0,0,1528.13952
+PERLE_2,46,3,,Thalassiosira spp.,Cylinder,3.90960982093987,π/4*d^2*h,0,0,0,17.85,35.7,0,17867.5723611
+PERLE_2,46,3,,Tintinid,Prolate spheroid,7.81921964187974,π/6*d^2*l,61.2,0,0,0,48.45,0,67199.22792
+PERLE_2,46,3,,Unidentified cell,Sphere,7.81921964187974,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,46,3,,Unidentified cell,Prolate spheroid,7.81921964187974,π/6*d^2*l,40.8,0,0,0,17.85,0,6803.22762
+PERLE_2,46,3,,Unidentified centric diatom (long cylinder),Cylinder,11.7288294628196,π/4*d^2*h,0,0,0,86.7,20.4,0,28338.0739488
+PERLE_2,46,3,,Unidentified dinoflagellate (conic),2 cones,11.7288294628196,π/12*d^2*h,0,0,0,35.7,20.4,0,3887.55864
+PERLE_2,46,3,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,93.8306357025569,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,46,3,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,93.8306357025569,π/6*d^2*l,31.875,0,0,0,22.95,0,8972.6241825
+PERLE_2,46,3,,Unidentified pennal diatom (medium),Half parallelepiped,7.81921964187974,l*w*h*0.5,71.4,0,12.75,12.75,0,0,5803.48125
+PERLE_2,46,3,,Unidentified pennal diatom (small),Parallelepiped,7.81921964187974,l*w*h,45.9,0,6.375,6.375,0,0,1865.4046875
+PERLE_2,46,5,,Black particles,Sphere,270.408163265306,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,46,5,,Ceratium fusus + allied species,Girdle diameter,5.10204081632653,35.198*d^1.9156,0,0,0,0,17.85,0,8793.38649413477
+PERLE_2,46,5,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,2.55102040816327,1.2375*d^2.5989,0,0,0,0,40.8,0,18988.4670567369
+PERLE_2,46,5,,Ciliate (large cone),Cone,2.55102040816327,π/12*d^2*h,0,0,0,86.7,35.7,0,28913.717385
+PERLE_2,46,5,,Ciliate (small cone),Cone,35.7142857142857,π/12*d^2*h,0,0,0,45.9,33.15,0,13198.60868625
+PERLE_2,46,5,,Ciliate (spheric),Sphere,10.2040816326531,π/6*d^3,0,0,0,0,22.95,0,6560.255205
+PERLE_2,46,5,,Coscinodiscus spp.,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,25.5,51,0,53654.809131
+PERLE_2,46,5,,Diatom piece (with cytoplasm),Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,61.2,22.95,0,26098.1158977
+PERLE_2,46,5,,Dictyocha spp.,Half sphere,2.55102040816327,π/6*d^3*0.5,0,0,0,0,20.4,0,2222.5940352
+PERLE_2,46,5,,Dinophysiales,Flattended ellipsoid,0,π/6*l*d1*d2,51,0,0,0,51,22.95,31255.22862
+PERLE_2,46,5,,Filamentous algae,Cylinder,2.55102040816327,π/4*d^2*h,0,0,0,153,7.65,0,7032.4264395
+PERLE_2,46,5,,"Gymnodiniales (2 cones, small)",2 cones,2.55102040816327,π/12*d^2*h,0,0,0,30.6,20.4,0,3332.19312
+PERLE_2,46,5,,Gymnodiniales (small),Flattended ellipsoid,2.55102040816327,π/6*l*d1*d2,40.8,0,0,0,30.6,27.336,17869.656043008
+PERLE_2,46,5,,Gyrodinium spp. (large),2 cones,2.55102040816327,π/12*d^2*h,0,0,0,81.6,30.6,0,19993.15872
+PERLE_2,46,5,,Gyrodinium spp. (small),2 cones,5.10204081632653,π/12*d^2*h,0,0,0,28.05,15.3,0,1718.1620775
+PERLE_2,46,5,,Katodinium spp.,Half cone + cut flattended ellipsoid,5.10204081632653,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,35.7,15.3,7.65,1859.68610289
+PERLE_2,46,5,,Mastogloia spp.,Oval cylinder,2.55102040816327,π/4*d1*d2*h,0,0,0,30.6,30.6,15.3,11251.8823032
+PERLE_2,46,5,,Microalgal colony,Sphere,20.4081632653061,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_2,46,5,,Microalgal colony,Prolate spheroid,20.4081632653061,π/6*d^2*l,96.9,0,0,0,66.3,0,222909.83559
+PERLE_2,46,5,,Peridiniales (large),sphere - 20 percent,5.10204081632653,π/6*d^3*0.8,0,0,0,0,58.65,0,84464.153523
+PERLE_2,46,5,,Peridiniales (small),sphere - 20 percent,2.55102040816327,π/6*d^3*0.8,0,0,0,0,25.5,0,6942.069
+PERLE_2,46,5,,Proboscia spp.,Cylinder,2.55102040816327,π/4*d^2*h,0,0,0,637.5,10.2,0,52092.0477
+PERLE_2,46,5,,Pseudonitzschia spp. (seriata type),Half parallelepiped,5.10204081632653,l*w*h*0.5,153,0,5.1,5.1,0,0,1989.765
+PERLE_2,46,5,,Rhizosolenia delicatula,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,166.2,8.375,0,9350.20918755
+PERLE_2,46,5,,Sticholonche zanclea,Prolate spheroid,331.632653061224,π/6*d^2*l,30.6,0,0,0,17.85,0,5275.97244
+PERLE_2,46,5,,Sticholonche zanclea,Sphere,331.632653061224,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,46,5,,Thalassionema spp.,Parallelepiped,15.3061224489796,l*w*h,79.05,0,5.1,5.1,0,0,2056.0905
+PERLE_2,46,5,,Thalassiosira spp.,Cylinder,7.6530612244898,π/4*d^2*h,0,0,0,12.75,25.5,0,6511.5059625
+PERLE_2,46,5,,Tintinid,Prolate spheroid,2.55102040816327,π/6*d^2*l,25.5,0,0,0,22.95,0,7028.8448625
+PERLE_2,46,5,,Unidentified cell,Truncated cone,5.10204081632653,π/3*h*(d2+d2/2*d1/2+d1),0,0,0,51,38.25,25.5,16427.720925
+PERLE_2,46,5,,Unidentified cell,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,91.8,51,0,187531.37172
+PERLE_2,46,5,,Unidentified cell (egg?),Prolate spheroid,2.55102040816327,π/6*d^2*l,76.5,0,0,0,40.8,0,66643.8624
+PERLE_2,46,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,53.5714285714286,π/6*d^2*l,33.15,0,0,0,25.5,0,11280.862125
+PERLE_2,46,5,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,53.5714285714286,π/6*d^3,0,0,0,0,45.9,0,50607.68301
+PERLE_2,46,5,,Unidentified pennal diatom (medium),Half parallelepiped,2.55102040816327,l*w*h*0.5,76.5,0,7.65,5.5845,0,0,1634.09450625
+PERLE_2,46,5,,Unidentified pennal diatom (small),Oval cylinder,17.8571428571429,π/4*d1*d2*h,0,0,0,28.05,7.65,5.1,859.51878705
+PERLE_2,46,5,,Unidentified pennal diatom (small),Half parallelepiped,17.8571428571429,l*w*h*0.5,30.6,0,12.75,12.75,0,0,2487.20625
+PERLE_2,60,6,,Amphidinium spp.,Flattended ellipsoid,8.24572253143682,π/6*l*d1*d2,35.7,0,0,0,25.5,17.85,8508.367791
+PERLE_2,60,6,,Ceratium ranipes,Girdle diameter,4.12286126571841,0.32359*d^2.9953,0,0,0,0,51,0,42138.5939682968
+PERLE_2,60,6,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,4.12286126571841,1.2375*d^2.5989,0,0,0,0,28.05,0,7170.97043547363
+PERLE_2,60,6,,Chaetoceros spp.,Cylinder,4.12286126571841,π/4*d^2*h,0,0,0,35.7,10.2,0,2917.1546712
+PERLE_2,60,6,,Ciliate (cylindric),Cylinder,20.614306328592,π/4*d^2*h,0,0,0,112.2,33.15,0,108090.9989775
+PERLE_2,60,6,,Ciliate (large cone),Cone,82.4572253143682,π/12*d^2*h,0,0,0,117.3,76.5,0,179626.035375
+PERLE_2,60,6,,Ciliate (large cone),Truncated cone,82.4572253143682,π/3*h*(d2+d2/2*d1/2+d1),0,0,0,40.8,56.1,15.3,12218.8196592
+PERLE_2,60,6,,Ciliate (spheric),Sphere,119.562976705834,π/6*d^3,0,0,0,0,25.5,0,9718.8966
+PERLE_2,60,6,,Ciliate (spheric),Prolate spheroid,119.562976705834,π/6*d^2*l,20.4,0,0,0,15.3,0,2499.14484
+PERLE_2,60,6,,Cochlodinium spp.,Flattended ellipsoid,4.12286126571841,π/6*l*d1*d2,40.8,0,0,0,22.95,15.3765,7538.761143144
+PERLE_2,60,6,,Dinophysis spp.,Flattended ellipsoid,4.12286126571841,π/6*l*d1*d2,73.95,0,0,0,40.8,20.4,32227.6135104
+PERLE_2,60,6,,Fecal pellet,Prolate spheroid,8.24572253143682,π/6*d^2*l,,0,0,0,35.7,0,0
+PERLE_2,60,6,,Foraminifera,Prolate spheroid,4.12286126571841,π/6*d^2*l,53.55,0,0,0,40.8,0,46650.70368
+PERLE_2,60,6,,Fragilaria spp.,Parallelepiped,4.12286126571841,l*w*h,28.05,0,5.1,5.1,0,0,729.5805
+PERLE_2,60,6,,Gonyaulacales,Prolate spheroid - 20 percent,8.24572253143682,π/6*d^2*l*0.8,45.9,0,0,0,40.8,0,31989.053952
+PERLE_2,60,6,,"Gymnodiniales (2 cones, large)",2 cones,12.3685837971552,π/12*d^2*h,0,0,0,61.2,10.2,0,1666.09656
+PERLE_2,60,6,,Gyrodinium spp. (small),2 cones,4.12286126571841,π/12*d^2*h,0,0,0,35.7,10.2,0,971.88966
+PERLE_2,60,6,,Heterocapsa spp.,Cone + half sphere,57.7200577200577,π/12*d^2*(h+d/2),0,0,0,25.5,20.4,0,3889.5395616
+PERLE_2,60,6,,Kareniaceae,Flattended ellipsoid,12.3685837971552,π/6*l*d1*d2,21.675,0,0,0,19.7625,14.821875,3340.4025587625
+PERLE_2,60,6,,Katodinium spp.,Half cone + cut flattended ellipsoid,4.12286126571841,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),0,0,0,51,30.6,15.3,10626.7777308
+PERLE_2,60,6,,Large Synedra spp. or Tabularia spp.,Parallelepiped,8.24572253143682,l*w*h,165.75,0,10.2,10.2,0,0,17244.63
+PERLE_2,60,6,,Naviculoid (large),Parallelepiped - 40 percent,4.12286126571841,I*h*w*0.6,96.9,0,15.3,15.3,0,0,13609.9926
+PERLE_2,60,6,,Peridiniales (small),Sphere - 10 percent,78.3343640486498,π/6*d^3*0.9,0,0,0,0,25.5,0,7809.827625
+PERLE_2,60,6,,Prorocentrum spp.,Flattended ellipsoid,4.12286126571841,π/6*l*d1*d2,40.8,0,0,0,35.7,17.85,13613.3884656
+PERLE_2,60,6,,Protoperidinium spp.,sphere - 20 percent,4.12286126571841,π/6*d^3*0.8,0,0,0,0,56.1,0,73919.150712
+PERLE_2,60,6,,Thalassionema spp.,Parallelepiped,57.7200577200577,l*w*h,96.9,0,3.825,3.825,0,0,1417.7075625
+PERLE_2,60,6,,Tintinid,Prolate spheroid,4.12286126571841,π/6*d^2*l,81.6,0,0,0,25.5,0,27768.276
+PERLE_2,60,6,,Unidentified cell,Prolate spheroid,8.24572253143682,π/6*d^2*l,76.5,0,0,0,61.2,0,149948.6904
+PERLE_2,60,6,,Unidentified dinoflagellate (conic),Cone,28.8600288600289,π/12*d^2*h,0,0,0,30.6,17.85,0,2551.2103575
+PERLE_2,60,6,,Unidentified dinoflagellate (conic),2 cones,28.8600288600289,π/12*d^2*h,0,0,0,25.5,10.2,0,694.2069
+PERLE_2,60,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,136.054421768708,π/6*d^2*l,28.05,0,0,0,20.4,0,5753.23968375
+PERLE_2,60,6,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,136.054421768708,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,60,6,,Unidentified pennal diatom (small),Parallelepiped,4.12286126571841,l*w*h,25.5,0,5.1,5.1,0,0,663.255
+PERLE_2,60,6,,Warnowiaceae,Prolate spheroid - 10 percent,8.24572253143682,π/6*d^2*l*0.9,43.35,0,0,0,30.6,0,19118.458026
+PERLE_2,67,1,,Ceratocorys spp.,Sphere,2.55102040816327,π/6*d^3,0,0,0,0,28.05,0,11549.86729875
+PERLE_2,67,1,,Chaetoceros spp.,Cylinder,12.7551020408163,π/4*d^2*h,0,0,0,38.25,20.4,0,12502.091448
+PERLE_2,67,1,,Ciliate (small cone),Cone,2.55102040816327,π/12*d^2*h,0,0,0,30.6,10.2,0,833.04828
+PERLE_2,67,1,,Foraminifera,Prolate spheroid,5.10204081632653,π/6*d^2*l,49.725,0,0,0,28.05,0,28011.248415
+PERLE_2,67,1,,Fragilaria spp.,Parallelepiped,2.55102040816327,l*w*h,35.7,0,5.1,5.1,0,0,928.557
+PERLE_2,67,1,,Guinardia spp.,Cylinder,2.55102040816327,π/4*d^2*h,0,0,0,96.9,25.5,0,49487.445315
+PERLE_2,67,1,,Gymnodiniales (small),Flattended ellipsoid,7.6530612244898,π/6*l*d1*d2,30.6,0,0,0,14.025,9.39675,2129.001989499
+PERLE_2,67,1,,Kareniaceae,Flattended ellipsoid,12.7551020408163,π/6*l*d1*d2,30.6,0,0,0,25.5,19.125,7813.807155
+PERLE_2,67,1,,Licmophora spp. / Climacosphenia spp.,Half parallelepiped,5.10204081632653,l*w*h*0.5,122.4,0,7.65,7.65,0,0,3581.577
+PERLE_2,67,1,,Oxytoxum spp. (small),2 cones,20.4081632653061,π/12*d^2*h,0,0,0,25.5,8.925,0,449.8460712
+PERLE_2,67,1,,Oxytoxum spp. (small),Cone + half sphere,20.4081632653061,π/12*d^2*(h+d/2),0,0,0,35.7,25.5,0,8247.9075525
+PERLE_2,67,1,,Thalassionema spp.,Parallelepiped,7.6530612244898,l*w*h,86.7,0,3.825,3.825,0,0,1268.4751875
+PERLE_2,67,1,,Thalassiosira spp.,Cylinder,5.10204081632653,π/4*d^2*h,0,0,0,23.5875,45.9,0,39267.6367068562
+PERLE_2,67,1,,Unidentified cell,Prolate spheroid,2.55102040816327,π/6*d^2*l,51,0,0,0,30.6,0,24991.4484
+PERLE_2,67,1,,Unidentified dinoflagellate (conic),2 cones,12.7551020408163,π/12*d^2*h,0,0,0,42.075,14.79,0,3474.5055345
+PERLE_2,67,1,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,119.897959183673,π/6*d^2*l,25.5,0,0,0,15.3,0,3123.93105
+PERLE_2,67,1,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,119.897959183673,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,67,1,,Warnowiaceae,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5211.983012544
+PERLE_2,78,1,,Centrodinium spp.,2 cones,4.08163265306122,π/12*d^2*h,0,0,0,68.85,35.7,0,22960.8932175
+PERLE_2,78,1,,Ceratium tripos + allied species,Girdle diameter,4.08163265306122,0.32359*d^2.9953,0,0,0,0,63.75,0,82215.670398513
+PERLE_2,78,1,,Chaetoceros spp.,Cylinder,97.9591836734694,π/4*d^2*h,0,0,0,24.225,16.32,0,5334.22568448
+PERLE_2,78,1,,Ciliate (large cone),Cone,44.8979591836735,π/12*d^2*h,0,0,0,58.65,61.2,0,44637.50367
+PERLE_2,78,1,,Ciliate (small cone),Cone,228.571428571429,π/12*d^2*h,0,0,0,45.9,35.7,0,15307.262145
+PERLE_2,78,1,,Ciliate (spheric),Sphere,261.224489795918,π/6*d^3,0,0,0,0,30.6,0,14994.86904
+PERLE_2,78,1,,Ciliate (spheric),Prolate spheroid,261.224489795918,π/6*d^2*l,20.4,0,0,0,25.5,0,6942.069
+PERLE_2,78,1,,Coscinodiscus spp.,Cylinder,4.08163265306122,π/4*d^2*h,0,0,0,20.4,51,0,41673.63816
+PERLE_2,78,1,,Dinophysis spp.,Flattended ellipsoid,4.08163265306122,π/6*l*d1*d2,45.9,0,0,0,40.8,20.4,20003.3463168
+PERLE_2,78,1,,Fecal pellet,Prolate spheroid,20.4081632653061,π/6*d^2*l,,0,0,0,35.7,0,0
+PERLE_2,78,1,,Guinardia spp.,Cylinder,44.8979591836735,π/4*d^2*h,0,0,0,102,20.4,0,33338.910528
+PERLE_2,78,1,,"Gymnodiniales (2 cones, large)",2 cones,4.08163265306122,π/12*d^2*h,0,0,0,66.3,35.7,0,22110.489765
+PERLE_2,78,1,,"Gymnodiniales (2 cones, small)",2 cones,28.5714285714286,π/12*d^2*h,0,0,0,36.975,15.9375,0,2497.51779257812
+PERLE_2,78,1,,Gymnodiniales (large),Prolate spheroid - 10 percent,8.16326530612245,π/6*d^2*l*0.9,53.55,0,0,0,25.5,0,16400.6380125
+PERLE_2,78,1,,Gymnodiniales (large),Prolate spheroid,8.16326530612245,π/6*d^2*l,56.1,0,0,0,30.6,0,27490.59324
+PERLE_2,78,1,,Gymnodiniales (small),Flattended ellipsoid,12.2448979591837,π/6*l*d1*d2,28.05,0,0,0,22.95,15.3765,5182.8982859115
+PERLE_2,78,1,,Heterocapsa spp.,Cone + half sphere,8.16326530612245,π/12*d^2*(h+d/2),0,0,0,25.5,12.75,0,1356.5637421875
+PERLE_2,78,1,,Kareniaceae,Flattended ellipsoid,24.4897959183673,π/6*l*d1*d2,28.05,0,0,0,24.225,18.16875,6544.0634923125
+PERLE_2,78,1,,Large Synedra spp. or Tabularia spp.,Parallelepiped,4.08163265306122,l*w*h,204,0,17.85,17.85,0,0,64998.99
+PERLE_2,78,1,,Leptocylindrus spp.,Cylinder,8.16326530612245,π/4*d^2*h,0,0,0,255,7.65,0,11720.7107325
+PERLE_2,78,1,,Naviculoid (large),Parallelepiped - 40 percent,4.08163265306122,I*h*w*0.6,86.7,0,25.5,12.75,0,0,16913.0025
+PERLE_2,78,1,,Nitzschioid with bicapitated valve ends,Half parallelepiped,4.08163265306122,l*w*h*0.5,25.5,0,7.65,7.65,0,0,746.161875
+PERLE_2,78,1,,Nitzschoid (medium),Half parallelepiped,4.08163265306122,l*w*h*0.5,86.7,0,10.2,10.2,0,0,4510.134
+PERLE_2,78,1,,Ostreopsidaceae,Flattended ellipsoid,4.08163265306122,π/6*l*d1*d2,43.35,0,0,0,30.6,21.42,14877.48882312
+PERLE_2,78,1,,Oxytoxum spp. (small),2 cones,4.08163265306122,π/12*d^2*h,0,0,0,25.5,10.2,0,694.2069
+PERLE_2,78,1,,Peridiniales (small),Cone + half sphere,24.4897959183673,π/12*d^2*(h+d/2),0,0,0,26.775,22.95,0,5417.5729608
+PERLE_2,78,1,,Peridiniales (small),sphere - 20 percent,24.4897959183673,π/6*d^3*0.8,0,0,0,0,28.05,0,9239.893839
+PERLE_2,78,1,,Phalachroma spp.,Flattended ellipsoid,4.08163265306122,π/6*l*d1*d2,25.5,0,0,0,20.4,10.2,2778.242544
+PERLE_2,78,1,,Podolampas spp.,Cone,4.08163265306122,π/12*d^2*h,0,0,0,89.25,20.4,0,9718.8966
+PERLE_2,78,1,,Proboscia spp.,Cylinder,4.08163265306122,π/4*d^2*h,0,0,0,351.9,10.2,0,28754.8103304
+PERLE_2,78,1,,Protoperidinium spp.,(Cone + half sphere) - 25 percent,4.08163265306122,π/12*d^2*(h+d/2)*0.75,0,0,0,43.35,35.7,0,15315.0620238
+PERLE_2,78,1,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,12.2448979591837,l*w*h*0.5,86.7,0,2.55,2.55,0,0,281.883375
+PERLE_2,78,1,,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.08163265306122,l*w*h*0.5,117.3,0,3.825,3.825,0,0,858.08615625
+PERLE_2,78,1,,Scrippsiella spp.,Cone + half sphere,16.3265306122449,π/12*d^2*(h+d/2),0,0,0,24.225,17.85,0,2882.4266394
+PERLE_2,78,1,,Thalassionema spp.,Parallelepiped,40.8163265306122,l*w*h,81.6,0,3.825,3.825,0,0,1193.859
+PERLE_2,78,1,,Thalassiosira spp.,Cylinder,24.4897959183673,π/4*d^2*h,0,0,0,12.75,25.5,0,6511.5059625
+PERLE_2,78,1,,Thalassiothrix spp.,Parallelepiped,4.08163265306122,l*w*h,265.2,0,2.55,2.55,0,0,1724.463
+PERLE_2,78,1,,Unidentified cell,Prolate spheroid,8.16326530612245,π/6*d^2*l,40.8,0,0,0,25.5,0,13884.138
+PERLE_2,78,1,,Unidentified cell,Sphere,8.16326530612245,π/6*d^3,0,0,0,0,22.95,0,6325.96037625
+PERLE_2,78,1,,Unidentified dinoflagellate (conic),Cone + half sphere,32.6530612244898,π/12*d^2*(h+d/2),0,0,0,24.225,19.125,0,3274.20224814375
+PERLE_2,78,1,,Unidentified dinoflagellate (conic),2 cones,32.6530612244898,π/12*d^2*h,0,0,0,29.325,8.925,0,661.6659515625
+PERLE_2,78,1,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,248.979591836735,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,78,1,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,248.979591836735,π/6*d^2*l,25.5,0,0,0,15.3,0,3123.93105
+PERLE_2,78,1,,Unidentified pennal diatom (medium),Parallelepiped,12.2448979591837,l*w*h,91.8,0,8.925,8.925,0,0,7229.4795
+PERLE_2,78,1,,Unidentified pennal diatom (small),Half parallelepiped,8.16326530612245,l*w*h*0.5,45.9,0,8.925,8.925,0,0,1828.09659375
+PERLE_2,78,1,,Warnowiaceae,Flattended ellipsoid,20.4081632653061,π/6*l*d1*d2,33.15,0,0,0,25.5,17.085,7562.02892445
+PERLE_2,78,3,,Chaetoceros spp.,Cylinder,239.795918367347,π/4*d^2*h,0,0,0,20.4,10.2,0,1771.1296218
+PERLE_2,78,3,,Ciliate (small cone),Cone,117.34693877551,π/12*d^2*h,0,0,0,35.7,30.6,0,8747.00694
+PERLE_2,78,3,,Ciliate (spheric),Sphere,433.673469387755,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,78,3,,Ciliate (spheric),Prolate spheroid,433.673469387755,π/6*d^2*l,30.6,0,0,0,22.95,0,8434.613835
+PERLE_2,78,3,,Fecal pellet,Prolate spheroid,10.2040816326531,π/6*d^2*l,,0,0,0,48.45,0,0
+PERLE_2,78,3,,"Gymnodiniales (2 cones, small)",2 cones,10.2040816326531,π/12*d^2*h,0,0,0,25.5,10.2,0,807.01552125
+PERLE_2,78,3,,Gymnodiniales (small),Prolate spheroid - 10 percent,45.9183673469388,π/6*d^2*l*0.9,35.7,0,0,0,30.6,0,15744.612492
+PERLE_2,78,3,,Gymnodiniales (small),Flattended ellipsoid,45.9183673469388,π/6*l*d1*d2,34.425,0,0,0,15.3,10.251,3141.15047631
+PERLE_2,78,3,,Heterocapsa spp.,Cone + half sphere,40.8163265306122,π/12*d^2*(h+d/2),0,0,0,20.4,12.75,0,1139.5135434375
+PERLE_2,78,3,,Kareniaceae,Flattended ellipsoid,20.4081632653061,π/6*l*d1*d2,22.95,0,0,0,15.3,11.475,2109.72793185
+PERLE_2,78,3,,Nitzschioid with bicapitated valve ends,Half parallelepiped,5.10204081632653,l*w*h*0.5,38.25,0,8.925,8.925,0,0,1523.413828125
+PERLE_2,78,3,,Ostreopsidaceae,Flattended ellipsoid,5.10204081632653,π/6*l*d1*d2,38.25,0,0,0,25.5,17.85,9116.1083475
+PERLE_2,78,3,,Peridiniales (small),sphere - 20 percent,56.1224489795918,π/6*d^3*0.8,0,0,0,0,48.45,0,47615.651271
+PERLE_2,78,3,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,20.4081632653061,l*w*h*0.5,122.4,0,2.55,2.55,0,0,397.953
+PERLE_2,78,3,,Pseudonitzschia spp. (seriata type),Half parallelepiped,5.10204081632653,l*w*h*0.5,117.3,0,3.825,3.825,0,0,858.08615625
+PERLE_2,78,3,,Scrippsiella spp.,Cone + half sphere,20.4081632653061,π/12*d^2*(h+d/2),0,0,0,25.5,11.475,0,1095.01825269375
+PERLE_2,78,3,,Thalassionema spp.,Parallelepiped,10.2040816326531,l*w*h,79.05,0,5.1,5.1,0,0,2056.0905
+PERLE_2,78,3,,Tintinid,Prolate spheroid,15.3061224489796,π/6*d^2*l,48.45,0,0,0,26.775,0,24661.7001225
+PERLE_2,78,3,,Unidentified dinoflagellate (conic),2 cones,45.9183673469388,π/12*d^2*h,0,0,0,30.6,15.3,0,1874.35863
+PERLE_2,78,3,,Unidentified dinoflagellate (conic),Cone,45.9183673469388,π/12*d^2*h,0,0,0,20.4,10.2,0,555.36552
+PERLE_2,78,3,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,204.081632653061,π/6*d^3,0,0,0,0,22.95,0,6325.96037625
+PERLE_2,78,3,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,204.081632653061,π/6*d^2*l,25.5,0,0,0,15.3,0,3748.71726
+PERLE_2,78,3,,Unidentified pennal diatom (medium),Parallelepiped,10.2040816326531,l*w*h,68.85,0,7.0125,7.0125,0,0,3527.68753125
+PERLE_2,78,3,,Unidentified pennal diatom (small),Half parallelepiped,10.2040816326531,l*w*h*0.5,35.7,0,7.65,7.65,0,0,1459.161
+PERLE_2,78,3,,Warnowiaceae,Flattended ellipsoid,15.3061224489796,π/6*l*d1*d2,35.7,0,0,0,20.4,13.668,5211.983012544
+PERLE_2,78,3,,Warnowiaceae,Prolate spheroid - 10 percent,15.3061224489796,π/6*d^2*l*0.9,57.12,0,0,0,30.6,0,25191.3799872
+PERLE_2,87,7,,Ciliate (large cone),Cone,5.05050505050505,π/12*d^2*h,0,0,0,56.1,35.7,0,18708.875955
+PERLE_2,87,7,,Diatom piece (with cytoplasm),Cylinder,35.3535353535354,π/4*d^2*h,0,0,0,40.8,17.85,0,10210.0413492
+PERLE_2,87,7,,Gymnodiniales (large),Flattended ellipsoid,10.1010101010101,π/6*l*d1*d2,61.2,0,0,0,33.15,22.2105,23593.530244284
+PERLE_2,87,7,,Pleurosigma spp. / Gyrosigma spp.,Half parallelepiped,5.05050505050505,l*w*h*0.5,81.6,0,15.3,15.3,0,0,9550.872
+PERLE_2,87,7,,Rhizosolenia spp.,Cylinder,10.1010101010101,π/4*d^2*h,0,0,0,510,36.975,0,1568296.21106812
+PERLE_2,87,7,,Thalassiothrix spp.,Parallelepiped,30.3030303030303,l*w*h,229.5,0,4.08,4.08,0,0,3820.3488
+PERLE_2,87,7,,Tintinid,Prolate spheroid,25.2525252525253,π/6*d^2*l,76.5,0,0,0,30.6,0,37487.1726
+PERLE_2,87,7,,Unidentified centric diatom (long cylinder),Cylinder,20.2020202020202,π/4*d^2*h,0,0,0,117.3,31.875,0,120059.146936575
+PERLE_2,87,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,207.070707070707,π/6*d^2*l,20.4,0,0,0,15.3,0,2499.14484
+PERLE_2,87,7,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,207.070707070707,π/6*d^3,0,0,0,0,25.5,0,8677.58625
+PERLE_2,87,13,,Ceratium candelabrum,Girdle diameter,5.38720538720539,0.32359*d^2.9953,0,0,0,0,76.5,0,141946.990335693
+PERLE_2,87,13,,Chaetoceros spp.,Cylinder,10.7744107744108,π/4*d^2*h,0,0,0,38.25,10.2,0,3125.522862
+PERLE_2,87,13,,Ciliate (large cone),Cone,140.06734006734,π/12*d^2*h,0,0,0,76.5,51,0,52065.5175
+PERLE_2,87,13,,Ciliate (small cone),Cone,635.690235690236,π/12*d^2*h,0,0,0,20.4,25.5,0,3471.0345
+PERLE_2,87,13,,Dinophysis spp.,Flattended ellipsoid,10.7744107744108,π/6*l*d1*d2,35.7,0,0,0,24.225,10.90125,4950.0468326925
+PERLE_2,87,13,,Fecal pellet,Cylinder,96.969696969697,π/4*d^2*h,0,0,0,135.15,30.6,0,99391.6270116
+PERLE_2,87,13,,Gymnodiniales (large),Flattended ellipsoid,10.7744107744108,π/6*l*d1*d2,91.8,0,0,0,51,34.17,83764.0127016
+PERLE_2,87,13,,Gymnodiniales (small),Flattended ellipsoid,32.3232323232323,π/6*l*d1*d2,20.4,0,0,0,10.2,6.834,744.569001792
+PERLE_2,87,13,,Heterocapsa spp.,Cone + half sphere,43.0976430976431,π/12*d^2*(h+d/2),0,0,0,22.95,12.75,0,1248.0386428125
+PERLE_2,87,13,,Kareniaceae,Flattended ellipsoid,263.973063973064,π/6*l*d1*d2,24.225,0,0,0,20.4,15.3,3958.9956252
+PERLE_2,87,13,,Oxytoxum spp. (small),Cone + half sphere,37.7104377104377,π/12*d^2*(h+d/2),0,0,0,20.4,10.2,0,694.560636
+PERLE_2,87,13,,Peridiniales (small),sphere - 20 percent,59.2592592592593,π/6*d^3*0.8,0,0,0,0,20.4,0,3554.339328
+PERLE_2,87,13,,Protoperidinium steinii,(Cone + half sphere) - 25 percent,5.38720538720539,π/12*d^2*(h+d/2)*0.75,0,0,0,45.9,38.25,0,18679.8827299219
+PERLE_2,87,13,,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,32.3232323232323,l*w*h*0.5,81.6,0,2.55,2.55,0,0,265.302
+PERLE_2,87,13,,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,290.909090909091,π/6*d^2*l,20.4,0,0,0,15.3,0,2499.14484
+PERLE_2,87,13,,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,290.909090909091,π/6*d^3,0,0,0,0,20.4,0,4442.92416
+PERLE_2,87,13,,Warnowiaceae,Flattended ellipsoid,32.3232323232323,π/6*l*d1*d2,76.5,0,0,0,31.875,21.35625,36035.9762976675

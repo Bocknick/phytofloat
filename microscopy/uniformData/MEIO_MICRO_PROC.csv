@@ -1,0 +1,334 @@
+id,taxon,shape,formula,width,height,diam_1,biovolume,length_1,length_2,diam_2,common_name,cells_L,cruise,station,bottle
+EDM02-N13,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,12.059,918.098513739571,,,,Oligotrichs,659,MEIO2022,2,13
+EDM02-N13,Guinardia flaccida,Cylinder,3.14128*(a^2)/4*b,0,63.44,19.57,19080.5761138179,,,,Diatoms,20,MEIO2022,2,13
+EDM02-N13,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.74,5.67,248.244632237667,,,,Dinoflagellates,11198,MEIO2022,2,13
+EDM02-N13,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.65,10.99,1242.5484685292,,,,Dinoflagellates,1976,MEIO2022,2,13
+EDM02-N13,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,2,10.8,1.9,20.52,,,,Diatoms,329,MEIO2022,2,13
+EDM02-N13,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,4,32.685,5.18,352.968,,,,Diatoms,1317,MEIO2022,2,13
+EDM02-N13,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,13.45,15.76,1719.328248072,,,,Diatoms,329,MEIO2022,2,13
+EDM02-N13,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,25,17.63,4068.17879846667,,,,Dinoflagellates,329,MEIO2022,2,13
+EDM02-N13,Thoracosphaera heimii,Sphere,(3.14128/6)*a^3,0,0,15,1766.97,,,,Dinoflagellates,329,MEIO2022,2,13
+EDM02-N13,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,9.63,467.55667361736,,,,Coccolithophores,329,MEIO2022,2,13
+EDM02-N17,Asteromphalus parvulus,Cylinder,3.14128*(a^2)/4*b,0,9,27.64,5399.645456448,,,,Diatoms,20,MEIO2022,2,17
+EDM02-N17,Asteromphalus sarcophagus,Prism on elliptic base,3.14128*a*b*c/4,5,25.075,9.305,916.91901735,,,,Diatoms,60,MEIO2022,2,17
+EDM02-N17,Azpeitia spp.,Cylinder,3.14128*(a^2)/4*b,0,10,71.21,39822.50995012,,,,Diatoms,659,MEIO2022,2,17
+EDM02-N17,Bacteriastrum spp.,Cylinder,3.14128*(a^2)/4*b,0,16.85,5.75,437.504226125,,,,Diatoms,659,MEIO2022,2,17
+EDM02-N17,Centric diatoms < 10 µm,Cylinder,3.14128*(a^2)/4*b,0,3,9.2,199.4084544,,,,Diatoms,659,MEIO2022,2,17
+EDM02-N17,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,8.69,18.43,2318.01960523892,,,,Diatoms,1317,MEIO2022,2,17
+EDM02-N17,Chaetoceros dichaeta,Prism on elliptic base,3.14128*a*b*c/4,3,10.04,4.3,105.969196032,,,,Diatoms,4611,MEIO2022,2,17
+EDM02-N17,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,4,11.57,6.38,231.878609248,,,,Diatoms,100,MEIO2022,2,17
+EDM02-N17,Corethron hystrix,Cylinder,3.14128*(a^2)/4*b,0,32.13,11.79,3507.39754495956,,,,Diatoms,659,MEIO2022,2,17
+EDM02-N17,Dictyocha fibula,Sphere,(3.14128/6)*a^3,0,0,17.99,3054.47982225269,,,,Flagellates,85,MEIO2022,2,17
+EDM02-N17,Fragilariopsis doliolus,Parallelepiped 1/2,a*b*c/2,9,41.52,8.66,1618.0344,,,,Diatoms,60,MEIO2022,2,17
+EDM02-N17,Gymnodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,39.45,21.19,9273.9408120476,,,,Dinoflagellates,60,MEIO2022,2,17
+EDM02-N17,Gyrodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,40.39,12.55,3330.55571912467,,,,Dinoflagellates,120,MEIO2022,2,17
+EDM02-N17,Lioloma spp.,Parallelepiped,a*b*c,3,926,2.96,8222.88,,,,Diatoms,60,MEIO2022,2,17
+EDM02-N17,Mesoporos perforatus,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,5,11.68,12.71,388.609842986667,,,,Dinoflagellates,659,MEIO2022,2,17
+EDM02-N17,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,8.72,4.36,88.8789721419734,,,,Dinoflagellates,135697,MEIO2022,2,17
+EDM02-N17,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.45,9.55,928.713476656667,,,,Dinoflagellates,7246,MEIO2022,2,17
+EDM02-N17,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),9.58,3.85,7.92,295.535399265653,,,,Dinoflagellates,100,MEIO2022,2,17
+EDM02-N17,Oxytoxum scolopax,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11,20.18,6.03,1881.91806377261,,,,Dinoflagellates,80,MEIO2022,2,17
+EDM02-N17,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),6.02,1.9,2.25,146.26847728806,,,,Dinoflagellates,200,MEIO2022,2,17
+EDM02-N17,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,2,9.69,2.37,26.8413,,,,Diatoms,4611,MEIO2022,2,17
+EDM02-N17,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,4.5,39.285,7.69,871.466875,,,,Diatoms,3294,MEIO2022,2,17
+EDM02-N17,Phalachroma rotundatum,Sphere,(3.14128/6)*a^3,0,0,28.3,11866.2831032267,,,,Dinoflagellates,40,MEIO2022,2,17
+EDM02-N17,Planktoniella sol,Cylinder,3.14128*(a^2)/4*b,0,6,23.9,2691.4958232,,,,Diatoms,40,MEIO2022,2,17
+EDM02-N17,Podolampas palmipes,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),0,41,22.49,8406.39206447889,,,,Dinoflagellates,31,MEIO2022,2,17
+EDM02-N17,Pontosphaera syracusana,Sphere,(3.14128/6)*a^3,0,0,19.09,3642.27878342819,,,,Coccolithophores,80,MEIO2022,2,17
+EDM02-N17,Prorocentrum shikokuense,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,4,16.74,8.035,257.126542538667,,,,Dinoflagellates,400,MEIO2022,2,17
+EDM02-N17,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,2,59.805,2.435,107.3751,,,,Diatoms,3294,MEIO2022,2,17
+EDM02-N17,Pyrocystis obtusa,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,29.79,17.32,4678.66206238848,,,,Dinoflagellates,20,MEIO2022,2,17
+EDM02-N17,Rhizosolenia bergoni,Cylinder,3.14128*(a^2)/4*b,0,242.29,15.16,48989.4887473146,,,,Diatoms,100,MEIO2022,2,17
+EDM02-N17,Rhizosolenia cf. imbricata,Cylinder,3.14128*(a^2)/4*b,0,191.3,3.51,1716.3072162704,,,,Diatoms,659,MEIO2022,2,17
+EDM02-N17,Thalassionema cf. bacillare,Parallelepiped,a*b*c,2.5,225.15,3.16,1709.007,,,,Diatoms,120,MEIO2022,2,17
+EDM02-N17,Thalassiosira rotula,Cylinder,3.14128*(a^2)/4*b,0,10.92,19.66,3314.63966643264,,,,Diatoms,20,MEIO2022,2,17
+EDM02-N17,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,5.5,22.685,2204.637238924,,,,Diatoms,2635,MEIO2022,2,17
+EDM02-N17,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,14.235,11.275,951.113440423,,,,Dinoflagellates,1317,MEIO2022,2,17
+EDM02-N17,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,20.43,16.1,3153.121094226,,,,Dinoflagellates,1317,MEIO2022,2,17
+EDM02-N17,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,5,25.87,9.63,586.935838476,,,,Dinoflagellates,7905,MEIO2022,2,17
+EDM02-N17,Tripos kofoidii,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),2.23,42.5,23.38,18247.0935897588,,,,Dinoflagellates,20,MEIO2022,2,17
+EDM02-N17,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,8.845,364.451344604227,,,,Coccolithophores,13174,MEIO2022,2,17
+EDM02-N17,Undetermined Cryptophyceae < 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,8.42,3.5,54.0012209333333,,,,Flagellates,4611,MEIO2022,2,17
+EDM02-N17,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,4.13,37.8179290807733,,,,Flagellates,147554,MEIO2022,2,17
+EDM02-N20,Asteromphalus sarcophagus,Prism on elliptic base,3.14128*a*b*c/4,5,24.45,9.85,945.57593314,,,,Diatoms,40,MEIO2022,2,19
+EDM02-N20,Azadinium caudatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),21.57,21.48,22.58,3613.46394004796,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Bacteriastrum spp.,Cylinder,3.14128*(a^2)/4*b,0,10.9,3.68,115.9227814912,,,,Diatoms,659,MEIO2022,2,19
+EDM02-N20,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,11,22.22,4932.667483568,,,,Diatoms,659,MEIO2022,2,19
+EDM02-N20,Corythodinium constrictum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),25.86,10.64,22.33,7251.51417657467,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Cylindrotheca closterium,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,18.44,1.73,28.8940567762133,,,,Diatoms,1317,MEIO2022,2,19
+EDM02-N20,Dinophysis cf. ovum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,8,16.91,14.44,1022.71867588267,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Goniodoma spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),42.4,22.58,42.42,20730.7929412413,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Gyrodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,63.56,26.35,23104.7102484613,,,,Dinoflagellates,40,MEIO2022,2,19
+EDM02-N20,Histioneis cf. longicollis,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,39.02,28.63,16889.5104882304,,,,Dinoflagellates,40,MEIO2022,2,19
+EDM02-N20,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,16.69,7.37,474.620739056347,,,,Dinoflagellates,132403,MEIO2022,2,19
+EDM02-N20,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,44.94,15.67,5826.17188303158,,,,Dinoflagellates,1317,MEIO2022,2,19
+EDM02-N20,Ornithocercus magnificus,Sphere,(3.14128/6)*a^3,0,0,39.62,32561.080835254,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Ornithocercus quadratus,Sphere,(3.14128/6)*a^3,0,0,33.64,19930.7370857694,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Oxytoxum crassum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),21.85,5.11,12.69,2803.67471357757,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11.72,3.52,9.17,458.234297877567,,,,Dinoflagellates,220,MEIO2022,2,19
+EDM02-N20,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.16,2.67,1.73,89.21524276292,,,,Dinoflagellates,3952,MEIO2022,2,19
+EDM02-N20,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3,34.125,6.63,361.413175,,,,Diatoms,3294,MEIO2022,2,19
+EDM02-N20,Podolampas spinifera,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,102.49,22.71,27673.9505407759,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Prorocentrum compressum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7,22.12,19.6,1588.89293098667,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Prorocentrum shikokuense,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,4,18.22,10.91,416.282844437333,,,,Dinoflagellates,659,MEIO2022,2,19
+EDM02-N20,Protoperidinium breve,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,21,19.01,3973.186281848,,,,Dinoflagellates,40,MEIO2022,2,19
+EDM02-N20,Protoperidinium diabolus,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),0,29.63,23.76,7890.02168207616,,,,Dinoflagellates,20,MEIO2022,2,19
+EDM02-N20,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,1.5,87.28,2.655,172.9576125,,,,Diatoms,40,MEIO2022,2,19
+EDM02-N20,Rhizosolenia bergoni,Cylinder,3.14128*(a^2)/4*b,0,244.275,18.175,65679.0768393345,,,,Diatoms,120,MEIO2022,2,19
+EDM02-N20,Rhizosolenia cf. imbricata,Cylinder,3.14128*(a^2)/4*b,0,310.74,4.07,4042.33812605832,,,,Diatoms,40,MEIO2022,2,19
+EDM02-N20,Syracosphaera pulchra,Cone,3.14128*a^2*b/12,0,19.94,15.55,1692.57371762733,,,,Coccolithophores,100,MEIO2022,2,19
+EDM02-N20,Thalassionema cf. bacillare,Parallelepiped,a*b*c,4,53.22,4.62,983.5056,,,,Diatoms,659,MEIO2022,2,19
+EDM02-N20,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,7.06,36.94,7565.63074964512,,,,Diatoms,60,MEIO2022,2,19
+EDM02-N20,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,7.17,5.37,108.24880879224,,,,Dinoflagellates,2635,MEIO2022,2,19
+EDM02-N20,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6,19.06,11.76,704.104090368,,,,Dinoflagellates,659,MEIO2022,2,19
+EDM02-N20,Tripos kofoidii,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),4.24,80,21.5,35511.4285241642,,,,Dinoflagellates,40,MEIO2022,2,19
+EDM02-N20,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,8.85,362.89853163,,,,Coccolithophores,11198,MEIO2022,2,19
+EDM02-N20,Undetermined Cryptophyceae > 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,11.91,5.26,172.51968187808,,,,Flagellates,659,MEIO2022,2,19
+EDM02-N20,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,2.8,11.4928964266667,,,,Flagellates,162046,MEIO2022,2,19
+EDM04-N11,Asteromphalus spp.,Cylinder,3.14128*(a^2)/4*b,0,9,26.37,4914.840483972,,,,Diatoms,659,MEIO2022,4,11
+EDM04-N11,Calcidiscus leptoporus,Sphere,(3.14128/6)*a^3,0,0,14.92,1738.84899338411,,,,Coccolithophores,5270,MEIO2022,4,11
+EDM04-N11,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,9,28.58,5773.160297232,,,,Diatoms,3952,MEIO2022,4,11
+EDM04-N11,Chaetoceros dichaeta,Prism on elliptic base,3.14128*a*b*c/4,3,12.28,3.27,91.422556608,,,,Diatoms,20,MEIO2022,4,11
+EDM04-N11,Chaetoceros peruvianus,Prism on elliptic base,3.14128*a*b*c/4,12,24.28,19.04,4356.558302208,,,,Diatoms,20,MEIO2022,4,11
+EDM04-N11,Cylindrotheca closterium,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,83.65,4.59,922.6706696172,,,,Diatoms,1317,MEIO2022,4,11
+EDM04-N11,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,201,9.671,11103.4004042471,,,,Diatoms,260,MEIO2022,4,11
+EDM04-N11,Hemidiscus sp.,1/2 Cylinder,3.14128*(a^2)/8*b,0,10,48.7,9312.677954,,,,Diatoms,20,MEIO2022,4,11
+EDM04-N11,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,32.17,14.9,3739.20259616267,,,,Dinoflagellates,1317,MEIO2022,4,11
+EDM04-N11,Nitzschia spp.,Parallelepiped 1/2,a*b*c/2,4,41.66,3.02,251.6264,,,,Diatoms,9881,MEIO2022,4,11
+EDM04-N11,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,2,9.9,2,19.8,,,,Diatoms,7905,MEIO2022,4,11
+EDM04-N11,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3,42.61,5.78,369.4287,,,,Diatoms,11198,MEIO2022,4,11
+EDM04-N11,Planktoniella sol,Cylinder,3.14128*(a^2)/4*b,0,15,37.52,16583.01816192,,,,Diatoms,20,MEIO2022,4,11
+EDM04-N11,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,41.02,33.15,23600.332428036,,,,Dinoflagellates,659,MEIO2022,4,11
+EDM04-N11,Pseudo-nitzschia delicatissima (auxospores),Parallelepiped 1/2,a*b*c/2,3.1,101.78,4.09,645.23431,,,,Diatoms,659,MEIO2022,4,11
+EDM04-N11,Rhizosolenia bergoni,Cylinder,3.14128*(a^2)/4*b,0,250.68,16.718,55021.8242997868,,,,Diatoms,1317,MEIO2022,4,11
+EDM04-N11,Roperia tesselata,Cylinder,3.14128*(a^2)/4*b,0,13,63.966,40901.109117696,,,,Diatoms,140,MEIO2022,4,11
+EDM04-N11,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.27,8.42,455.43263173664,,,,Dinoflagellates,20,MEIO2022,4,11
+EDM04-N11,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,9.19,406.351561542587,,,,Flagellates,257560,MEIO2022,4,11
+EDM04-N16,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,13,1150.23202666667,,,,Oligotrichs,140,MEIO2022,4,16
+EDM04-N16,Haslea wawrickae,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,291,4.3,2816.9899592,,,,Diatoms,20,MEIO2022,4,16
+EDM04-N16,Hemidiscus sp.,1/2 Cylinder,3.14128*(a^2)/8*b,0,10,36,5088.8736,,,,Diatoms,20,MEIO2022,4,16
+EDM04-N16,Leucocryptos marina,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19,6,358.10592,,,,Flagellates,659,MEIO2022,4,16
+EDM04-N16,Mesodinium rubrum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,30,25,9816.5,,,,Oligotrichs,20,MEIO2022,4,16
+EDM04-N16,Oxytoxum curvatum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,75,20,15706.4,,,,Dinoflagellates,20,MEIO2022,4,16
+EDM04-N16,Oxytoxum spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),8.905,8,7.65,548.169631568627,,,,Dinoflagellates,1317,MEIO2022,4,16
+EDM04-N16,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,165,115,1142444.27,,,,Dinoflagellates,20,MEIO2022,4,16
+EDM04-N16,Rhizosolenia spp.,Cylinder,3.14128*(a^2)/4*b,0,376.44,12,25444.368,,,,Diatoms,200,MEIO2022,4,16
+EDM04-N21,Asteromphalus spp.,Cylinder,3.14128*(a^2)/4*b,0,65.6,57.14,168201.927933363,,,,Diatoms,20,MEIO2022,4,20
+EDM04-N21,Azadinium caudatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),26.61,25.75,27.88,7487.89216498545,,,,Dinoflagellates,40,MEIO2022,4,20
+EDM04-N21,Calcidiscus leptoporus,Sphere,(3.14128/6)*a^3,0,0,16.3555,2293.83397180734,,,,Coccolithophores,659,MEIO2022,4,20
+EDM04-N21,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,20,56.64,50387.53849344,,,,Diatoms,3294,MEIO2022,4,20
+EDM04-N21,Chaetoceros peruvianus,Prism on elliptic base,3.14128*a*b*c/4,10,32.08,29.53,7439.51227168,,,,Diatoms,40,MEIO2022,4,20
+EDM04-N21,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,4,6.677,5.649,118.48397073744,,,,Diatoms,1976,MEIO2022,4,20
+EDM04-N21,Cladopyxis brachiolata,Sphere,(3.14128/6)*a^3,0,0,30.08,14249.1479109359,,,,Dinoflagellates,20,MEIO2022,4,20
+EDM04-N21,Emiliania huxleyi,Sphere,(3.14128/6)*a^3,0,0,9.39,433.46314296072,,,,Coccolithophores,21079,MEIO2022,4,20
+EDM04-N21,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,181.54,10.69,16291.9999259121,,,,Diatoms,1317,MEIO2022,4,20
+EDM04-N21,Hemidiscus sp.,1/2 Cylinder,3.14128*(a^2)/8*b,0,9.5,48.415,8778.16736937,,,,Diatoms,20,MEIO2022,4,20
+EDM04-N21,Karenia spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6,23.18,21.22,1545.131549888,,,,Dinoflagellates,40,MEIO2022,4,20
+EDM04-N21,Lioloma spp.,Parallelepiped,a*b*c,5,459.81,8.71,16820.53425,,,,Diatoms,260,MEIO2022,4,20
+EDM04-N21,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.275,6.051,269.247736844878,,,,Dinoflagellates,150189,MEIO2022,4,20
+EDM04-N21,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,17.2425,7.3975,559.578040934675,,,,Dinoflagellates,7246,MEIO2022,4,20
+EDM04-N21,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,42.36,20.335,9702.21607061868,,,,Dinoflagellates,1976,MEIO2022,4,20
+EDM04-N21,Oxytoxum curvatum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,59.36,14.12,6196.10379869525,,,,Dinoflagellates,100,MEIO2022,4,20
+EDM04-N21,Oxytoxum scolopax,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),13.67,10.06,7.44,2383.24743603155,,,,Dinoflagellates,20,MEIO2022,4,20
+EDM04-N21,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,4,9.819,2.963,58.187394,,,,Diatoms,1976,MEIO2022,4,20
+EDM04-N21,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,5,27.513,3.115,200.4756475,,,,Diatoms,7905,MEIO2022,4,20
+EDM04-N21,Planktoniella sol,Cylinder,3.14128*(a^2)/4*b,0,10,33.185,8663.7935609,,,,Diatoms,659,MEIO2022,4,20
+EDM04-N21,Podolampas spinifera,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,56.34,19.68,11424.1114080461,,,,Dinoflagellates,20,MEIO2022,4,20
+EDM04-N21,Pronoctiluca pelagica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,28.05,15.28,3428.7433075456,,,,Dinoflagellates,20,MEIO2022,4,20
+EDM04-N21,Prorocentrum spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6,15.67,8.9,438.09233264,,,,Dinoflagellates,80,MEIO2022,4,20
+EDM04-N21,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,26,14.78,2973.56622312533,,,,Dinoflagellates,20,MEIO2022,4,20
+EDM04-N21,Pseudo-nitzschia fraudulenta,Parallelepiped 1/2,a*b*c/2,4,79.89,3.64,581.5992,,,,Diatoms,60,MEIO2022,4,20
+EDM04-N21,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,4,27.29,1.2,65.496,,,,Diatoms,9881,MEIO2022,4,20
+EDM04-N21,Pseusolenia calcar-avis,Cylinder,3.14128*(a^2)/4*b,0,181.54,10.69,16291.9999259121,,,,Diatoms,260,MEIO2022,4,20
+EDM04-N21,Rhizosolenia cf. imbricata,Cylinder,3.14128*(a^2)/4*b,0,113.2,34.6,106425.39784384,,,,Diatoms,40,MEIO2022,4,20
+EDM04-N21,Roperia tesselata,Cylinder,3.14128*(a^2)/4*b,0,15,69.27,56523.40189542,,,,Diatoms,20,MEIO2022,4,20
+EDM04-N21,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.908,9.681,682.433788087477,,,,Dinoflagellates,1317,MEIO2022,4,20
+EDM04-N21,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,5,17.579,7.646,351.847008602933,,,,Dinoflagellates,659,MEIO2022,4,20
+EDM04-N21,Tripos furca,(Cone+cone+cone)-30%,((3.14128*a^2*b/12)+(3.14128*c^2*d/12)+(3.14128*c^2*e/12))*0.7,10.09,157.81,37.57,42312.5391397512,,,,Dinoflagellates,20,MEIO2022,4,20
+EDM04-N21,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,7.826,250.942909810048,,,,Flagellates,337266,MEIO2022,4,20
+EDM04-N21,Undetermined tintinnids,Cylinder,3.14128*(a^2)/4*b,0,80,10,6282.56,,,,Tintinnids,100,MEIO2022,4,20
+EDM07-N13,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,4.5,18.87,1272.471312306,,,,Diatoms,659,MEIO2022,7,12
+EDM07-N13,Chaetoceros simplex,Prism on elliptic base,3.14128*a*b*c/4,4,15.7,8.62,425.12198752,,,,Diatoms,20,MEIO2022,7,12
+EDM07-N13,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,3,8.92,6.18,135.40644504,,,,Diatoms,1317,MEIO2022,7,12
+EDM07-N13,Corethron hystrix,Cylinder,3.14128*(a^2)/4*b,0,37.67,10.84,3476.16868182464,,,,Diatoms,20,MEIO2022,7,12
+EDM07-N13,Cylindrotheca closterium,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,54.25,1.45,59.7160600166667,,,,Diatoms,659,MEIO2022,7,12
+EDM07-N13,Dactyliosolen mediterraneus,Cylinder,3.14128*(a^2)/4*b,0,46.75,4.76,831.844555696,,,,Diatoms,40,MEIO2022,7,12
+EDM07-N13,Gyrodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,66.59,16.95,10016.219166258,,,,Dinoflagellates,20,MEIO2022,7,12
+EDM07-N13,Haslea sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,71.05,9.29,3210.33910629507,,,,Diatoms,20,MEIO2022,7,12
+EDM07-N13,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,14.45,6.33,287.81732351904,,,,Dinoflagellates,47428,MEIO2022,7,12
+EDM07-N13,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,26.3,16.23,4664.68171198101,,,,Dinoflagellates,4611,MEIO2022,7,12
+EDM07-N13,Nanoneis hasleae,Parallelepiped,a*b*c,1,14.68,1.155,16.8147,,,,Diatoms,240,MEIO2022,7,12
+EDM07-N13,Nitzschia spp.,Parallelepiped 1/2,a*b*c/2,3,42.05,3.06,193.0095,,,,Diatoms,20,MEIO2022,7,12
+EDM07-N13,Oxytoxum crassum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.499,3.146,7.003,230.522160888061,,,,Dinoflagellates,40,MEIO2022,7,12
+EDM07-N13,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,1.2,9.35,2.06,11.5692,,,,Diatoms,3294,MEIO2022,7,12
+EDM07-N13,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3.25,60.515,5.855,870.424975,,,,Diatoms,1317,MEIO2022,7,12
+EDM07-N13,Pronoctiluca pelagica,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,14.82,8.9,614.587348336,,,,Dinoflagellates,20,MEIO2022,7,12
+EDM07-N13,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15.24,12.22,1191.46908353408,,,,Dinoflagellates,20,MEIO2022,7,12
+EDM07-N13,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,1,100.97,1.64,57.86165,,,,Diatoms,1317,MEIO2022,7,12
+EDM07-N13,Scyphosphaera apsteinii,Sphere,(3.14128/6)*a^3,0,0,15.57,1976.15605121784,,,,Coccolithophores,20,MEIO2022,7,12
+EDM07-N13,Syracosphaera pulchra,Cone,3.14128*a^2*b/12,0,18.08,10.54,525.781197346987,,,,Coccolithophores,659,MEIO2022,7,12
+EDM07-N13,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.4,8.8,543.282281813334,,,,Dinoflagellates,1317,MEIO2022,7,12
+EDM07-N13,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,28.73,21.74,11302.133765377,,,,Dinoflagellates,2635,MEIO2022,7,12
+EDM07-N13,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,10,523.546666666667,,,,Coccolithophores,3952,MEIO2022,7,12
+EDM07-N16,Azadinium caudatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),18.445,17.625,19.785,2220.01931027163,,,,Dinoflagellates,60,MEIO2022,7,15
+EDM07-N16,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,22.13,27.43,13076.1437735848,,,,Diatoms,20,MEIO2022,7,15
+EDM07-N16,Cylindrotheca closterium,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,49.3,1.5,58.074414,,,,Diatoms,20,MEIO2022,7,15
+EDM07-N16,Dictyocha fibula,Sphere,(3.14128/6)*a^3,0,0,17.645,3208.94847551305,,,,Flagellates,140,MEIO2022,7,15
+EDM07-N16,Emiliania huxleyi,Sphere,(3.14128/6)*a^3,0,0,9.115,406.949407596227,,,,Coccolithophores,14492,MEIO2022,7,15
+EDM07-N16,Lessardia elongata,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),6.52,11.35,6.52,264.292116346667,,,,Dinoflagellates,659,MEIO2022,7,15
+EDM07-N16,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.5,7.5,294.495,,,,Dinoflagellates,60602,MEIO2022,7,15
+EDM07-N16,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,23.33,10.55,1359.48699337933,,,,Dinoflagellates,2635,MEIO2022,7,15
+EDM07-N16,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,40.855,25.865,14302.970917631,,,,Dinoflagellates,659,MEIO2022,7,15
+EDM07-N16,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.19,3.205,4.175,142.547785966987,,,,Dinoflagellates,1317,MEIO2022,7,15
+EDM07-N16,Oxytoxum scolopax,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.76,8.96,3.94,263.697170479787,,,,Dinoflagellates,20,MEIO2022,7,15
+EDM07-N16,Oxytoxum variabile,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.57,1.825,2.63,89.25025704044,,,,Dinoflagellates,1976,MEIO2022,7,15
+EDM07-N16,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,4,26.85,3.5,161.1,,,,Diatoms,2635,MEIO2022,7,15
+EDM07-N16,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,3,18.5,2,55.5,,,,Diatoms,659,MEIO2022,7,15
+EDM07-N16,Pyrocystis lunula,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,125.5,35,80488.7556666667,,,,Dinoflagellates,20,MEIO2022,7,15
+EDM07-N16,Scyphosphaera apsteinii,Sphere,(3.14128/6)*a^3,0,0,18.665,3485.66112764161,,,,Coccolithophores,320,MEIO2022,7,15
+EDM07-N16,Thalassiosira spp.,Cylinder,3.14128*(a^2)/4*b,0,15,36.5,15693.63855,,,,Diatoms,40,MEIO2022,7,15
+EDM07-N16,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15.3,10.5,883.131606,,,,Dinoflagellates,659,MEIO2022,7,15
+EDM07-N16,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7,29.85,14.17,1550.12822692,,,,Dinoflagellates,20,MEIO2022,7,15
+EDM07-N16,Undetermined Cryptophyceae < 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10,5,98.165,,,,Flagellates,6587,MEIO2022,7,15
+EDM07-N16,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,5,65.4433333333333,,,,Flagellates,299718,MEIO2022,7,15
+EDM07-N16,Undetermined phytoflagellates > 10 µm,Sphere,(3.14128/6)*a^3,0,0,11.15,725.738229703334,,,,Flagellates,659,MEIO2022,7,15
+EDM07-N21,Coscinodiscus asteromphalus,Cylinder,3.14128*(a^2)/4*b,0,20,153.486,370010.620371254,,,,Diatoms,329,MEIO2022,7,20
+EDM07-N21,Coscinodiscus spp.,Cylinder,3.14128*(a^2)/4*b,0,10.465,43.489,15435.6375902896,,,,Diatoms,220,MEIO2022,7,20
+EDM07-N21,Leucocryptos marina,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,20,7,513.075733333333,,,,Flagellates,1317,MEIO2022,7,20
+EDM07-N21,Sphaerocalyptra quadridentata,Sphere,(3.14128/6)*a^3,0,0,9,381.66552,,,,Coccolithophores,329,MEIO2022,7,20
+EDM07-N21,Umbilicosphaera sibogae,Sphere,(3.14128/6)*a^3,0,0,15.55,1971.54245694667,,,,Coccolithophores,329,MEIO2022,7,20
+EDM07-N21,Undetermined tintinnids,Cylinder,3.14128*(a^2)/4*b,0,60,11,5701.4232,,,,Tintinnids,329,MEIO2022,7,20
+EDM13-N09,Amphisolenia globigera,Cone,3.14128*a^2*b/12,0,250.27,11.46,8604.06003589008,,,,Dinoflagellates,20,MEIO2022,13,9
+EDM13-N09,Asterodinium gracile,(Rotational Ellipsoid (3 axes))+(cilinder)+(cilinder*4),(3.14128/6*a*b*c)+(3.14128*(d^2)/4*e)+((3.14128*(f^2)/4*g)*4),4.7,13.37,23.68,2045.87187979227,,,,Dinoflagellates,20,MEIO2022,13,9
+EDM13-N09,Asteromphalus spp.,Cylinder,3.14128*(a^2)/4*b,0,10,59.1,27429.735492,,,,Diatoms,20,MEIO2022,13,9
+EDM13-N09,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,9,28,5541.21792,,,,Diatoms,329,MEIO2022,13,9
+EDM13-N09,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,3,10.99,5.46,141.370322184,,,,Diatoms,40,MEIO2022,13,9
+EDM13-N09,Chaetoceros danicus,Prism on elliptic base,3.14128*a*b*c/4,4,15.53,7.935,380.230112104,,,,Diatoms,100,MEIO2022,13,9
+EDM13-N09,Dactyliosolen mediterraneus,Cylinder,3.14128*(a^2)/4*b,0,107.78,22.48,42773.7622310759,,,,Diatoms,329,MEIO2022,13,9
+EDM13-N09,Lioloma spp.,Parallelepiped,a*b*c,9,862,8.26,64081.08,,,,Diatoms,20,MEIO2022,13,9
+EDM13-N09,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,9.77,7.56,292.34357502336,,,,Dinoflagellates,21079,MEIO2022,13,9
+EDM13-N09,Naked dinoflagellates > 30 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,49.31,15.005,5807.71097496399,,,,Dinoflagellates,100,MEIO2022,13,9
+EDM13-N09,Oxytoxum spp.,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11.355,6,9.1,981.279620051947,,,,Dinoflagellates,329,MEIO2022,13,9
+EDM13-N09,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,3,39.39,5.64,209.4696,,,,Diatoms,100,MEIO2022,13,9
+EDM13-N09,Planktoniella sol,Cylinder,3.14128*(a^2)/4*b,0,9,25.52,4603.101034752,,,,Diatoms,20,MEIO2022,13,9
+EDM13-N09,Solenicola setigera,Sphere,(3.14128/6)*a^3,0,0,6.22,172.415242694827,,,,Flagellates,5928,MEIO2022,13,9
+EDM13-N09,Umbilicosphaera sibogae,Sphere,(3.14128/6)*a^3,0,0,14.99,1763.43841543645,,,,Coccolithophores,60,MEIO2022,13,9
+EDM13-N14,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,4,19,1134.00208,,,,Diatoms,3294,MEIO2022,13,14
+EDM13-N14,Coscinodiscus asteromphalus,Cylinder,3.14128*(a^2)/4*b,0,15,155.93,286415.99968902,,,,Diatoms,20,MEIO2022,13,14
+EDM13-N14,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10.18,7.67,312.751785337227,,,,Dinoflagellates,9881,MEIO2022,13,14
+EDM13-N14,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,17.15,9.12,746.8084098048,,,,Dinoflagellates,40,MEIO2022,13,14
+EDM13-N14,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,2,10.35,3.87,40.0545,,,,Diatoms,1317,MEIO2022,13,14
+EDM13-N14,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,2,38.79,4.08,156.3026,,,,Diatoms,1317,MEIO2022,13,14
+EDM13-N14,Protoperidinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10.99,5.72,188.254405752747,,,,Dinoflagellates,1317,MEIO2022,13,14
+EDM13-N14,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,1,62.765,1.935,57.164675,,,,Diatoms,3952,MEIO2022,13,14
+EDM13-N14,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,12.59,8.53,479.600018632613,,,,Dinoflagellates,3952,MEIO2022,13,14
+EDM13-N14,Undetermined coccolithophores,Sphere,(3.14128/6)*a^3,0,0,9.135,402.33660230988,,,,Coccolithophores,9222,MEIO2022,13,14
+EDM13-N21,Asteromphalus sarcophagus,Prism on elliptic base,3.14128*a*b*c/4,5,24.94,10.14,993.00415656,,,,Diatoms,659,MEIO2022,13,21
+EDM13-N21,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,4.5,19,1428.7955016,,,,Diatoms,60,MEIO2022,13,21
+EDM13-N21,Ciliates (spheric),Sphere,(3.14128/6)*a^3,0,0,14,1458.60101333333,,,,Oligotrichs,80,MEIO2022,13,21
+EDM13-N21,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,11.56,6.08,220.842580846307,,,,Dinoflagellates,30960,MEIO2022,13,21
+EDM13-N21,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,18.57,8.42,660.554222122667,,,,Dinoflagellates,1976,MEIO2022,13,21
+EDM13-N21,Pennate diatoms < 10 µm,Parallelepiped 1/2,a*b*c/2,2,7.04,3.43,24.1472,,,,Diatoms,659,MEIO2022,13,21
+EDM13-N21,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,1.75,29.255,3.28,89.1375,,,,Diatoms,659,MEIO2022,13,21
+EDM13-N21,Rhizosolenia bergoni,Cylinder,3.14128*(a^2)/4*b,0,82.88,41.63,112800.031801399,,,,Diatoms,20,MEIO2022,13,21
+EDM13-N21,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.52,9.37,633.03293193088,,,,Dinoflagellates,1976,MEIO2022,13,21
+EDM13-N21,Tripos kofoidii,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),3.9,54.24,20.14,17293.2019672733,,,,Dinoflagellates,20,MEIO2022,13,21
+EDM13-N21,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,3.95,32.8244781433333,,,,Flagellates,107372,MEIO2022,13,21
+EDM37-N10,Asterodinium gracile,(Rotational Ellipsoid (3 axes))+(cilinder)+(cilinder*4),(3.14128/6*a*b*c)+(3.14128*(d^2)/4*e)+((3.14128*(f^2)/4*g)*4),8,19.77,28.76,3265.560345408,,,,Dinoflagellates,20,MEIO2022,37,11
+EDM37-N10,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,16.935,14.84,3529.45100250584,,,,Diatoms,494,MEIO2022,37,11
+EDM37-N10,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,5,9.235,9.785,435.68944977,,,,Diatoms,494,MEIO2022,37,11
+EDM37-N10,Detonula cf. confervacea,Cylinder,3.14128*(a^2)/4*b,0,45.86,15.09,8200.85603271912,,,,Diatoms,40,MEIO2022,37,11
+EDM37-N10,Ditylum brightwellii,Cylinder,3.14128*(a^2)/4*b,0,76.73,4.54,1242.00562236176,,,,Diatoms,165,MEIO2022,37,11
+EDM37-N10,Gyrodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,43.01,15.96,5735.75530459008,,,,Dinoflagellates,165,MEIO2022,37,11
+EDM37-N10,Halosphaera spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,20,18,3053.32416,,,,Flagellates,20,MEIO2022,37,11
+EDM37-N10,Mesodinium rubrum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.94,10.94,873.479700695253,,,,Oligotrichs,40,MEIO2022,37,11
+EDM37-N10,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13.07,6.23,328.783496294027,,,,Dinoflagellates,4446,MEIO2022,37,11
+EDM37-N10,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,16.875,9.18,784.509888756467,,,,Dinoflagellates,1482,MEIO2022,37,11
+EDM37-N10,Nanoneis hasleae,Parallelepiped,a*b*c,2,14.01,1.438,40.49108,,,,Diatoms,1647,MEIO2022,37,11
+EDM37-N10,Oxytoxum caudatum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),5.91,2.5,5.98,226.108543059213,,,,Dinoflagellates,165,MEIO2022,37,11
+EDM37-N10,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,4,83.98,7.24,1216.0304,,,,Diatoms,329,MEIO2022,37,11
+EDM37-N10,Pterosperma spp.,Sphere,(3.14128/6)*a^3,0,0,20,4188.37333333333,,,,Flagellates,20,MEIO2022,37,11
+EDM37-N10,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,19.54,21.74,4835.02849299819,,,,Dinoflagellates,165,MEIO2022,37,11
+EDM37-N15,Amphisolenia bidentata,Cone,3.14128*a^2*b/12,0,66.84,2.67,124.73386142544,,,,Dinoflagellates,20,MEIO2022,37,16
+EDM37-N15,Asterolampra sp.,Cylinder,3.14128*(a^2)/4*b,0,17.5,46.5,35253.0148,,,,Diatoms,20,MEIO2022,37,16
+EDM37-N15,Chaetoceros pendulus,Prism on elliptic base,3.14128*a*b*c/4,8,20.1,16.79,2120.23206624,,,,Diatoms,20,MEIO2022,37,16
+EDM37-N15,Dactyliosolen mediterraneus,Cylinder,3.14128*(a^2)/4*b,0,35.61,6.14,1054.27855794192,,,,Diatoms,20,MEIO2022,37,16
+EDM37-N15,Karenia spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,5,23.87,16.44,1027.25824432,,,,Dinoflagellates,20,MEIO2022,37,16
+EDM37-N15,Ornithocercus heteropous,Sphere,(3.14128/6)*a^3,0,0,25.4,8579.39273365333,,,,Dinoflagellates,20,MEIO2022,37,16
+EDM37-N15,Oscillatoria sp. (colony),Cylinder,3.14128*(a^2)/4*b,0,71.526,3.0705,413.032141377764,,,,Cyanobacteria,200,MEIO2022,37,16
+EDM37-N15,Podolampas palmipes,Cone + 1/2 sphere,(3.14128*a^2*b/12)+((3.14128/12)*a^3),0,45.2585,16.85,4570.50154031773,,,,Dinoflagellates,20,MEIO2022,37,16
+EDM37-N15,Proboscia alata,Cylinder,3.14128*(a^2)/4*b,0,169.39,2.35,734.632521883,,,,Diatoms,20,MEIO2022,37,16
+EDM37-N15,Tripos pentagonus,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),3.53,139.69,4.93,2762.68821724453,,,,Dinoflagellates,20,MEIO2022,37,16
+EDM37-N7,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10.65,7.84,342.7181714432,,,,Dinoflagellates,3129,MEIO2022,37,8
+EDM37-N7,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,34.99,15.0035,4722.27091577033,,,,Dinoflagellates,494,MEIO2022,37,8
+EDM37-N7,Nanoneis hasleae,Parallelepiped,a*b*c,7.5,34.99,1.77,475.1128,,,,Diatoms,329,MEIO2022,37,8
+EDM38-N12,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,10,17.11,2299.04079172,,,,Diatoms,40,MEIO2022,38,13
+EDM38-N12,Chaetoceros spp.,Prism on elliptic base,3.14128*a*b*c/4,3,10.585,4.485,112.506160446,,,,Diatoms,329,MEIO2022,38,13
+EDM38-N12,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,1.5,120.085,2.39,360.148125,,,,Diatoms,165,MEIO2022,38,13
+EDM38-N15,Hemiaulus sinensis,Prism on elliptic base,3.14128*a*b*c/4,7,50.5,9,2502.02952,,,,Diatoms,329,MEIO2022,38,16
+EDM38-N15,Microceratium orstomii,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),7.163,53.52,2.163,389.560148964207,,,,Dinoflagellates,20,MEIO2022,38,16
+EDM38-N15,Naked dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15.06,4.765,175.722691433133,,,,Dinoflagellates,19103,MEIO2022,38,16
+EDM38-N15,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,33.38,20.11,7067.50089881157,,,,Dinoflagellates,659,MEIO2022,38,16
+EDM38-N15,Planktoniella sol,Cylinder,3.14128*(a^2)/4*b,0,8,16.07,1622.439078944,,,,Diatoms,20,MEIO2022,38,16
+EDM38-N15,Podolampas spinifera,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,57.12,6.6,1302.661172736,,,,Dinoflagellates,20,MEIO2022,38,16
+EDM38-N15,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,3,42.45,1.69,107.61075,,,,Diatoms,988,MEIO2022,38,16
+EDM38-N15,Scrippsiella spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,25,20,6400.358,,,,Dinoflagellates,659,MEIO2022,38,16
+EDM38-N15,Spiraulax jolliffei,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),28.83,22.41,28.83,9751.83939458712,,,,Dinoflagellates,20,MEIO2022,38,16
+EDM38-N22,Dictyocha speculum,Sphere,(3.14128/6)*a^3,0,0,13.25,1217.87589208333,,,,Flagellates,80,MEIO2022,38,22
+EDM38-N22,Naked dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,29.24,23.44,8411.00675636566,,,,Dinoflagellates,3294,MEIO2022,38,22
+EDM38-N22,Oxytoxum longiceps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11.34,9.11,6.86,924.174740134987,,,,Dinoflagellates,20,MEIO2022,38,22
+EDM38-N22,Oxytoxum mediterraneum/laticeps,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),8.6,3.13,5.66,234.756444753707,,,,Dinoflagellates,329,MEIO2022,38,22
+EDM38-N22,Oxytoxum scolopax,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),11.13,13.63,7.46,1237.87006153665,,,,Dinoflagellates,40,MEIO2022,38,22
+EDM38-N22,Syracosphaera pulchra,Cone,3.14128*a^2*b/12,0,24.06,14.36,1298.76299503744,,,,Coccolithophores,20,MEIO2022,38,22
+EDM38-N22,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,23.14,18.995,5771.36422536699,,,,Dinoflagellates,659,MEIO2022,38,22
+EDM38-N22,Tontonia spp.,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,9.8,12.44,13.1,836.128738069333,,,,Oligotrichs,40,MEIO2022,38,22
+EDM38-N22,Tripos macroceros,cilinder+sphere/2+2cones,(3.14128*(a^2)/4*b)+((3.14128/12)*c^3)+(3.14128*d^2*e/12)+(3.14128*d^2*f/12),25.97,90.8,8.77,11532.8642053722,,,,Dinoflagellates,20,MEIO2022,38,22
+EDM39-N09,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,7,34.825,9814.0301686,,,,Diatoms,60,MEIO2022,39,9
+EDM39-N09,Chaetoceros atlanticus,Prism on elliptic base,3.14128*a*b*c/4,5,16.52,9.01,584.45556232,,,,Diatoms,20,MEIO2022,39,9
+EDM39-N09,Ciliates (conic),Cone,3.14128*a^2*b/12,0,18.06,14.83,1039.74167376296,,,,Oligotrichs,1317,MEIO2022,39,9
+EDM39-N09,Corethron hystrix,Cylinder,3.14128*(a^2)/4*b,0,80.54,22.45,31877.993215382,,,,Diatoms,20,MEIO2022,39,9
+EDM39-N09,Corythodinium constrictum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),22.28,12.76,21.2,6063.56101151723,,,,Dinoflagellates,20,MEIO2022,39,9
+EDM39-N09,Cylindrotheca closterium,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,36.565,2.085,83.25006355836,,,,Diatoms,80,MEIO2022,39,9
+EDM39-N09,Dactyliosolen fragilissimus,Cylinder,3.14128*(a^2)/4*b,0,48.69,8.15,2539.812462813,,,,Diatoms,20,MEIO2022,39,9
+EDM39-N09,Dictyocha fibula,Sphere,(3.14128/6)*a^3,0,0,16.98,2565.06135445584,,,,Flagellates,200,MEIO2022,39,9
+EDM39-N09,Gymnodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,73.57,47.48,86831.5543848913,,,,Dinoflagellates,20,MEIO2022,39,9
+EDM39-N09,Gyrodinium spp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,67.1,20.86,15286.4460253941,,,,Dinoflagellates,60,MEIO2022,39,9
+EDM39-N09,Hemiaulus hauckii,Prism on elliptic base,3.14128*a*b*c/4,4,32.37,9.83,999.546186288,,,,Diatoms,20,MEIO2022,39,9
+EDM39-N09,Heterocapsa sp.,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,11.9,6.49,262.416871660533,,,,Dinoflagellates,329,MEIO2022,39,9
+EDM39-N09,Mesodinium rubrum,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,15,12,1130.8608,,,,Oligotrichs,20,MEIO2022,39,9
+EDM39-N09,Nanoneis hasleae,Parallelepiped,a*b*c,1.1,9.98,1.43,15.69854,,,,Diatoms,988,MEIO2022,39,9
+EDM39-N09,Octactis octonaria var. pulchra,Sphere,(3.14128/6)*a^3,0,0,19.9,4199.02789018907,,,,Flagellates,40,MEIO2022,39,9
+EDM39-N09,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,2.75,42.64,5.23,318.9481875,,,,Diatoms,659,MEIO2022,39,9
+EDM39-N09,Phalachroma rotundatum,Sphere,(3.14128/6)*a^3,0,0,26.015,9251.2572179217,,,,Dinoflagellates,20,MEIO2022,39,9
+EDM39-N09,Podolampas spinifera,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,83.79,22.46,22129.2702784003,,,,Dinoflagellates,20,MEIO2022,39,9
+EDM39-N09,Syracosphaera pulchra,Cone,3.14128*a^2*b/12,0,12.11,9.07,260.785908351827,,,,Coccolithophores,659,MEIO2022,39,9
+EDM39-N09,Thalassionema cf. bacillare,Parallelepiped,a*b*c,2.5,354.27,5.01,4437.23175,,,,Diatoms,20,MEIO2022,39,9
+EDM39-N09,Thecate dinoflagellates < 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,13,11.9,963.812765066667,,,,Dinoflagellates,1647,MEIO2022,39,9
+EDM39-N09,Thecate dinoflagellates > 15 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,18.4,12,1387.189248,,,,Dinoflagellates,1317,MEIO2022,39,9
+EDM39-N09,Torodinium robustum,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,7,43.38,15.9,2527.78487472,,,,Dinoflagellates,20,MEIO2022,39,9
+EDM39-N09,Undetermined Cryptophyceae < 10 µm,Rotational Ellipsoid (2 axes),3.14128/6*a^2*b,0,10.25,5.39,155.903833675333,,,,Flagellates,1647,MEIO2022,39,9
+EDM39-N09,Undetermined phytoflagellates < 10 µm,Sphere,(3.14128/6)*a^3,0,0,4,33.5069866666667,,,,Flagellates,67519,MEIO2022,39,9
+EDM39-N11,Asterodinium gracile,(Rotational Ellipsoid (3 axes))+(cilinder)+(cilinder*4),(3.14128/6*a*b*c)+(3.14128*(d^2)/4*e)+((3.14128*(f^2)/4*g)*4),8.1,17.76,32.57,4606.6539637896,,,,Dinoflagellates,329,MEIO2022,39,11
+EDM39-N11,Asteromphalus spp.,Cylinder,3.14128*(a^2)/4*b,0,27.404,26.104,14664.752520821,,,,Diatoms,40,MEIO2022,39,11
+EDM39-N11,Centric diatoms > 10 µm,Cylinder,3.14128*(a^2)/4*b,0,20,24.67,10481.5036177616,,,,Diatoms,1317,MEIO2022,39,11
+EDM39-N11,Ceratolithus cristatus,Sphere,(3.14128/6)*a^3,0,0,20,4188.37333333333,,,,Coccolithophores,329,MEIO2022,39,11
+EDM39-N11,Chaetoceros contortus,Prism on elliptic base,3.14128*a*b*c/4,5.8,15,7,604.6964,,,,Diatoms,20,MEIO2022,39,11
+EDM39-N11,Chaetoceros peruvianus,Prism on elliptic base,3.14128*a*b*c/4,6,32.56,20,3068.402304,,,,Diatoms,329,MEIO2022,39,11
+EDM39-N11,Corythodinium constrictum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),17.45,3.84,17.45,2204.796148426,,,,Dinoflagellates,20,MEIO2022,39,11
+EDM39-N11,Dactyliosolen phuketensis,Cylinder,3.14128*(a^2)/4*b,0,52.5,6.25,1979.0064,,,,Diatoms,988,MEIO2022,39,11
+EDM39-N11,Emiliania huxleyi,Sphere,(3.14128/6)*a^3,0,0,6.02,114.433457712373,,,,Coccolithophores,10869,MEIO2022,39,11
+EDM39-N11,Guinardia cylindrus,Cylinder,3.14128*(a^2)/4*b,0,155.068,16.59,33516.7280462015,,,,Diatoms,100,MEIO2022,39,11
+EDM39-N11,Oxytoxum crassum,2 cones,(3.14128*a^2*b/12)+(3.14128*c^2*d/12),7.499,3.146,7.003,230.522160888061,,,,Dinoflagellates,0,MEIO2022,39,11
+EDM39-N11,Pennate diatoms > 10 µm,Parallelepiped 1/2,a*b*c/2,7,158.795,13.775,18058.6043,,,,Diatoms,7575,MEIO2022,39,11
+EDM39-N11,Pleurosigma spp.,Parallelepiped 1/2,a*b*c/2,7,88.5,10.5,3264,,,,Diatoms,20,MEIO2022,39,11
+EDM39-N11,Pontosphaera syracusana,Sphere,(3.14128/6)*a^3,0,0,23.21,6546.07263965102,,,,Coccolithophores,20,MEIO2022,39,11
+EDM39-N11,Prorocentrum obtusidens,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6,30.51,11.64,1115.582870592,,,,Dinoflagellates,329,MEIO2022,39,11
+EDM39-N11,Prorocentrum shikokuense,Rotational Ellipsoid (3 axes),3.14128/6*a*b*c,6,30.51,11.64,1115.582870592,,,,Dinoflagellates,0,MEIO2022,39,11
+EDM39-N11,Pseudo-nitzschia fraudulenta,Parallelepiped 1/2,a*b*c/2,4,76.47,4.13,631.6422,,,,Diatoms,1647,MEIO2022,39,11
+EDM39-N11,Pseudo-nitzschia spp.,Parallelepiped 1/2,a*b*c/2,3,62.099,1.64,152.76354,,,,Diatoms,2306,MEIO2022,39,11
+EDM39-N11,Rhizosolenia bergoni,Cylinder,3.14128*(a^2)/4*b,0,206.17,16.28,50540.479055338,,,,Diatoms,20,MEIO2022,39,11
+EDM39-N11,Syracosphaera molischii,Sphere,(3.14128/6)*a^3,0,0,5,65.4433333333333,,,,Coccolithophores,329,MEIO2022,39,11
+EDM39-N11,Thalassionema nitzschioides,Parallelepiped,a*b*c,3.05,45,3,408.6,,,,Diatoms,80,MEIO2022,39,11
+EDM39-N11,Thoracosphaera heimii,Sphere,(3.14128/6)*a^3,0,0,16,2169.57738666667,,,,Dinoflagellates,329,MEIO2022,39,11
+EDM39-N11,Tripos fusus,2 cylinders + 2 truncated cones,(3.14128*a^2/4*b)+(3.14128/12*d*(c^2+e^2+c*e))+(3.14128/12*g*(f^2+e^2+f*e))+(3.14128/4*h^2*i),5.216,82.97,4.633,10434.7488907175,,,,Dinoflagellates,20,MEIO2022,39,11
+EDM39-N11,Undetermined tintinnids,Cylinder,3.14128*(a^2)/4*b,0,46,10,3612.472,,,,Tintinnids,329,MEIO2022,39,11

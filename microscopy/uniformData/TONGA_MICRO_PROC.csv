@@ -1,0 +1,1166 @@
+id,cruise,station,bottle,common_name,taxon,shape,cells_L,formula,length_1,length_2,width,height,diam_1,diam_2,biovolume
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (large spheric),Prolate spheroid,0.496,π/6*d^2*l,50.6,0,0,0,30.8,0,25120.6196266667
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small cone),Cone,6.944,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small cone),Cone,6.944,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small cone),Cone,6.944,π/12*d^2*h,0,0,0,35.2,22,0,4457.96266666667
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small cone),Cone,6.944,π/12*d^2*h,0,0,0,39.6,15.4,0,2457.45192
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Prolate spheroid,21.328,π/6*d^2*l,35.2,0,0,0,22,0,8915.92533333333
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Sphere,21.328,π/6*d^3,0,0,0,0,24.2,0,7416.93538666667
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Sphere,21.328,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Sphere,21.328,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Prolate spheroid,21.328,π/6*d^2*l,46.2,0,0,0,26.4,0,16851.09888
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Sphere,21.328,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.01-C02-08,TONGA_2019,1,7,Ciliates,Ciliate (small spheric),Prolate spheroid,21.328,π/6*d^2*l,24.2,0,0,0,18.7,0,4428.70728666667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,22,11,0,696.556666666667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,22,11,0,696.556666666667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,22,11,0,696.556666666667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,26.4,11,0,835.868
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,22,10.56,0,641.946624
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,22,11,0,696.556666666667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,30.256,π/12*d^2*h,0,0,0,26.4,11,0,835.868
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Gymnodiniales (small),Prolate spheroid,17.856,Prolate spheroid,22,0,0,0,17.6,0,3566.37013333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Gymnodiniales (small),Sphere,17.856,Sphere,0,0,0,0,35.2,0,22824.7688533333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Gyrodinium spp. (small),2 cones,1.488,π/12*d^2*h,0,0,0,44,13.2,0,2006.0832
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Kareniaceae,Flattended ellipsoid,3.968,π/6*l*d1*d2,22,0,0,0,22,16.5,4181.4696
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Karlodinium spp.,Flattended ellipsoid,0.992,π/6*l*d1*d2,22,0,0,0,13.2,14.74,2241.2677056
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Katodinium spp.,Half cone + cut flattended ellipsoid,3.968,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),22,0,0,22,13.2,6.6,853.0197984
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Katodinium spp.,Half cone + cut flattended ellipsoid,3.968,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),22,0,0,22,13.2,6.6,853.0197984
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Katodinium spp.,Half cone + cut flattended ellipsoid,3.968,(π/24 *d1^2 * h*0.3) + (π/6 * d1* d2 * h*0.7),22,0,0,22,13.2,6.6,853.0197984
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,16.864,π/12*d^2*h,0,0,0,13.2,19.8,0,1354.10616
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Phalachroma spp.,Flattended ellipsoid,2.48,π/6*l*d1*d2,22,0,0,0,17.6,7.92,1605.6843264
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Torodinium spp. (large),Prolate spheroid,3.472,π/6*d^2*l,48.4,0,0,0,17.6,0,7846.01429333334
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,51.584,π/12*d^2*h*0.9,0,0,0,22,13.2,0,1003.0416
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,51.584,π/12*d^2*h*0.9,0,0,0,22,8.8,0,445.796266666667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,51.584,π/12*d^2*h*0.9,0,0,0,52.8,6.6,0,601.82496
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,51.584,π/12*d^2*h*0.9,0,0,0,22,6.6,0,250.7604
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,51.584,π/12*d^2*h*0.9,0,0,0,22,13.2,0,1003.0416
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,56.544,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,56.544,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,56.544,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,56.544,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.01-C02-08,TONGA_2019,1,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,56.544,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.01-C02-08,TONGA_2019,1,7,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,1.984,l*w*h,52.8,0,4.4,4.4,0,0,1022.208
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Amphidinium spp.,Flattended ellipsoid,0.8,π/6*l*d1*d2,19.8,0,0,0,13.2,9.24,1264.47640704
+St.01-C02-10,TONGA_2019,1,9,Ciliates,Ciliate (small spheric),Sphere,0.8,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Gymnodiniales (small),Sphere,4.8,π/6*l*d1*d2,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Gymnodiniales (small),Sphere,4.8,π/6*l*d1*d2,0,0,0,0,19.8,0,4062.31848
+St.01-C02-10,TONGA_2019,1,9,Diatoms,Nitzschioid (small),Half parallelepiped,1.2,l*w*h*0.5,35.2,0,2.2,2.2,0,0,85.184
+St.01-C02-10,TONGA_2019,1,9,Unidentified cell,Unidentified Autotrophic cell,Prolate spheroid,0.8,π/6*d^2*l,30.8,0,0,0,19.8,0,6319.16208
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,11,0,1393.11333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,8.8,0,891.592533333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,15.4,0,2730.50213333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,30.8,0,0,0,26.4,0,11234.06592
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.6,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.01-C02-10,TONGA_2019,1,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.6,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.01-C02-17,TONGA_2019,1,18,Diatoms,Climacodium spp. / Eucampia spp.,Cylinder,4.8,π/4*d^2*h,96.8,0,0,96.8,17.6,0,23550.0367872
+St.01-C02-17,TONGA_2019,1,18,Diatoms,Climacodium spp. / Eucampia spp.,Cylinder,4.8,π/4*d^2*h,101.2,0,0,101.2,17.6,0,24620.4930048
+St.01-C02-17,TONGA_2019,1,18,Diatoms,Climacodium spp. / Eucampia spp.,Cylinder,4.8,π/4*d^2*h,101.2,0,0,101.2,17.6,0,24620.4930048
+St.01-C02-17,TONGA_2019,1,18,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,1.2,π/4*d^2*h,70.4,0,0,70.4,13.2,0,9634.1059584
+St.01-C02-17,TONGA_2019,1,18,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,1.2,π/4*d^2*h,48.4,0,0,48.4,11,0,4599.61656
+St.01-C02-17,TONGA_2019,1,18,Dinoflagellates,Gymnodiniales (small),Sphere,0.4,,0,0,0,0,30.8,0,15290.8119466667
+St.01-C02-17,TONGA_2019,1,18,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.4,π/12*d^2*h,19.8,0,0,19.8,11,0,626.901
+St.01-C02-17,TONGA_2019,1,18,Diatoms,Unidentified centric diatom (short cylinder),Cylinder,0.4,π/4*d^2*h,30.8,0,0,30.8,13.2,0,4214.9213568
+St.01-C02-17,TONGA_2019,1,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.4,π/12*d^2*h*0.9,0,0,0,35.2,11,0,1114.49066666667
+St.01-C02-17,TONGA_2019,1,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2.4,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.01-C02-17,TONGA_2019,1,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.4,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.01-C02-17,TONGA_2019,1,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2.4,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Chaetoceros spp.,Cylinder,0.5,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.02-C05-N08,TONGA_2019,2,7,Ciliates,Ciliate (small cone),Cone,1,π/12*d^2*h,0,0,0,39.6,22,0,5015.208
+St.02-C05-N08,TONGA_2019,2,7,Ciliates,Ciliate (small spheric),Prolate spheroid,0,π/6*d^2*l,30.8,0,0,0,19.8,0,6319.16208
+St.02-C05-N08,TONGA_2019,2,7,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.02-C05-N08,TONGA_2019,2,7,,Fecal pellets,Prolate spheroid,3.5,π/6*d^2*l,66,0,0,0,26.4,0,24072.9984
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,"Gymnodiniales (2 cones, large)",2 cones,0.5,π/12*d^2*h,0,0,0,57.2,37.4,0,20935.7071733333
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,"Gymnodiniales (2 cones, large)",2 cones,0.5,π/12*d^2*h,0,0,0,22,66,0,25076.04
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Gymnodiniales (large),Flattended ellipsoid,0.5,π/6*l*d1*d2,46.2,0,0,0,28.6,30.954,21415.312927008
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,2.5,π/6*l*d1*d2,22,0,0,0,13.2,14.74,2241.2677056
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Kareniaceae,Flattended ellipsoid,0.5,π/6*l*d1*d2,24.2,0,0,0,19.8,14.85,3725.6894136
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Naviculoid (small),Parallelepiped - 40 percent,1,I*h*w*0.6,33,0,6.6,6.6,0,0,862.488
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,167.2,0,4.4,4.4,0,0,1618.496
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,162.8,0,4.4,4.4,0,0,1575.904
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,242,0,4.4,4.4,0,0,2342.56
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,149.6,0,4.4,4.4,0,0,1448.128
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,158.4,0,4.4,4.4,0,0,1533.312
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,202.4,0,4.4,4.4,0,0,1959.232
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,169.4,0,4.4,4.4,0,0,1639.792
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (large),Half parallelepiped,4,l*w*h*0.5,140.8,0,4.4,4.4,0,0,1362.944
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (medium),Half parallelepiped,1.5,l*w*h*0.5,96.8,0,4.4,4.4,0,0,937.024
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (medium),Half parallelepiped,1.5,l*w*h*0.5,61.6,0,4.4,4.4,0,0,596.288
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (medium),Half parallelepiped,1.5,l*w*h*0.5,66,0,4.4,4.4,0,0,638.88
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (small),Half parallelepiped,2.5,l*w*h*0.5,35.2,0,3.3,3.3,0,0,191.664
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (small),Half parallelepiped,2.5,l*w*h*0.5,39.6,0,1.1,1.1,0,0,23.958
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid (small),Half parallelepiped,2.5,l*w*h*0.5,39.6,0,1.1,1.1,0,0,23.958
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1,l*w*h*0.5,52.8,0,4.4,4.4,0,0,511.104
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1,l*w*h*0.5,30.8,0,4.4,4.4,0,0,298.144
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.5,π/12*d^2*h,0,0,0,28.6,6.6,0,325.98852
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.5,π/12*d^2*h,22,0,0,22,8.8,0,445.796266666667
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.5,π/12*d^2*h,0,0,0,24.2,8.8,0,490.375893333334
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.5,π/12*d^2*h,0,0,0,19.8,8.8,0,401.21664
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0.5,π/6*d^3*0.8,0,0,0,0,35.2,0,18259.8150826667
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0.5,π/6*d^3*0.8,0,0,0,0,19.8,0,3249.854784
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Planktoniella spp.,Cylinder,1.5,π/4*d^2*h,0,0,0,9.9,19.8,92.4,3048.2913384
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Planktoniella spp.,Cylinder,1.5,π/4*d^2*h,0,0,0,13.2,22,0,5017.76352
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,2,l*w*h*0.5,57.2,0,1.1,1.1,0,0,34.606
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,2,l*w*h*0.5,77,0,2.2,2.2,0,0,186.34
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,2,l*w*h*0.5,57.2,0,2.2,2.2,0,0,138.424
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,2,l*w*h*0.5,77,0,2.2,2.2,0,0,186.34
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4,l*w*h*0.5,79.2,0,2.2,2.2,0,0,191.664
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4,l*w*h*0.5,70.4,0,4.4,4.4,0,0,681.472
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4,l*w*h*0.5,70.4,0,4.4,4.4,0,0,681.472
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4,l*w*h*0.5,79.2,0,2.2,2.2,0,0,191.664
+St.02-C05-N08,TONGA_2019,2,7,Radiolarians,Radiolarian (small),Sphere,1,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Rhizosolenia spp.,Cylinder,3,π/4*d^2*h,255.2,0,0,255.2,6.6,0,8730.9085248
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Rhizosolenia spp.,Cylinder,3,π/4*d^2*h,321.2,0,0,321.2,4.4,0,4883.9564928
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Rhizosolenia spp.,Cylinder,3,π/4*d^2*h,726,0,0,726,11,0,68994.2484
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Rhizosolenia spp.,Cylinder,3,π/4*d^2*h,396,0,0,396,8.8,0,24085.264896
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Scrippsiella spp.,sphere - 20 percent,0,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,1.5,l*w*h*0.8,57.2,0,2.2,2.2,0,0,276.848
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,1.5,l*w*h*0.8,110,0,4.4,4.4,0,0,2129.6
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,1.5,l*w*h*0.8,242,0,4.4,4.4,0,0,4685.12
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Thalassiosira spp.,Cylinder,1,π/4*d^2*h,0,0,0,11,22,0,4181.4696
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Thalassiosira spp.,Cylinder,1,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.02-C05-N08,TONGA_2019,2,7,Ciliates,Tintinid,Prolate spheroid,0.5,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,1,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,1,π/6*d^2*l,35.2,0,0,0,22,0,8915.92533333333
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2,π/6*d^2*l,48.4,0,0,0,35.2,0,31384.0571733333
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.02-C05-N08,TONGA_2019,2,7,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,0.5,l*w*h,52.8,0,4.4,4.4,0,0,1022.208
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,1,π/6*l*d1*d2,57.2,0,0,0,24.2,38.324,27776.777764736
+St.02-C05-N08,TONGA_2019,2,7,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,1,π/6*l*d1*d2,70.4,0,0,0,26.4,47.168,45901.162610688
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Bacteriastrum spp.,Cylinder,0.495,π/4*d^2*h,22,0,0,22,8.8,0,1338.070272
+St.02-C05-N10,TONGA_2019,2,9,Ciliates,Ciliate (small spheric),Sphere,0.495,π/6*d^3,0,0,0,0,33,0,18807.03
+St.02-C05-N10,TONGA_2019,2,9,,Fecal pellets,Prolate spheroid,0.495,π/6*d^2*l,39.6,0,0,0,30.8,0,19659.61536
+St.02-C05-N10,TONGA_2019,2,9,,Gonyaulacales,(Cone + half sphere) - 25 percent,0.495,π/12*d^2*(h+d/2)*0.75,0,0,0,35.2,35.2,0,12845.4746112
+St.02-C05-N10,TONGA_2019,2,9,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.495,π/12*d^2*h,0,0,0,22,11,0,696.556666666667
+St.02-C05-N10,TONGA_2019,2,9,Dinoflagellates,Gymnodiniales (large),Flattended ellipsoid,0.495,π/6*l*d1*d2,48.4,0,0,0,33,32.428,27119.33923776
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1.98,l*w*h*0.5,17.6,0,4.4,4.4,0,0,170.368
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1.98,l*w*h*0.5,22,0,4.4,4.4,0,0,212.96
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1.98,l*w*h*0.5,22,0,4.4,4.4,0,0,212.96
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1.98,l*w*h*0.5,17.6,0,4.4,4.4,0,0,170.368
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,2.475,l*w*h*0.5,48.4,0,1.1,1.1,0,0,29.282
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,3.465,l*w*h*0.5,39.6,0,3.3,3.3,0,0,215.622
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,1.485,l*w*h*0.8,61.6,0,3.3,3.3,0,0,670.824
+St.02-C05-N10,TONGA_2019,2,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,1.98,π/6*d^2*l,24.2,0,0,0,13.2,0,2206.69152
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4.455,l*w*h,26.4,0,4.4,4.4,0,0,511.104
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4.455,l*w*h,26.4,0,2.2,2.2,0,0,127.776
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4.455,l*w*h,26.4,0,4.4,4.4,0,0,511.104
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4.455,l*w*h,26.4,0,2.2,2.2,0,0,127.776
+St.02-C05-N10,TONGA_2019,2,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4.455,l*w*h,24.2,0,2.2,2.2,0,0,117.128
+St.02-C05-N17,TONGA_2019,2,18,Ciliates,Ciliate (small cone),Cone,1.02,π/12*d^2*h,0,0,0,30.8,17.6,0,2496.45909333333
+St.02-C05-N17,TONGA_2019,2,18,Ciliates,Ciliate (small spheric),Sphere,2.55,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.02-C05-N17,TONGA_2019,2,18,Ciliates,Ciliate (small spheric),Sphere,2.55,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.02-C05-N17,TONGA_2019,2,18,,Gonyaulax spp.,(Cone + half sphere) - 25 percent,1.02,π/12*d^2*(h+d/2)*0.75,0,0,0,61.6,57.2,0,57946.8057168
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,10.71,π/12*d^2*h,0,0,0,26.4,17.6,0,2139.82208
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Mastoglia spp.,Oval cylinder,5.1,π/4*d1*d2*h,0,0,0,5.5,39.6,5.5,940.83066
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Mastoglia spp.,Oval cylinder,5.1,π/4*d1*d2*h,0,0,0,4.4,37.4,4.4,568.6798656
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Mastoglia spp.,Oval cylinder,5.1,π/4*d1*d2*h,0,0,0,3.3,34.1,3.3,291.6575046
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Mastoglia spp.,Oval cylinder,5.1,π/4*d1*d2*h,0,0,0,13.2,66,13.2,9031.974336
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Mastoglia spp.,Oval cylinder,5.1,π/4*d1*d2*h,0,0,0,11,85.8,11,8153.86572
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,0.51,l*w*h*0.5,26.4,0,4.4,4.4,0,0,255.552
+St.02-C05-N17,TONGA_2019,2,18,Diatoms,Stigmaphora (Mastoglia) rostrata,Oval cylinder,1.53,π/4*d1*d2*h,118.8,0,8.8,8.8,0,0,5519.9232
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,6.12,π/12*d^2*h*0.9,0,0,0,17.6,13.2,0,802.43328
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,6.12,π/12*d^2*h*0.9,0,0,0,22,8.8,0,445.796266666667
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,6.12,π/12*d^2*h*0.9,0,0,0,22,13.2,0,1003.0416
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,21.93,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,21.93,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,21.93,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,21.93,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.02-C05-N17,TONGA_2019,2,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,21.93,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.02-C05-N17,TONGA_2019,2,18,Unidentified cell,Unidentified Heterotrophic or mixotrophic cell,Sphere,2.04,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Chaetoceros spp.,Cylinder,0.97,π/4*d^2*h,0,0,0,57.2,13.2,0,7827.7110912
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Chaetoceros spp.,Cylinder,0.97,π/4*d^2*h,0,0,0,57.2,13.2,0,7827.7110912
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (large cone),Cone,0.97,π/12*d^2*h,0,0,0,57.2,17.6,0,4636.28117333334
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (large cone),Cone,0.97,π/12*d^2*h,0,0,0,46.2,22,0,5851.076
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small cone),Cone,7.76,π/12*d^2*h,0,0,0,30.8,17.6,0,2496.45909333333
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small cone),Cone,7.76,π/12*d^2*h,0,0,0,30.8,17.6,0,2496.45909333333
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small spheric),Sphere,4.365,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small spheric),Sphere,4.365,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small spheric),Sphere,4.365,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small spheric),Sphere,4.365,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small spheric),Sphere,4.365,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Ciliate (small spheric),Sphere,4.365,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,,Fecal pellets,Prolate spheroid,1.455,π/6*d^2*l,66,0,0,0,26.4,0,24072.9984
+St.03-C06-08,TONGA_2019,3,7,,Fecal pellets,Prolate spheroid,1.455,π/6*d^2*l,74.8,0,0,0,22,0,18946.3413333333
+St.03-C06-08,TONGA_2019,3,7,,Fecal pellets,Prolate spheroid,1.455,π/6*d^2*l,79.2,0,0,0,19.8,0,16249.27392
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,1.455,π/4*d^2*h,39.6,0,0,39.6,19.8,0,12193.1653536
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,1.455,π/4*d^2*h,39.6,0,0,39.6,19.8,0,12193.1653536
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Gyrodinium spp. (large),2 cones,0,π/12*d^2*h,0,0,0,52.8,22,0,6686.944
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.455,π/12*d^2*h,0,0,0,26.4,13.2,0,1203.64992
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.455,π/12*d^2*h,0,0,0,26.4,8.8,0,534.95552
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Proboscia spp.,Cylinder,0,π/4*d^2*h,0,0,0,303.6,6.6,0,10386.7704864
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Prorocentrum gracile,Flattended ellipsoid,0.485,π/6*l*d1*d2,22,0,0,0,11,5.5,696.9116
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Prorocentrum spp.,Flattended ellipsoid,0.97,π/6*l*d1*d2,26.4,0,0,0,22,11,3345.17568
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,2.425,l*w*h*0.8,96.8,0,1.1,1.1,0,0,117.128
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,2.425,l*w*h*0.8,66,0,1.1,1.1,0,0,79.86
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,2.425,l*w*h*0.8,110,0,1.1,1.1,0,0,133.1
+St.03-C06-08,TONGA_2019,3,7,Ciliates,Tintinid,Prolate spheroid,1.94,π/6*d^2*l,79.2,0,0,0,17.6,0,12838.93248
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,13.095,π/6*d^2*l,39.6,0,0,0,17.6,0,6419.46624
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,13.095,π/6*d^2*l,39.6,0,0,0,19.8,0,8124.63696
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,8.8,30.8,0,2184.40170666667
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,30.8,8.8,0,624.114773333334
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,13.2,19.8,0,1354.10616
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,11,35.2,0,3566.37013333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,6.6,26.4,0,1203.64992
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,39.6,13.2,0,1805.47488
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,26.4,26.4,0,4814.59968
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,26.4,17.6,0,2139.82208
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,19.8,8.8,0,401.21664
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,32.01,π/12*d^2*h*0.9,0,0,0,22,13.2,0,1003.0416
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,19.8,0,0,0,8.8,0,802.43328
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,8.8,0,891.592533333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,30.8,0,0,0,11,0,1950.35866666667
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,11,0,1393.11333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,30.8,0,0,0,17.6,0,4992.91818666667
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,32.98,π/6*d^2*l,19.8,0,0,0,8.8,0,802.43328
+St.03-C06-08,TONGA_2019,3,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,32.98,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.485,l*w*h,255.2,0,2.2,2.2,0,0,1235.168
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,6.79,l*w*h,22,0,2.2,2.2,0,0,106.48
+St.03-C06-08,TONGA_2019,3,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,6.79,l*w*h,22,0,2.2,2.2,0,0,106.48
+St.03-C06-10,TONGA_2019,3,9,Ciliates,Ciliate (small cone),Cone,1,π/12*d^2*h,0,0,0,26.4,17.6,0,2139.82208
+St.03-C06-10,TONGA_2019,3,9,Ciliates,Ciliate (small cone),Cone,1,π/12*d^2*h,0,0,0,39.6,11,0,1253.802
+St.03-C06-10,TONGA_2019,3,9,Ciliates,Ciliate (small spheric),Sphere,1.5,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-10,TONGA_2019,3,9,Ciliates,Ciliate (small spheric),Sphere,1.5,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-10,TONGA_2019,3,9,Diatoms,Proboscia spp.,Cylinder,0.5,π/4*d^2*h,264,0,0,264,8.8,0,16056.843264
+St.03-C06-10,TONGA_2019,3,9,Unidentified cell,Unidentified Autotrophic cell,Prolate spheroid,0.5,π/6*d^2*l,26.4,0,0,0,19.8,0,5416.42464
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.5,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.5,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.5,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.5,π/6*d^2*l,22,0,0,0,8.8,0,891.592533333333
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.5,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.5,π/6*d^2*l,35.2,0,0,0,13.2,0,3209.73312
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.5,π/6*d^2*l,19.8,0,0,0,17.6,0,3209.73312
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.5,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.5,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.03-C06-10,TONGA_2019,3,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.5,π/6*d^2*l,22,0,0,0,6.6,0,501.5208
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,26.4,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,0,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,8.8,0,0,8.8,8.8,0,535.2281088
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Bacteriastrum spp.,Cylinder,4.8,π/4*d^2*h,0,0,0,26.4,8.8,0,1605.6843264
+St.03-C06-17,TONGA_2019,3,18,,Ceratium tripos + allied species,Girdle diameter,0.4,0.32359*d^2.9953,0,0,0,0,43.12,0,25488.7394806518
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Chaetoceros spp.,Cylinder,1.6,π/4*d^2*h,0,0,0,30.8,6.6,0,1053.7303392
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Chaetoceros spp.,Cylinder,1.6,π/4*d^2*h,0,0,0,30.8,6.6,0,1053.7303392
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Ciliate (small cone),Cone,3.2,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Ciliate (small cone),Cone,3.2,π/12*d^2*h,0,0,0,30.8,13.2,0,1404.25824
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Ciliate (small cone),Cone,3.2,π/12*d^2*h,0,0,0,22,15.4,0,1365.25106666667
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Ciliate (small spheric),Sphere,1.6,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Ciliate (small spheric),Sphere,1.6,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Ciliate (small spheric),Sphere,1.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,0.8,π/4*d^2*h,0,0,0,110,17.6,0,26761.40544
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.4,π/12*d^2*h,0,0,0,19.8,8.8,0,401.21664
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,1.2,π/6*d^3*0.8,0,0,0,0,35.2,0,18259.8150826667
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Rhizosolenia delicatula,Cylinder,0.4,π/4*d^2*h,712.8,0,0,712.8,17.6,0,173413.9072512
+St.03-C06-17,TONGA_2019,3,18,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,0.4,l*w*h*0.8,396,0,4.4,4.4,0,0,7666.56
+St.03-C06-17,TONGA_2019,3,18,Ciliates,Tintinid,Prolate spheroid,0.4,π/6*d^2*l,79.2,0,0,0,24.2,0,24273.60672
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,1.2,π/12*d^2*h*0.9,0,0,0,19.8,6.6,0,225.68436
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,1.2,π/12*d^2*h*0.9,0,0,0,30.8,8.8,0,624.114773333334
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.4,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.4,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.4,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.4,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.4,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.4,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.03-C06-17,TONGA_2019,3,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.4,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,22,8.8,0,1338.070272
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,35.2,4.4,0,535.2281088
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,22,8.8,0,1338.070272
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,39.6,4.4,0,602.1316224
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,35.2,4.4,0,535.2281088
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,39.6,8.8,0,2408.5264896
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,39.6,8.8,0,2408.5264896
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,19.8,6.6,0,677.3980752
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,19.8,0,0,19.8,17.6,0,4817.0529792
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,4.4,0,468.3245952
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,4.4,0,468.3245952
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,4.4,0,468.3245952
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,17.6,6.6,0,602.1316224
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,19.8,0,0,19.8,17.6,0,4817.0529792
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,19.8,6.6,0,677.3980752
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,19.8,0,0,19.8,8.8,0,1204.2632448
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,4.4,0,468.3245952
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,39.6,2.2,0,150.5329056
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,39.6,2.2,0,150.5329056
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,39.6,4.4,0,602.1316224
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,8.8,0,1873.2983808
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,19.8,0,0,19.8,8.8,0,1204.2632448
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,19.8,0,0,19.8,8.8,0,1204.2632448
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,8.8,0,1873.2983808
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,19.8,0,0,19.8,8.8,0,1204.2632448
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,17.6,6.6,0,602.1316224
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,4.4,0,468.3245952
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Chaetoceros spp.,Cylinder,26.8,π/4*d^2*h,0,0,0,30.8,4.4,0,468.3245952
+St.04-C08-10,TONGA_2019,4,9,Ciliates,Ciliate (small spheric),Sphere,7.2,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.04-C08-10,TONGA_2019,4,9,Ciliates,Ciliate (small spheric),Sphere,7.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-10,TONGA_2019,4,9,Ciliates,Ciliate (small spheric),Sphere,7.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.04-C08-10,TONGA_2019,4,9,Ciliates,Ciliate (small spheric),Sphere,7.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,1.6,π/4*d^2*h,0,0,0,70.4,17.6,0,17127.2994816
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,1.6,π/4*d^2*h,0,0,0,70.4,19.8,0,21676.7384064
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,5.6,π/12*d^2*h,0,0,0,30.8,15.4,0,1911.35149333333
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,3.2,π/6*l*d1*d2,22,0,0,0,17.6,14.74,2988.3569408
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Leptocylindrus spp.,Cylinder,3.6,π/4*d^2*h,61.6,0,0,61.6,8.8,0,3746.5967616
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Nitzschioid (small),Half parallelepiped,0.4,l*w*h*0.5,30.8,0,4.4,4.4,0,0,298.144
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.2,π/12*d^2*h,0,0,0,30.8,8.8,0,624.114773333334
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0,π/6*d^3*0.8,0,0,0,0,24.2,0,5933.54830933334
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Peridiniales (small),sphere - 20 percent,0,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Peridiniales (small),Cone + half sphere,0,π/12*d^2*(h+d/2),0,0,0,26.4,22,0,4738.99888
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Proboscia spp.,Cylinder,6,π/4*d^2*h,488.4,0,0,488.4,19.8,0,150382.3726944
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Proboscia spp.,Cylinder,6,π/4*d^2*h,264,0,0,264,4.4,0,4014.210816
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Proboscia spp.,Cylinder,6,π/4*d^2*h,422.4,0,0,422.4,6.6,0,14451.1589376
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Proboscia spp.,Cylinder,6,π/4*d^2*h,422.4,0,0,422.4,4.4,0,6422.7373056
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Rhizosolenia spp.,Cylinder,2,π/4*d^2*h,220,0,0,220,4.4,0,3345.17568
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,3.6,π/6*d^2*l,30.8,0,0,0,11,0,1950.35866666667
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.8,π/12*d^2*h*0.9,0,0,0,26.4,17.6,0,2139.82208
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,9.6,π/6*d^2*l,35.2,0,0,0,26.4,0,12838.93248
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,9.6,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,9.6,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,9.6,π/6*d^2*l,26.4,0,0,0,15.4,0,3276.60256
+St.04-C08-10,TONGA_2019,4,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,9.6,π/6*d^2*l,30.8,0,0,0,24.2,0,9439.73594666667
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,2.8,l*w*h,528,0,3.3,3.3,0,0,5749.92
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,2.8,l*w*h,180.4,0,4.4,4.4,0,0,3492.544
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,2.8,l*w*h,435.6,0,4.4,4.4,0,0,8433.216
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,2.8,l*w*h,594,0,4.4,4.4,0,0,11499.84
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,2.8,l*w*h,558.8,0,4.4,4.4,0,0,10818.368
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,0.8,l*w*h,123.2,0,2.2,2.2,0,0,596.288
+St.04-C08-10,TONGA_2019,4,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,0.4,l*w*h,19.8,0,2.2,2.2,0,0,95.832
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,3.6,π/6*l*d1*d2,26.4,0,0,0,17.6,17.688,4303.233994752
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,3.6,π/6*l*d1*d2,37.4,0,0,0,17.6,25.058,8636.351558912
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.8,π/12*d^2*h,0,0,0,19.8,6.6,0,225.68436
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,4.8,π/6*d^3*0.8,0,0,0,0,19.8,0,3249.854784
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,4.8,π/6*d^3*0.8,0,0,0,0,19.8,0,3249.854784
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,4.8,π/6*d^3*0.8,0,0,0,0,39.6,0,25998.838272
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,4.8,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,4.8,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.04-C08-17,TONGA_2019,4,18,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,1.6,l*w*h*0.5,74.8,0,1.1,1.1,0,0,45.254
+St.04-C08-17,TONGA_2019,4,18,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,0.4,l*w*h*0.5,66,0,2.2,2.2,0,0,159.72
+St.04-C08-17,TONGA_2019,4,18,Unidentified cell,Unidentified Autotrophic cell,2 cones,7.6,π/12*d^2*h,0,0,0,35.2,6.6,0,401.21664
+St.04-C08-17,TONGA_2019,4,18,Unidentified cell,Unidentified Autotrophic cell,2 cones,7.6,π/12*d^2*h,0,0,0,26.4,4.4,0,133.73888
+St.04-C08-17,TONGA_2019,4,18,Unidentified cell,Unidentified Autotrophic cell,2 cones,7.6,π/12*d^2*h,0,0,0,30.8,6.6,0,351.06456
+St.04-C08-17,TONGA_2019,4,18,Unidentified cell,Unidentified Autotrophic cell,2 cones,7.6,π/12*d^2*h,0,0,0,22,6.6,0,250.7604
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,2.8,π/12*d^2*(h+d/2),0,0,0,22,6.6,0,288.5214024
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,2.8,π/12*d^2*(h+d/2),0,0,0,22,6.6,0,288.5214024
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,2.8,π/12*d^2*(h+d/2),0,0,0,22,8.8,0,535.2281088
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,2.8,π/12*d^2*(h+d/2),0,0,0,30.8,17.6,0,3211.3686528
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,2.8,π/12*d^2*(h+d/2),0,0,0,48.4,8.8,0,1070.4562176
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.04-C08-17,TONGA_2019,4,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,12.1,24.2,0,5565.5360376
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,15.4,30.8,0,11473.9525824
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,15.4,30.8,0,11473.9525824
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Asteromphalus spp. + Asterolampra spp.,Cylinder,2,π/4*d^2*h,0,0,0,12.1,24.2,0,5565.5360376
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (large cone),Cone,0.2,π/12*d^2*h,0,0,0,74.8,61.6,0,74269.6580266667
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (large spheric),Sphere,0.2,π/6*d^3,0,0,0,0,52.8,0,77033.59488
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small cone),Cone,0.8,π/12*d^2*h,0,0,0,39.6,30.8,0,9829.80768
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small cone),Cone,0.8,π/12*d^2*h,0,0,0,35.2,30.8,0,8737.60682666667
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small cone),Cone,0.8,π/12*d^2*h,0,0,0,44,35.2,0,14265.4805333333
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small cone),Cone,0.8,π/12*d^2*h,0,0,0,44,35.2,0,14265.4805333333
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Prolate spheroid,3,π/6*d^2*l,39.6,0,0,0,26.4,0,14443.79904
+St.05-C10-N14,TONGA_2019,5,14,Ciliates,Ciliate (small spheric),Sphere,3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Cochlodinium spp.,Flattended ellipsoid,0.8,π/6*l*d1*d2,52.8,0,0,0,44,29.48,35860.2832896
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,0.2,π/4*d^2*h,79.2,0,0,79.2,17.6,0,19268.2119168
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Gyrodinium spp. (large),Flattended ellipsoid,1.4,π/6*l*d1*d2,72.6,0,0,0,22,48.642,40679.00885664
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Gyrodinium spp. (large),Flattended ellipsoid,1.4,π/6*l*d1*d2,83.6,0,0,0,22,56.012,53939.84278144
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Gyrodinium spp. (large),2 cones,1.4,π/12*d^2*h,0,0,0,83.6,26.4,0,15246.23232
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Gyrodinium spp. (large),2 cones,1.4,π/12*d^2*h,0,0,0,52.8,19.8,0,5416.42464
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Gyrodinium spp. (large),2 cones,1.4,π/12*d^2*h,0,0,0,48.4,17.6,0,3923.00714666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Karlodinium spp.,Flattended ellipsoid,0.2,π/6*l*d1*d2,22,0,0,0,17.6,14.74,2988.3569408
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,79.2,0,0,79.2,13.2,0,10838.3692032
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,52.8,0,0,52.8,13.2,0,7225.5794688
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,52.8,0,0,52.8,8.8,0,3211.3686528
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,61.6,0,0,61.6,13.2,0,8429.8427136
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,66,0,0,66,8.8,0,4014.210816
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,70.4,0,0,70.4,8.8,0,4281.8248704
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,61.6,0,0,61.6,13.2,0,8429.8427136
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Leptocylindrus spp.,Cylinder,2,π/4*d^2*h,44,0,0,44,8.8,0,2676.140544
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Microceratium orstomii,Prolate spheroid,0.4,π/6*d^2*l,52.8,0,0,0,26.4,0,19258.39872
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Microceratium orstomii,Prolate spheroid,0.4,π/6*d^2*l,44,0,0,0,13.2,0,4012.1664
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Naviculoid (medium),Parallelepiped - 40 percent,0.2,I*h*w*0.6,57.2,0,11,11,0,0,4152.72
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Naviculoid (small),Parallelepiped - 40 percent,0.2,I*h*w*0.6,26.4,0,13.2,13.2,0,0,2759.9616
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.8,π/12*d^2*h,0,0,0,26.4,4.4,0,133.73888
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.8,π/12*d^2*h,0,0,0,30.8,4.4,0,156.028693333333
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,1.2,l*w*h*0.5,96.8,0,3.3,3.3,0,0,527.076
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Stigmaphora (Mastoglia) rostrata,Oval cylinder,0.4,π/4*d1*d2*h,123.2,0,15.4,15.4,0,0,17530.8672
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Thalassiosira spp.,Cylinder,0.6,π/4*d^2*h,0,0,0,17.6,35.2,0,17127.2994816
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Thalassiosira spp.,Cylinder,0.6,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,1.4,l*w*h*0.8,396,0,4.4,4.4,0,0,7666.56
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,1.4,l*w*h*0.8,272.8,0,4.4,4.4,0,0,5281.408
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,1.4,l*w*h*0.8,748,0,6.6,6.6,0,0,32582.88
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,1.4,l*w*h*0.8,396,0,6.6,6.6,0,0,17249.76
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,2.8,π/6*d^2*l,22,0,0,0,11,0,1393.11333333333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,2.8,π/6*d^2*l,44,0,0,0,17.6,0,7132.74026666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,2.8,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,48.4,0,59335.4830933334
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,52.8,0,0,0,44,0,53495.552
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,44,0,44579.6266666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,44,0,0,0,30.8,0,21844.0170666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,35.2,0,0,0,26.4,0,12838.93248
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,44,0,44579.6266666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,10.2,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,10.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,0.2,l*w*h,52.8,0,4.4,4.4,0,0,1022.208
+St.05-C10-N14,TONGA_2019,5,14,Diatoms,Unidentified pennal diatom (small),Parallelepiped,0.4,l*w*h,35.2,0,1.1,1.1,0,0,42.592
+St.05-C10-N14,TONGA_2019,5,14,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,1.2,π/6*l*d1*d2,35.2,0,0,0,17.6,23.584,7650.193768448
+St.05-C10-N17,TONGA_2019,5,18,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,0.1,1.2375*d^2.5989,0,0,0,0,19.8,0,2900.33638289795
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Chaetoceros spp.,Cylinder,0.6,π/4*d^2*h,52.8,0,0,52.8,11,0,5017.76352
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Chaetoceros spp.,Cylinder,0.6,π/4*d^2*h,52.8,0,0,52.8,11,0,5017.76352
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Chaetoceros spp.,Cylinder,0.6,π/4*d^2*h,52.8,0,0,52.8,11,0,5017.76352
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (large cone),Cone,0.3,π/12*d^2*h,0,0,0,57.2,26.4,0,10431.63264
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (large cone),Cone,0.3,π/12*d^2*h,0,0,0,66,22,0,8358.68
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (large spheric),Prolate spheroid,0.3,π/6*d^2*l,48.4,0,0,0,39.6,0,39720.44736
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small cone),Cone,0.6,π/12*d^2*h,0,0,0,44,26.4,0,8024.3328
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small cone),Cone,0.6,π/12*d^2*h,0,0,0,35.2,17.6,0,2853.09610666667
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small cone),Cone,0.6,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small cone),Cone,0.6,π/12*d^2*h,0,0,0,30.8,13.2,0,1404.25824
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Prolate spheroid,0.9,π/6*d^2*l,44,0,0,0,26.4,0,16048.6656
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Sphere,0.9,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Sphere,0.9,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Sphere,0.9,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Sphere,0.9,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Sphere,0.9,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Ciliate (small spheric),Sphere,0.9,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Cochlodinium spp.,Flattended ellipsoid,0.2,π/6*l*d1*d2,35.2,0,0,0,17.6,11.792,3825.096884224
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gymnodiniales (large),Flattended ellipsoid,0.1,π/6*l*d1*d2,48.4,0,0,0,30.8,32.428,25311.383288576
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.6,π/6*l*d1*d2,35.2,0,0,0,26.4,23.584,11475.290652672
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.6,π/6*l*d1*d2,22,0,0,0,13.2,14.74,2241.2677056
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gyrodinium spp. (large),2 cones,0.1,π/12*d^2*h,0,0,0,74.8,26.4,0,13641.36576
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gyrodinium spp. (small),2 cones,0.3,π/12*d^2*h,0,0,0,30.8,15.4,0,1911.35149333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gyrodinium spp. (small),2 cones,0.3,π/12*d^2*h,0,0,0,39.6,19.8,0,4062.31848
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Gyrodinium spp. (small),2 cones,0.3,π/12*d^2*h,0,0,0,17.6,8.8,0,356.637013333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Kareniaceae,Flattended ellipsoid,0.4,π/6*l*d1*d2,35.2,0,0,0,26.4,19.8,9634.1059584
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Kareniaceae,Flattended ellipsoid,0.4,π/6*l*d1*d2,22,0,0,0,13.2,9.9,1505.329056
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Karlodinium spp.,Flattended ellipsoid,0.3,π/6*l*d1*d2,22,0,0,0,17.6,14.74,2988.3569408
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Nitzschioid (small),Half parallelepiped,0.1,l*w*h*0.5,35.2,0,4.4,4.4,0,0,340.736
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Noctilucales,Prolate spheroid,0.1,π/6*d^2*l,88,0,0,0,74.8,0,257670.242133333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.1,π/12*d^2*h,17.6,0,0,17.6,6.6,0,200.60832
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Prorocentrum spp.,Flattended ellipsoid,0.1,π/6*l*d1*d2,30.8,0,0,0,17.6,8.8,2497.7311744
+St.05-C10-N17,TONGA_2019,5,18,Radiolarians,Radiolarian (large),Prolate spheroid,0.1,π/6*d^2*l,52.8,0,0,0,35.2,0,34237.15328
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Rhizosolenia spp.,Cylinder,0.2,π/4*d^2*h,176,0,0,176,4.4,0,2676.140544
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Rhizosolenia spp.,Cylinder,0.2,π/4*d^2*h,140.8,0,0,140.8,4.4,0,2140.9124352
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Scrippsiella spp.,Cone + half sphere,0.2,π/12*d^2*(h+d/2),0,0,0,22,17.6,0,2497.7311744
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Skeletonema spp.,Cylinder,0.1,π/4*d^2*h,176,0,0,176,6.6,0,6021.316224
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,0.1,l*w*h*0.8,220,0,4.4,4.4,0,0,4259.2
+St.05-C10-N17,TONGA_2019,5,18,Ciliates,Tintinid,Prolate spheroid,0.1,π/6*d^2*l,39.6,0,0,0,8.8,0,1604.86656
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,30.8,0,0,0,11,0,1950.35866666667
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,44,0,0,0,17.6,0,7132.74026666667
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,30.8,0,0,0,13.2,0,2808.51648
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,39.6,0,0,0,15.4,0,4914.90384
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,22,0,0,0,11,0,1393.11333333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,35.2,0,0,0,13.2,0,3209.73312
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.9,π/6*d^2*l,39.6,0,0,0,15.4,0,4914.90384
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.2,π/12*d^2*h*0.9,0,0,0,19.8,5.28,0,144.4379904
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,1.3,π/6*d^2*l,30.8,0,0,0,17.6,0,4992.91818666667
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,1.3,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,1.3,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,52.8,0,77033.59488
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,1.3,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.3,l*w*h,466.4,0,4.4,4.4,0,0,9029.504
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.3,l*w*h,924,0,2.2,2.2,0,0,4472.16
+St.05-C10-N17,TONGA_2019,5,18,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.3,l*w*h,228.8,0,5.5,5.5,0,0,6921.2
+St.05-C10-N17,TONGA_2019,5,18,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,0.1,π/6*l*d1*d2,52.8,0,0,0,17.6,35.376,17212.935979008
+St.05-C10-N17,TONGA_2019,5,18,Zooplankton,Zooplankton- larvae,Prolate spheroid,0.1,π/6*d^2*l,48.4,0,0,0,44,0,49037.5893333333
+St.05-C10-N19,TONGA_2019,5,20,Ciliates,Ciliate (large cone),Cone,1.2,π/12*d^2*h,0,0,0,48.4,30.8,0,12014.2093866667
+St.05-C10-N19,TONGA_2019,5,20,Ciliates,Ciliate (small cone),Cone,3.6,π/12*d^2*h,0,0,0,35.2,26.4,0,6419.46624
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,3.6,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,3.6,π/12*d^2*h,0,0,0,30.8,13.2,0,1404.25824
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Gymnodiniales (large),Flattended ellipsoid,2.4,π/6*l*d1*d2,61.6,0,0,0,44,41.272,58571.79603968
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,5.2,π/6*l*d1*d2,19.8,0,0,0,11,13.266,1512.85570128
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Gyrodinium spp. (large),2 cones,0.4,π/12*d^2*h,0,0,0,105.6,22,0,13373.888
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.4,π/12*d^2*h,22,0,0,22,17.6,0,1783.18506666667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.4,π/12*d^2*h,0,0,0,22,8.8,0,445.796266666667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Oxytoxum spp. (small),2 cones,2.4,π/12*d^2*h,0,0,0,30.8,13.2,0,1404.25824
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Prorocentrum spp.,Sphere,0.8,π/6*l*d1*d2,0,0,0,0,35.2,0,22824.7688533333
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,2.8,π/6*d^2*l,37.4,0,0,0,13.2,0,3410.34144
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,2.8,π/6*d^2*l,33,0,0,0,13.2,0,3009.1248
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Torodinium spp. (large),Prolate spheroid,0.4,π/6*d^2*l,48.4,0,0,0,22,0,12259.3973333333
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,5.2,π/12*d^2*h*0.9,0,0,0,26.4,11,0,835.868
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,60.4,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,60.4,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,24.2,0,7416.93538666667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,60.4,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,60.4,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.05-C10-N19,TONGA_2019,5,20,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,60.4,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.06-C20-08,TONGA_2019,6,9,Ciliates,Ciliate (large cone),Cone,1.6,π/12*d^2*h,0,0,0,52.8,17.6,0,4279.64416
+St.06-C20-08,TONGA_2019,6,9,Ciliates,Ciliate (small cone),Cone,4,π/12*d^2*h,0,0,0,30.8,19.8,0,3159.58104
+St.06-C20-08,TONGA_2019,6,9,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.06-C20-08,TONGA_2019,6,9,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,37.4,0,27377.4632266667
+St.06-C20-08,TONGA_2019,6,9,,Fecal pellets,Prolate spheroid,0.8,π/6*d^2*l,79.2,0,0,0,26.4,0,28887.59808
+St.06-C20-08,TONGA_2019,6,9,,Fecal pellets,Prolate spheroid,0.8,π/6*d^2*l,136.4,0,0,0,30.8,0,67716.4529066667
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.4,π/12*d^2*h,0,0,0,19.8,8.8,0,401.21664
+St.06-C20-08,TONGA_2019,6,9,Diatoms,Unidentified centric diatom (long cylinder),Cylinder,8,π/4*d^2*h,92.4,0,0,92.4,15.4,0,17210.9288736
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,2.8,π/12*d^2*h*0.9,0,0,0,22,11,0,696.556666666667
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,2.8,π/12*d^2*h*0.9,0,0,0,26.4,13.2,0,1203.64992
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,2.8,π/12*d^2*h*0.9,0,0,0,19.8,8.8,0,401.21664
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,2.8,π/12*d^2*h*0.9,0,0,0,17.6,8.8,0,356.637013333333
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,5.6,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,5.6,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,5.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,5.6,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,5.6,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.06-C20-08,TONGA_2019,6,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,5.6,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.06-C20-08,TONGA_2019,6,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,5.6,l*w*h,30.8,0,4.4,4.4,0,0,596.288
+St.06-C20-08,TONGA_2019,6,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,5.6,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.06-C20-08,TONGA_2019,6,9,Diatoms,Unidentified pennal diatom (small),Parallelepiped,5.6,l*w*h,17.6,0,4.4,4.4,0,0,340.736
+St.06-C20-10,TONGA_2019,6,11,Ciliates,Ciliate (small cone),Cone,1.2,π/12*d^2*h,0,0,0,39.6,17.6,0,3209.73312
+St.06-C20-10,TONGA_2019,6,11,Ciliates,Ciliate (small cone),Cone,1.2,π/12*d^2*h,0,0,0,39.6,26.4,0,7221.89952
+St.06-C20-10,TONGA_2019,6,11,Ciliates,Ciliate (small spheric),Sphere,1.6,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.06-C20-10,TONGA_2019,6,11,Ciliates,Ciliate (small spheric),Prolate spheroid,1.6,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.06-C20-10,TONGA_2019,6,11,Ciliates,Ciliate (small spheric),Sphere,1.6,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Dinophysiales,Flattended ellipsoid,0.4,π/6*l*d1*d2,22,0,0,0,17.6,7.92,1605.6843264
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Kareniaceae,Flattended ellipsoid,2.4,π/6*l*d1*d2,35.2,0,0,0,17.6,13.2,4281.8248704
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Kareniaceae,Flattended ellipsoid,2.4,π/6*l*d1*d2,30.8,0,0,0,15.4,11.55,2868.4881456
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.4,π/12*d^2*h*0.9,0,0,0,22,6.6,0,250.7604
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.8,π/6*d^3,0,0,0,0,24.2,0,7416.93538666667
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.8,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,26.4,0,0,0,11,0,1671.736
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.8,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.8,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.8,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.8,π/6*d^3,0,0,0,0,28.6,0,12242.6799733333
+St.06-C20-10,TONGA_2019,6,11,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.8,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.06-C20-10,TONGA_2019,6,11,Diatoms,Unidentified pennal diatom (small),Parallelepiped,0.8,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.07-C21-08,TONGA_2019,7,8,Ciliates,Ciliate (small cone),Cone,1.419,π/12*d^2*h,0,0,0,26.4,17.6,0,2139.82208
+St.07-C21-08,TONGA_2019,7,8,Ciliates,Ciliate (small cone),Cone,1.419,π/12*d^2*h,0,0,0,19.8,11,0,626.901
+St.07-C21-08,TONGA_2019,7,8,Ciliates,Ciliate (small cone),Cone,1.419,π/12*d^2*h,0,0,0,26.4,17.6,0,2139.82208
+St.07-C21-08,TONGA_2019,7,8,Ciliates,Ciliate (small spheric),Sphere,1.892,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.07-C21-08,TONGA_2019,7,8,Ciliates,Ciliate (small spheric),Sphere,1.892,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.07-C21-08,TONGA_2019,7,8,,Fecal pellets,Prolate spheroid,0.946,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.07-C21-08,TONGA_2019,7,8,,Fecal pellets,Prolate spheroid,0.946,π/6*d^2*l,48.4,0,0,0,17.6,0,7846.01429333334
+St.07-C21-08,TONGA_2019,7,8,Dinoflagellates,Oxytoxum spp. (small),2 cones,3.784,π/12*d^2*h,0,0,0,26.4,8.8,0,534.95552
+St.07-C21-08,TONGA_2019,7,8,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,0.473,l*w*h*0.8,44,0,2.2,2.2,0,0,212.96
+St.07-C21-08,TONGA_2019,7,8,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,3.311,π/6*d^2*l,41.8,0,0,0,26.4,0,15246.23232
+St.07-C21-08,TONGA_2019,7,8,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,3.311,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.07-C21-08,TONGA_2019,7,8,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,3.311,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.07-C21-08,TONGA_2019,7,8,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,3.311,π/6*d^2*l,30.8,0,0,0,15.4,0,3822.70298666667
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Akashiwo spp.,Flattended ellipsoid,0.4,π/6*l*d1*d2,44,0,,0,26.4,13.2,8028.421632
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Guinardia spp. / Ceratulina spp.,Cylinder,0.4,π/4*d^2*h,176,0,0,176,17.6,0,42818.248704
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,1.6,π/6*l*d1*d2,22,0,0,0,17.6,14.74,2988.3569408
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Leptocylindrus spp.,Cylinder,0.4,π/4*d^2*h,26.4,0,0,26.4,13.2,0,3612.7897344
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,8.8,66,8.8,4014.210816
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,4.4,28.6,4.4,434.8728384
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,5.5,31.9,5.5,757.891365
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,4.4,61.6,4.4,936.6491904
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,11,58.3,11,5540.44722
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,5.5,33,5.5,784.02555
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,5.5,35.2,5.5,836.29392
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,3.3,18.7,3.3,159.9412122
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,5.5,33,5.5,784.02555
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,13.2,70.4,13.2,9634.1059584
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,6.6,37.4,6.6,1279.5296976
+St.07-C21-17,TONGA_2019,7,18,Diatoms,Mastoglia spp.,Oval cylinder,16,π/4*d1*d2*h,0,0,0,5.5,35.2,5.5,836.29392
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,30.8,13.2,0,1404.25824
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,22,6.6,0,250.7604
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,22,8.8,0,445.796266666667
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,22,8.8,0,445.796266666667
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,22,8.8,0,445.796266666667
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,22,6.6,0,250.7604
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,30.8,15.4,0,1911.35149333333
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,4.4,π/12*d^2*h*0.9,0,0,0,26.4,8.8,0,534.95552
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,11.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,11.2,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,11.2,π/6*d^2*l,26.4,0,0,0,8.8,0,1069.91104
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,11.2,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,11.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,11.2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.07-C21-17,TONGA_2019,7,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,11.2,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,0.4,l*w*h*0.8,242,0,2.2,2.2,0,0,1171.28
+St.07-C21-N10,TONGA_2019,7,10,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.4,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Unidentified centric diatom (short cylinder),Cylinder,0.4,π/4*d^2*h,35.2,0,0,35.2,15.4,0,6556.5443328
+St.07-C21-N10,TONGA_2019,7,10,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.8,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.07-C21-N10,TONGA_2019,7,10,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.8,π/6*d^2*l,26.4,0,0,0,19.8,0,5416.42464
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Unidentified pennal diatom (small),Parallelepiped,3.2,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Unidentified pennal diatom (small),Parallelepiped,3.2,l*w*h,22,0,2.2,2.2,0,0,106.48
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Unidentified pennal diatom (small),Parallelepiped,3.2,l*w*h,19.8,0,2.2,2.2,0,0,95.832
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Unidentified pennal diatom (small),Parallelepiped,3.2,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.07-C21-N10,TONGA_2019,7,10,Diatoms,Unidentified pennal diatom (small),Parallelepiped,3.2,l*w*h,22,0,2.2,2.2,0,0,106.48
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Ciliate (small cone),Cone,5.28,π/12*d^2*h,0,0,0,26.4,22,0,3343.472
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Ciliate (small cone),Cone,5.28,π/12*d^2*h,0,0,0,26.4,26.4,0,4814.59968
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Ciliate (small cone),Cone,5.28,π/12*d^2*h,0,0,0,33,13.2,0,1504.5624
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Ciliate (small cone),Cone,5.28,π/12*d^2*h,0,0,0,26.4,26.4,0,4814.59968
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Ciliate (small spheric),Prolate spheroid,2.2,π/6*d^2*l,39.6,0,0,0,35.2,0,25677.86496
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Ciliate (small spheric),Sphere,2.2,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.08-C25-N04,TONGA_2019,8,5,Dinoflagellates,Gyrodinium spp. (small),2 cones,0.44,π/12*d^2*h,0,0,0,44,17.6,0,3566.37013333333
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,1.76,l*w*h*0.5,30.8,0,3.3,3.3,0,0,167.706
+St.08-C25-N04,TONGA_2019,8,5,Dinoflagellates,Peridiniales (small),Cone + half sphere,0,π/12*d^2*(h+d/2),0,0,0,22,17.6,0,2497.7311744
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,0,l*w*h*0.5,121,0,1.1,1.1,0,0,73.205
+St.08-C25-N04,TONGA_2019,8,5,Ciliates,Tintinid,Prolate spheroid,0.44,π/6*d^2*l,176,0,0,0,123.2,0,1398017.09226667
+St.08-C25-N04,TONGA_2019,8,5,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.88,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.08-C25-N04,TONGA_2019,8,5,Unidentified cell,Unidentified Autotrophic cell,Prolate spheroid,1.32,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,14.96,l*w*h,52.8,0,3.3,3.3,0,0,574.992
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,14.96,l*w*h,52.8,0,3.3,3.3,0,0,574.992
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,14.96,l*w*h,121,0,3.3,3.3,0,0,1317.69
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,14.96,l*w*h,52.8,0,3.3,3.3,0,0,574.992
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (medium),Parallelepiped,14.96,l*w*h,121,0,3.3,3.3,0,0,1317.69
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (small),Parallelepiped,20.24,l*w*h,26.4,0,3.3,3.3,0,0,287.496
+St.08-C25-N04,TONGA_2019,8,5,Diatoms,Unidentified pennal diatom (small),Parallelepiped,20.24,l*w*h,35.2,0,3.3,3.3,0,0,383.328
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Ceratium horridum + allied species,Girdle diameter,0.48,0.32437*d^3.0474,374,0,0,0,39.6,0,23980.4313313327
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Ceratium incisum,Girdle diameter,0.48,2.3038*d^2.532,299.2,0,0,0,22,0,5773.76364724834
+St.08-C25-N06,TONGA_2019,8,7,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,0.48,1.2375*d^2.5989,0,0,0,0,22,0,3813.88429008035
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (large cone),Cone,0.48,π/12*d^2*h,0,0,0,57.2,39.6,0,23471.17344
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Prolate spheroid,6.24,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Sphere,6.24,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Prolate spheroid,6.24,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Prolate spheroid,6.24,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Sphere,6.24,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Prolate spheroid,6.24,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Sphere,6.24,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Prolate spheroid,6.24,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Prolate spheroid,6.24,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.08-C25-N06,TONGA_2019,8,7,Ciliates,Ciliate (small spheric),Sphere,6.24,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,,Corythodinium spp. + allied species,2 cones,0.48,π/12*d^2*h,0,0,0,30.8,15.4,0,1911.35149333333
+St.08-C25-N06,TONGA_2019,8,7,,Eunotogramma spp.,Oval cylinder,1.44,π/4*d1*d2*h,0,0,0,8.8,22,8.8,1338.070272
+St.08-C25-N06,TONGA_2019,8,7,,Eunotogramma spp.,Oval cylinder,1.44,π/4*d1*d2*h,0,0,0,4.4,22,4.4,334.517568
+St.08-C25-N06,TONGA_2019,8,7,,Eunotogramma spp.,Oval cylinder,1.44,π/4*d1*d2*h,0,0,0,6.6,22,6.6,752.664528
+St.08-C25-N06,TONGA_2019,8,7,,Gonyaulax spp.,(Cone + half sphere) - 25 percent,0.48,π/12*d^2*(h+d/2)*0.75,0,0,0,57.2,48.4,0,37440.8787984
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.96,π/12*d^2*h,0,0,0,22,8.8,0,445.796266666667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.96,π/12*d^2*h,0,0,0,17.6,22,0,2228.98133333333
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.96,π/12*d^2*h,0,0,0,30.8,13.2,0,1404.25824
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Gymnodiniales (large),Flattended ellipsoid,0.48,π/6*l*d1*d2,52.8,0,0,0,44,35.376,43032.33994752
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Gymnodiniales (small),Prolate spheroid,2.4,,26.4,0,0,0,13.2,0,2407.29984
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Gymnodiniales (small),Prolate spheroid,2.4,,35.2,0,0,0,17.6,0,5706.19221333334
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Gymnodiniales (small),Sphere,2.4,,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Karlodinium spp.,Flattended ellipsoid,1.92,π/6*l*d1*d2,19.8,0,0,0,13.2,13.266,1815.426841536
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Leptocylindrus spp.,Cylinder,0.96,π/4*d^2*h,123.2,0,0,123.2,8.8,0,7493.1935232
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Leptocylindrus spp.,Cylinder,0.96,π/4*d^2*h,286,0,0,286,17.6,0,69579.654144
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Naviculoid (large),Parallelepiped - 40 percent,0.48,I*h*w*0.6,171.6,0,4.4,4.4,0,0,1993.3056
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Nitzschioid (large),Half parallelepiped,1.44,l*w*h*0.5,132,0,4.4,4.4,0,0,1277.76
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Nitzschioid (medium),Half parallelepiped,0.48,l*w*h*0.5,74.8,0,6.6,6.6,0,0,1629.144
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Nitzschioid (small),Half parallelepiped,0.48,l*w*h*0.5,35.2,0,3.3,3.3,0,0,191.664
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,17.6,6.6,0,200.60832
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,26.4,8.8,0,534.95552
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,26.4,8.8,0,534.95552
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,17.6,6.6,0,200.60832
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,19.8,6.6,0,225.68436
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,30.8,8.8,0,624.114773333334
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,19.8,6.6,0,225.68436
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,17.6,6.6,0,200.60832
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,30.8,8.8,0,624.114773333334
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,24.2,6.6,0,275.83644
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Oxytoxum spp. (small),2 cones,9.6,π/12*d^2*h,0,0,0,30.8,8.8,0,624.114773333334
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Peridiniales (small),sphere - 20 percent,2.4,π/6*d^3*0.8,0,0,0,0,19.8,0,3249.854784
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Peridiniales (small),Cone + half sphere,2.4,π/12*d^2*(h+d/2),0,0,0,19.8,17.6,0,2319.3218048
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Peridiniales (small),sphere - 20 percent,2.4,π/6*d^3*0.8,0,0,0,0,26.4,0,7703.359488
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Planktoniella spp.,Cylinder,0.48,π/4*d^2*h,0,0,0,17.6,35.2,96.8,17127.2994816
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Podolampas palmipes + Podolampas spinifera,Cone + half sphere,0.48,π/12*d^2*(h+d/2),92.4,0,0,92.4,13.2,0,4515.987168
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Pronoctiluca spp.,Flattended ellipsoid,0.48,π/6*l*d1*d2,26.4,0,0,0,11,8.8,1338.070272
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Protoceratium reticulatum,Prolate spheroid - 20 percent,0.48,π/6*d^2*l*0.8,26.4,0,0,0,24.2,0,6472.961792
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,0.48,l*w*h*0.5,92.4,0,2.2,2.2,0,0,223.608
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,39.6,0,3.3,3.3,0,0,215.622
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,92.4,0,4.4,4.4,0,0,894.432
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,39.6,0,3.3,3.3,0,0,215.622
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,88,0,4.4,4.4,0,0,851.84
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,79.2,0,4.4,4.4,0,0,766.656
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,88,0,4.4,4.4,0,0,851.84
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,39.6,0,3.3,3.3,0,0,215.622
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,39.6,0,3.3,3.3,0,0,215.622
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,4.32,l*w*h*0.5,39.6,0,3.3,3.3,0,0,215.622
+St.08-C25-N06,TONGA_2019,8,7,Radiolarians,Radiolarian (large),Sphere,0.48,π/6*d^3,0,0,0,0,79.2,0,259988.38272
+St.08-C25-N06,TONGA_2019,8,7,Radiolarians,Radiolarian (small),Prolate spheroid,5.28,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Rhizosolenia spp.,Cylinder,0.48,π/4*d^2*h,202.4,0,0,202.4,6.6,0,6924.5136576
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,0.96,l*w*h*0.8,74.8,0,4.4,4.4,0,0,1448.128
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,0.96,l*w*h*0.8,61.6,0,4.4,4.4,0,0,1192.576
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Thalassiosira spp.,Cylinder,3.84,π/4*d^2*h,0,0,0,9.9,19.8,0,3048.2913384
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Thalassiosira spp.,Cylinder,3.84,π/4*d^2*h,0,0,0,13.2,26.4,0,7225.5794688
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Thalassiosira spp.,Cylinder,3.84,π/4*d^2*h,0,0,0,8.8,17.6,0,2140.9124352
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Thalassiosira spp.,Cylinder,3.84,π/4*d^2*h,0,0,0,11,22,0,4181.4696
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.48,π/6*d^2*l,30.8,0,0,0,17.6,0,4992.91818666667
+St.08-C25-N06,TONGA_2019,8,7,Unidentified cell,Unidentified Autotrophic cell,Sphere,5.28,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.08-C25-N06,TONGA_2019,8,7,Unidentified cell,Unidentified Autotrophic cell,Prolate spheroid,5.28,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.08-C25-N06,TONGA_2019,8,7,Unidentified cell,Unidentified Autotrophic cell,Sphere,5.28,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.08-C25-N06,TONGA_2019,8,7,Unidentified cell,Unidentified Autotrophic cell,Sphere,5.28,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Unidentified cell,Unidentified Autotrophic cell,Sphere,5.28,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Unidentified cell,Unidentified Autotrophic cell,Prolate spheroid,5.28,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Unidentified centric diatom (long cylinder),Cylinder,0.48,π/4*d^2*h,140.8,0,0,140.8,17.6,0,34254.5989632
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.16,π/6*d^2*l,30.8,0,0,0,22,0,7801.43466666667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.16,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.16,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.16,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,8.16,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,8.16,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.96,l*w*h,154,0,2.2,2.2,0,0,745.36
+St.08-C25-N06,TONGA_2019,8,7,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.96,l*w*h,475.2,0,3.3,3.3,0,0,5174.928
+St.08-C25-N06,TONGA_2019,8,7,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,0.48,π/6*l*d1*d2,30.8,0,0,0,17.6,20.636,5857.179603968
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Prolate spheroid,10.34,π/6*d^2*l,39.6,0,0,0,13.2,0,3610.94976
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Sphere,10.34,π/6*d^3,0,0,0,0,44,0,44579.6266666667
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Prolate spheroid,10.34,π/6*d^2*l,132,0,0,0,88,0,534955.52
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Sphere,10.34,π/6*d^3,0,0,0,0,52.8,0,77033.59488
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Prolate spheroid,10.34,π/6*d^2*l,66,0,0,0,57.2,0,113009.3536
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Sphere,10.34,π/6*d^3,0,0,0,0,44,0,44579.6266666667
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Prolate spheroid,10.34,π/6*d^2*l,44,0,0,0,35.2,0,28530.9610666667
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Prolate spheroid,10.34,π/6*d^2*l,88,0,0,0,22,0,22289.8133333333
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Sphere,10.34,π/6*d^3,0,0,0,0,66,0,150456.24
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Prolate spheroid,10.34,π/6*d^2*l,70.4,0,0,0,30.8,0,34950.4273066667
+St.08-C25-N17,TONGA_2019,8,18,,Aggregates,Sphere,10.34,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.08-C25-N17,TONGA_2019,8,18,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,0.47,1.2375*d^2.5989,0,0,0,0,35.2,0,12937.6362265459
+St.08-C25-N17,TONGA_2019,8,18,,Ceratium tripos + allied species,Girdle diameter,0.47,0.32359*d^2.9953,0,0,0,0,35.2,0,13878.877160904
+St.08-C25-N17,TONGA_2019,8,18,Ciliates,Ciliate (large spheric),Sphere,0.47,π/6*d^3,0,0,0,0,61.6,0,122326.495573333
+St.08-C25-N17,TONGA_2019,8,18,Ciliates,Ciliate (small spheric),Sphere,1.41,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N17,TONGA_2019,8,18,Ciliates,Ciliate (small spheric),Sphere,1.41,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.08-C25-N17,TONGA_2019,8,18,Ciliates,Ciliate (small spheric),Sphere,1.41,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.94,π/6*l*d1*d2,26.4,0,0,0,15.4,17.688,3765.329745408
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.47,π/12*d^2*h,0,0,0,39.6,8.8,0,802.43328
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Peridiniales (small),sphere - 20 percent,1.41,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.08-C25-N17,TONGA_2019,8,18,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,0.47,l*w*h*0.8,110,0,5.5,5.5,0,0,3327.5
+St.08-C25-N17,TONGA_2019,8,18,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,0.47,l*w*h*0.8,193.6,0,4.4,4.4,0,0,3748.096
+St.08-C25-N17,TONGA_2019,8,18,Ciliates,Tintinid,Prolate spheroid,0.94,π/6*d^2*l,39.6,0,0,0,17.6,0,6419.46624
+St.08-C25-N17,TONGA_2019,8,18,Ciliates,Tintinid,Prolate spheroid,0.94,π/6*d^2*l,35.2,0,0,0,13.2,0,3209.73312
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Torodinium spp. (large),Prolate spheroid,0.47,π/6*d^2*l,46.2,0,0,0,17.6,0,7489.37728
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2.35,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.35,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2.35,π/6*d^2*l,35.2,0,0,0,15.4,0,4368.80341333334
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.35,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2.35,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.08-C25-N17,TONGA_2019,8,18,Diatoms,Unidentified pennal diatom (small),Parallelepiped,3.29,l*w*h,22,0,2.2,2.2,0,0,106.48
+St.08-C25-N17,TONGA_2019,8,18,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,0.47,π/6*l*d1*d2,48.4,0,0,0,19.8,32.428,16271.603542656
+St.10-C24-N05,TONGA_2019,10,5,,Fecal pellets,Prolate spheroid,1.5,π/6*d^2*l,57.2,0,0,0,26.4,0,20863.26528
+St.10-C24-N05,TONGA_2019,10,5,,Fecal pellets,Prolate spheroid,1.5,π/6*d^2*l,35.2,0,0,0,13.2,0,3209.73312
+St.10-C24-N05,TONGA_2019,10,5,,Fecal pellets,Prolate spheroid,1.5,π/6*d^2*l,44,0,0,0,15.4,0,5461.00426666667
+St.10-C24-N05,TONGA_2019,10,5,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,1,l*w*h*0.5,57.2,0,2.2,2.2,0,0,138.424
+St.10-C24-N05,TONGA_2019,10,5,Unidentified cell,Unidentified Autotrophic cell,Prolate spheroid,1,π/6*d^2*l,19.8,0,0,0,11,0,1253.802
+St.10-C24-N05,TONGA_2019,10,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,1,π/6*d^3,0,0,0,0,48.4,0,59335.4830933334
+St.10-C24-N05,TONGA_2019,10,5,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.10-C24-N05,TONGA_2019,10,5,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.10-C24-N05,TONGA_2019,10,5,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4,l*w*h,22,0,4.4,4.4,0,0,425.92
+St.10-C24-N05,TONGA_2019,10,5,Diatoms,Unidentified pennal diatom (small),Parallelepiped,4,l*w*h,19.8,0,4.4,4.4,0,0,383.328
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,52.8,0,0,0,26.4,0,19258.39872
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,66,0,0,0,35.2,0,42796.4416
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,44,0,0,0,30.8,0,21844.0170666667
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,220,0,0,0,35.2,0,142654.805333333
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,88,0,0,0,52.8,0,128389.3248
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,52.8,0,0,0,22,0,13373.888
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,110,0,0,0,66,0,250760.4
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,88,0,0,0,44,0,89159.2533333333
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,88,0,356637.013333333
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,88,0,0,0,30.8,0,43688.0341333333
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,66,0,0,0,44,0,66869.44
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,79.2,0,0,0,30.8,0,39319.23072
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,44,0,0,0,35.2,0,28530.9610666667
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,132,0,0,0,44,0,133738.88
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,39.6,0,0,0,17.6,0,6419.46624
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,70.4,0,0,0,44,0,71327.4026666667
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,79.2,0,259988.38272
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,30.8,0,0,0,22,0,7801.43466666667
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,88,0,0,0,44,0,89159.2533333333
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,176,0,0,0,66,0,401216.64
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Prolate spheroid,16,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.10-C24-N07,TONGA_2019,10,7,,Aggregates,Sphere,16,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Bacteriastrum spp.,Cylinder,1.2,π/4*d^2*h,37.4,0,0,37.4,6.6,0,1279.5296976
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Bacteriastrum spp.,Cylinder,1.2,π/4*d^2*h,37.4,0,0,37.4,6.6,0,1279.5296976
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Bacteriastrum spp.,Cylinder,1.2,π/4*d^2*h,37.4,0,0,37.4,6.6,0,1279.5296976
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,44,0,0,44,6.6,0,1505.329056
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,44,0,0,44,6.6,0,1505.329056
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,44,0,0,44,6.6,0,1505.329056
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,44,0,0,44,6.6,0,1505.329056
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,19.8,0,0,19.8,4.4,0,301.0658112
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,19.8,0,0,19.8,4.4,0,301.0658112
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,19.8,0,0,19.8,4.4,0,301.0658112
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,39.6,0,0,39.6,6.6,0,1354.7961504
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Chaetoceros spp.,Cylinder,8.8,π/4*d^2*h,19.8,0,0,19.8,4.4,0,301.0658112
+St.10-C24-N07,TONGA_2019,10,7,Ciliates,Ciliate (small spheric),Prolate spheroid,2,π/6*d^2*l,35.2,0,0,0,26.4,0,12838.93248
+St.10-C24-N07,TONGA_2019,10,7,Ciliates,Ciliate (small spheric),Sphere,2,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Dactyliosolen spp.,Cylinder,0.8,π/4*d^2*h,52.8,0,0,52.8,8.8,0,3211.3686528
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Dactyliosolen spp.,Cylinder,0.8,π/4*d^2*h,74.8,0,0,74.8,6.6,0,2559.0593952
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,0.8,l*w*h*0.5,26.4,0,3.3,3.3,0,0,143.748
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,0.8,l*w*h*0.8,145.2,0,2.2,2.2,0,0,702.768
+St.10-C24-N07,TONGA_2019,10,7,Unidentified cell,Unidentified Autotrophic cell,Sphere,0.4,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.10-C24-N07,TONGA_2019,10,7,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.4,π/12*d^2*h*0.9,0,0,0,26.4,4.4,0,133.73888
+St.10-C24-N07,TONGA_2019,10,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2,π/6*d^2*l,22,0,0,0,17.6,0,3566.37013333333
+St.10-C24-N07,TONGA_2019,10,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2,π/6*d^2*l,17.6,0,0,0,8.8,0,713.274026666667
+St.10-C24-N07,TONGA_2019,10,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,2,π/6*d^2*l,17.6,0,0,0,13.2,0,1604.86656
+St.10-C24-N07,TONGA_2019,10,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,2,l*w*h,17.6,0,2.2,2.2,0,0,85.184
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,2,l*w*h,22,0,2.2,2.2,0,0,106.48
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,2,l*w*h,30.8,0,4.4,4.4,0,0,596.288
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,2,l*w*h,44,0,4.4,4.4,0,0,851.84
+St.10-C24-N07,TONGA_2019,10,7,Diatoms,Unidentified pennal diatom (small),Parallelepiped,2,l*w*h,26.4,0,4.4,4.4,0,0,511.104
+St.11-C36-N08,TONGA_2019,11,9,Ciliates,Ciliate (small spheric),Sphere,1.9,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.11-C36-N08,TONGA_2019,11,9,,Fecal pellets,Prolate spheroid,0.95,π/6*d^2*l,79.2,0,0,0,22,0,20060.832
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,"Gymnodiniales (2 cones, large)",2 cones,1.425,π/12*d^2*h,0,0,0,61.6,17.6,0,4992.91818666667
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,0.95,π/12*d^2*h,0,0,0,22,6.6,0,250.7604
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.475,π/6*d^2*l,30.8,0,0,0,13.2,0,2808.51648
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.475,π/12*d^2*h*0.9,0,0,0,35.2,13.2,0,1604.86656
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,3.8,π/6*d^2*l,26.4,0,0,0,8.8,0,1069.91104
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,3.8,π/6*d^2*l,35.2,0,0,0,17.6,0,5706.19221333334
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,3.8,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,3.8,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.11-C36-N08,TONGA_2019,11,9,Dinoflagellates,Warnowiaceae,Flattended ellipsoid,1.425,π/6*l*d1*d2,26.4,0,0,0,13.2,17.688,3227.425496064
+St.11-C36-N10,TONGA_2019,11,11,Ciliates,Ciliate (small cone),Cone,0.92,π/12*d^2*h,0,0,0,17.6,13.2,0,802.43328
+St.11-C36-N10,TONGA_2019,11,11,Ciliates,Ciliate (small cone),Cone,0.92,π/12*d^2*h,0,0,0,22,13.2,0,1003.0416
+St.11-C36-N10,TONGA_2019,11,11,Dinoflagellates,Oxytoxum spp. (small),2 cones,0,π/12*d^2*h,22,0,0,22,6.6,0,250.7604
+St.11-C36-N10,TONGA_2019,11,11,Diatoms,Unidentified pennal diatom (small),Parallelepiped,0,l*w*h,44,0,4.4,4.4,0,0,851.84
+St.11-C36-N18,TONGA_2019,11,17,Ciliates,Ciliate (small cone),Cone,4.25,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.11-C36-N18,TONGA_2019,11,17,Ciliates,Ciliate (small spheric),Sphere,0.85,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.11-C36-N18,TONGA_2019,11,17,Ciliates,Ciliate (small spheric),Sphere,0.85,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.425,π/6*l*d1*d2,22,0,0,0,13.2,14.74,2241.2677056
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Kareniaceae,Flattended ellipsoid,1.7,π/6*l*d1*d2,19.8,0,0,0,15.4,11.55,1844.0280936
+St.11-C36-N18,TONGA_2019,11,17,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,1.7,l*w*h*0.5,48.4,0,1.1,1.1,0,0,29.282
+St.11-C36-N18,TONGA_2019,11,17,Diatoms,Thalassionema spp.,Parallelepiped - 10 percent,0.425,l*w*h*0.8,88,0,4.4,4.4,0,0,1703.68
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.85,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.85,π/6*d^2*l,26.4,0,0,0,13.2,0,2407.29984
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,0.425,π/12*d^2*h*0.9,0,0,0,35.2,13.2,0,1604.86656
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,70.4,0,182598.150826667
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,7.225,π/6*d^2*l,48.4,0,0,0,35.2,0,31384.0571733333
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,44,0,44579.6266666667
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,7.225,π/6*d^2*l,26.4,0,0,0,17.6,0,4279.64416
+St.11-C36-N18,TONGA_2019,11,17,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,7.225,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (large cone),Cone,0.8,π/12*d^2*h,0,0,0,66,39.6,0,27082.1232
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small cone),Cone,3.2,π/12*d^2*h,0,0,0,35.2,19.8,0,3610.94976
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small cone),Cone,3.2,π/12*d^2*h,0,0,0,35.2,17.6,0,2853.09610666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,41.8,0,38221.4574133333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,24.2,0,7416.93538666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Ciliates,Ciliate (small spheric),Sphere,0,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,,Eunotogramma spp.,Oval cylinder,0.4,π/4*d1*d2*h,0,0,0,11,39.6,11,3763.32264
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,3.2,π/12*d^2*h,0,0,0,30.8,11,0,975.179333333334
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,3.2,π/12*d^2*h,0,0,0,17.6,11,0,557.245333333334
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,5.2,π/6*l*d1*d2,30.8,0,0,0,22,20.636,7321.47450496
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,5.2,π/6*l*d1*d2,26.4,0,0,0,17.6,17.688,4303.233994752
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,5.2,π/6*l*d1*d2,22,0,0,0,15.4,14.74,2614.8123232
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,5.2,π/6*l*d1*d2,22,0,0,0,8.8,14.74,1494.1784704
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Gyrodinium spp. (large),2 cones,1.6,π/12*d^2*h,0,0,0,48.4,22,0,6129.69866666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Gyrodinium spp. (small),2 cones,1.6,π/12*d^2*h,0,0,0,39.6,15.4,0,2457.45192
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Kareniaceae,Flattended ellipsoid,6.8,π/6*l*d1*d2,19.8,0,0,0,19.8,14.85,3048.2913384
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Diatoms,Mastoglia spp.,Oval cylinder,2,π/4*d1*d2*h,0,0,0,11,61.6,11,5854.05744
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Diatoms,Naviculoid (large),Parallelepiped - 40 percent,2,I*h*w*0.6,132,0,19.8,19.8,0,0,31049.568
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Noctilucales,Sphere,1.2,π/6*d^3,0,0,0,0,48.4,0,59335.4830933334
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Noctilucales,Sphere,1.2,π/6*d^3,0,0,0,0,44,0,44579.6266666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Peridiniales (small),sphere - 20 percent,3.6,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Peridiniales (small),sphere - 20 percent,3.6,π/6*d^3*0.8,0,0,0,0,22,0,4457.96266666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Peridiniales (small),sphere - 20 percent,3.6,π/6*d^3*0.8,0,0,0,0,19.8,0,3249.854784
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Peridiniales (small),sphere - 20 percent,3.6,π/6*d^3*0.8,0,0,0,0,17.6,0,2282.47688533333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Peridiniales (small),sphere - 20 percent,3.6,π/6*d^3*0.8,0,0,0,0,19.8,0,3249.854784
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Phalachroma spp.,Flattended ellipsoid,0.4,π/6*l*d1*d2,35.2,0,0,0,35.2,15.84,10276.37968896
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Protoperidinium steinii,sphere - 20 percent,0.4,π/6*d^3*0.8,0,0,0,0,24.2,0,5933.54830933334
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Diatoms,Rhizosolenia spp.,Cylinder,0.8,π/4*d^2*h,871.2,0,0,871.2,11,0,82793.09808
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Diatoms,Thalassiothrix spp.,Parallelepiped - 10 percent,0.4,l*w*h*0.8,127.6,0,2.2,2.2,0,0,617.584
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,16,π/6*d^2*l,19.8,0,0,0,13.2,0,1805.47488
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,16,π/6*d^2*l,39.6,0,0,0,35.2,0,25677.86496
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,16,π/6*d^2*l,30.8,0,0,0,22,0,7801.43466666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,17.6,0,2853.09610666667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,16,π/6*d^2*l,50.6,0,0,0,35.2,0,32810.6052266667
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,16,π/6*d^3,0,0,0,0,52.8,0,77033.59488
+St.5-J3-C12-N12,TONGA_2019,5_TW12,12,Diatoms,Unidentified pennal diatom (small),Parallelepiped,2.4,l*w*h,24.2,0,4.4,4.4,0,0,468.512
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Diatoms,Chaetoceros spp.,Cylinder,13.095,π/4*d^2*h,0,0,0,22,8.8,0,1338.070272
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Diatoms,Chaetoceros spp.,Cylinder,13.095,π/4*d^2*h,19.8,0,0,19.8,6.6,0,677.3980752
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Ciliates,Ciliate (small cone),Cone,3.395,π/12*d^2*h,0,0,0,26.4,13.2,0,1203.64992
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Ciliates,Ciliate (small cone),Cone,3.395,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Ciliates,Ciliate (small cone),Cone,3.395,π/12*d^2*h,0,0,0,22,15.4,0,1365.25106666667
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Ciliates,Ciliate (small cone),Cone,3.395,π/12*d^2*h,0,0,0,22,17.6,0,1783.18506666667
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Diatoms,Leptocylindrus spp.,Cylinder,1.455,π/4*d^2*h,0,0,0,35.2,8.8,0,2140.9124352
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Peridiniales (small),Cone + half sphere,3.88,π/12*d^2*(h+d/2),0,0,0,19.8,17.6,0,2319.3218048
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Prorocentrum spp.,Sphere,0.485,,0,0,0,0,24.2,0,7416.93538666667
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Torodinium spp. (large),Prolate spheroid,1.455,π/6*d^2*l,46.2,0,0,0,19.8,0,9478.74312
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Torodinium spp. (large),Prolate spheroid,1.455,π/6*d^2*l,48.4,0,0,0,15.4,0,6007.10469333334
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,35.2,0,22824.7688533333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,24.2,0,7416.93538666667
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,39.6,0,32498.54784
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Unidentified cell,Unidentified Autotrophic cell,Sphere,25.705,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,10.67,π/12*d^2*h*0.9,0,0,0,22,6.6,0,250.7604
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,10.67,π/12*d^2*h*0.9,0,0,0,22,13.2,0,1003.0416
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,10.67,π/12*d^2*h*0.9,0,0,0,26.4,13.2,0,1203.64992
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (conic),2 cones - 10 percent,10.67,π/12*d^2*h*0.9,0,0,0,22,6.6,0,250.7604
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.035,π/6*d^2*l,22,0,0,0,8.8,0,891.592533333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.035,π/6*d^2*l,22,0,0,0,15.4,0,2730.50213333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.035,π/6*d^2*l,26.4,0,0,0,11,0,1671.736
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,24.2,0,7416.93538666667
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,15.035,π/6*d^2*l,19.8,0,0,0,17.6,0,3209.73312
+St.5-J3-C12-N5,TONGA_2019,5_TW12,5,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,15.035,π/6*d^3,0,0,0,0,26.4,0,9629.19936
+St.5-J4-C11-N08,TONGA_2019,5_11,7,,Ceratium ranipes,Girdle diameter,0.8,0.32359*d^2.9953,0,0,0,0,44,0,27078.7675312758
+St.5-J4-C11-N08,TONGA_2019,5_11,7,,Ceratium ranipes,Girdle diameter,0.8,0.32359*d^2.9953,0,0,0,0,44,0,27078.7675312758
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Diatoms,Planktoniella spp.,Cylinder,0.4,π/4*d^2*h,0,0,0,17.6,35.2,0,17127.2994816
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,2,l*w*h*0.5,79.2,0,4.4,4.4,0,0,766.656
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,2,l*w*h*0.5,66,0,4.4,4.4,0,0,638.88
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,2,l*w*h*0.5,74.8,0,4.4,4.4,0,0,724.064
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,2,l*w*h*0.5,83.6,0,4.4,4.4,0,0,809.248
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Diatoms,Pseudonitzschia spp. (seriata type),Half parallelepiped,2,l*w*h*0.5,83.6,0,4.4,4.4,0,0,809.248
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.4,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.4,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.4,π/6*d^3,0,0,0,0,30.8,0,15290.8119466667
+St.5-J4-C11-N08,TONGA_2019,5_11,7,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,2.4,π/6*d^3,0,0,0,0,33,0,18807.03
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Bacteriastrum spp.,Cylinder,0.2,π/4*d^2*h,0,0,0,39.6,11,0,3763.32264
+St.5-J4-C11-N10,TONGA_2019,5_11,9,,Ceratium teres / C. lineatum  / C. pentagonum,Girdle diameter,0.1,1.2375*d^2.5989,0,0,0,0,19.8,0,2900.33638289795
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Chaetoceros spp.,Cylinder,0.4,π/4*d^2*h,33,0,0,33,13.2,0,4515.987168
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Chaetoceros spp.,Cylinder,0.4,π/4*d^2*h,17.6,0,0,17.6,8.8,0,1070.4562176
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Chaetoceros spp.,Cylinder,0.4,π/4*d^2*h,22,0,0,22,6.6,0,752.664528
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (large cone),Cone,0.1,π/12*d^2*h,0,0,0,110,114.4,0,376697.845333333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (large spheric),Prolate spheroid,0.5,π/6*d^2*l,48.4,0,0,0,44,0,49037.5893333333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,17.6,13.2,0,802.43328
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,22,13.2,0,1003.0416
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,22,26.4,0,4012.1664
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,30.8,26.4,0,5617.03296
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,26.4,17.6,0,2139.82208
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,17.6,13.2,0,802.43328
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,22,13.2,0,1003.0416
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,22,13.2,0,1003.0416
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,22,13.2,0,1003.0416
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,17.6,13.2,0,802.43328
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,22,13.2,0,1003.0416
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small cone),Cone,2.7,π/12*d^2*h,0,0,0,17.6,13.2,0,802.43328
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small spheric),Prolate spheroid,2.4,π/6*d^2*l,39.6,0,0,0,19.8,0,8124.63696
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small spheric),Sphere,2.4,π/6*d^3,0,0,0,0,19.36,0,3797.47091797334
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small spheric),Sphere,2.4,π/6*d^3,0,0,0,0,19.8,0,4062.31848
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small spheric),Prolate spheroid,2.4,π/6*d^2*l,35.2,0,0,0,30.8,0,17475.2136533333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Ciliate (small spheric),Prolate spheroid,2.4,π/6*d^2*l,39.6,0,0,0,26.4,0,14443.79904
+St.5-J4-C11-N10,TONGA_2019,5_11,9,OTHERS AU,Euglenoid,Cone,0.3,π/12*d^2*h,0,0,0,39.6,22,0,5015.208
+St.5-J4-C11-N10,TONGA_2019,5_11,9,OTHERS AU,Euglenoid,Cone,0.3,π/12*d^2*h,0,0,0,176,30.8,0,43688.0341333333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,OTHERS AU,Euglenoid,Cone,0.3,π/12*d^2*h,0,0,0,176,30.8,0,43688.0341333333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,,Fecal pellets,Prolate spheroid,0.4,π/6*d^2*l,61.6,0,0,0,30.8,0,30581.6238933333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,,Fecal pellets,Prolate spheroid,0.4,π/6*d^2*l,52.8,0,0,0,44,0,53495.552
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Foraminifera,Foraminifera,Prolate spheroid,0.1,π/6*d^2*l,44,0,0,0,35.2,0,28530.9610666667
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.4,π/12*d^2*h,0,0,0,22,6.6,0,250.7604
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.4,π/12*d^2*h,0,0,0,35.2,6.6,0,401.21664
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.4,π/12*d^2*h,0,0,0,35.2,15.4,0,2184.40170666667
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,"Gymnodiniales (2 cones, small)",2 cones,0.4,π/12*d^2*h,0,0,0,33,11,0,1044.835
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.3,π/6*l*d1*d2,22,0,0,0,8.8,14.74,1494.1784704
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.3,π/6*l*d1*d2,26.4,0,0,0,13.2,17.688,3227.425496064
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.3,π/6*l*d1*d2,24.2,0,0,0,13.2,16.214,2711.933923776
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Gymnodiniales (small),Flattended ellipsoid,0.3,π/6*l*d1*d2,24.2,0,0,0,13.2,16.214,2711.933923776
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Leptocylindrus spp.,Cylinder,0.1,π/4*d^2*h,369.6,0,0,369.6,8.8,0,22479.5805696
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Naviculoid (small),Parallelepiped - 40 percent,0.4,I*h*w*0.6,26.4,0,6.6,6.6,0,0,689.9904
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Naviculoid (small),Parallelepiped - 40 percent,0.4,I*h*w*0.6,39.6,0,8.8,8.8,0,0,1839.9744
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Nitzschioid (small),Half parallelepiped,0.2,l*w*h*0.5,22,0,4.4,4.4,0,0,212.96
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Nitzschioid with bicapitated valve ends,Half parallelepiped,0.1,l*w*h*0.5,44,0,2.2,2.2,0,0,106.48
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Noctilucales,Prolate spheroid,0.2,π/6*d^2*l,66,0,0,0,52.8,0,96291.9936
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,26.4,8.8,0,534.95552
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,19.8,8.8,0,401.21664
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,35.2,8.8,0,713.274026666667
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,33,11,0,1044.835
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,30.8,8.8,0,624.114773333334
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,22,6.6,0,250.7604
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Oxytoxum spp. (small),2 cones,1.5,π/12*d^2*h,0,0,0,22,6.6,0,250.7604
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Planktoniella spp.,Cylinder,0.1,π/4*d^2*h,0,0,0,15.4,30.8,88,11473.9525824
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Pseudonitzschia spp. (delicatissima type),Half parallelepiped,0.1,l*w*h*0.5,127.6,0,1.1,1.1,0,0,77.198
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Synedra spp. + Tabularia spp. + Pinnularia spp.,Parallelepiped - 10 percent,0.2,l*w*h*0.8,44,0,4.4,4.4,0,0,851.84
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Synedra spp. + Tabularia spp. + Pinnularia spp.,Parallelepiped - 10 percent,0.2,l*w*h*0.8,44,0,4.4,4.4,0,0,851.84
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Ciliates,Tintinid,Prolate spheroid,0.1,π/6*d^2*l,39.6,0,0,0,6.6,0,902.73744
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Torodinium  spp. (small),Prolate spheroid,0.1,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,1.2,π/12*d^2*(h+d/2),0,0,0,17.6,8.8,0,446.023424
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (conic),Cone + half sphere,1.2,π/12*d^2*(h+d/2),0,0,0,26.4,11,0,1010.52182
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,26.4,0,0,0,22,0,6686.944
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,17.6,0,0,0,11,0,1114.49066666667
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,0.9,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,22,0,0,0,13.2,0,2006.0832
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,17.6,0,0,0,11,0,1114.49066666667
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,30.8,0,0,0,26.4,0,11234.06592
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Prolate spheroid,0.9,π/6*d^2*l,30.8,0,0,0,26.4,0,11234.06592
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Dinoflagellates,Unidentified dinoflagellate (sphere or prolate spheroid),Sphere,0.9,π/6*d^3,0,0,0,0,22,0,5572.45333333333
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.3,l*w*h,220,0,2.2,2.2,0,0,1064.8
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Diatoms,Unidentified pennal diatom (large),Parallelepiped,0.3,l*w*h,272.8,0,3.3,3.3,0,0,2970.792
+St.5-J4-C11-N10,TONGA_2019,5_11,9,Zooplankton,Zooplankton- Arthropoda,Prolate spheroid,0.1,π/6*d^2*l,202.4,0,0,0,57.2,0,346562.017706667
