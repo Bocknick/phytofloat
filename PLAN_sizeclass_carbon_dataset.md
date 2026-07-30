@@ -88,19 +88,23 @@ optional Phase 5.
 
 ## Phase 0 — Make the pipeline run
 
-**0a. Path root: use a directory junction, not ~40 path edits.** Every path in
-`importScripts.R`, `dataOrganizer.R` and `microDataPrep.R` is already relative and
-`phytofloat/`-prefixed. One junction makes them all resolve with zero code churn:
+**0a. Path root — junction plan ABANDONED; prefix rewritten to `phytofloat_nick/` instead.**
 
-```powershell
-New-Item -ItemType Junction -Path "C:\Users\petit\Documents\phytofloat" `
-         -Target "C:\Users\petit\Documents\phytofloat_nick"
-```
+The original plan was to create a directory junction at
+`C:\Users\petit\Documents\phytofloat` so the committed `phytofloat/`-prefixed paths would
+resolve with zero code churn. **That is not possible:** `C:\Users\petit\Documents\Phytofloat`
+already exists and is a *different project* (alongside `Phytofloat_archived`).
 
-Junctions need no elevation on Windows. Working directory becomes
-`C:/Users/petit/Documents`. Writes land in the real repo — intended, since the pipeline's
-intermediates are tracked files. This is the one change outside the repo; mention it in the
-run report.
+Worse, this is an active hazard rather than a mere inconvenience — Windows paths are
+case-insensitive, so the committed `phytofloat/...` paths **silently resolve into that other
+project's directory**. The pipeline would read the wrong inputs, or write into the wrong
+repo, without erroring.
+
+So the prefix was rewritten instead: 82 occurrences of `phytofloat/` → `phytofloat_nick/`
+across `importScripts.R` (18), `dataOrganizer.R` (6), `microDataPrep.R` (38),
+`verify_contrib_sw.R` (6) and `pocDataPrep.R` (14, see 0f). Done as a byte-level replacement
+so the UTF-8 `µ` characters and LF line endings are untouched. Working directory is still
+`C:/Users/petit/Documents`. **Do not shorten the prefix back to `phytofloat/`.**
 
 **0b. New driver script `run_pipeline.R`** at repo root: sets the working directory and
 sources the stages in order, so stage scripts stay close to their committed form.
@@ -127,6 +131,42 @@ is the entire fix.
 Other scripts carrying macOS absolute paths are **out of scope** and should be left alone:
 `CTD_data/generating_script.R`, `microscopy/microscopyScripts/taxonChecker.R`,
 `bioData/BOUSSOLE_PERLE_SOCLIM/bps_dataProcessor.R`.
+
+**0g. Two things found only by running it — not anticipated in the plan.**
+
+- `importScripts.R` declares **no `library()` calls of its own**; it expects the caller to
+  have attached tidyverse etc. A `requireNamespace()` check is therefore not enough —
+  `run_pipeline.R` must `require()` the packages so they are attached, or stage 1 dies on
+  `could not find function "%>%"`.
+- **vroom's lazy ALTREP reads keep files memory-mapped on Windows.** Stages 2 and 3 read
+  `pigData_processed.csv`; stage 4 rewrites it, and the still-open mapping makes that
+  `fwrite` fail with *"Failed to open existing file for writing"*. Fixed with
+  `Sys.setenv(VROOM_USE_ALTREP_CHR = "false")` at the top of `run_pipeline.R`, plus a `gc()`
+  before stage 4. This is a Windows-only failure the original macOS author never hit.
+
+### Phase 0 status: DONE — pipeline runs end to end, exit code 0
+
+Reproduction is already near-exact, which resolves most of Phase 2 in advance:
+
+- `pigData_processed.csv` and `fcsData/totalFCS.csv` reproduce **byte-identically**.
+- Non-NA counts match the committed CSV **exactly** for all ten target columns
+  (`pico_C` 378, `nano_C` 369, `micro_C` 399, `phyto_C` 260, `TEMP`/`PSAL` 1766,
+  `DEPTH` 1806, `CHL_470` 1050, `BBP_700` 1109, `CP` 728). 94 columns, no column drift.
+- `micro_comp.csv` (292 lines) and `PIRATA_MICRO_PROC.csv` differ only in the 15th–16th
+  significant digit — platform float noise, no row-count change.
+
+Two real differences remain for Phase 2 to explain, **neither touching a target column**:
+
+1. **`ALL_POC.csv` line 260: `PERLE_1,29,21` → `PERLE_1,29,24`** (same POC value). A
+   `bottle_matcher()` tie-break resolving differently. Bottle 24 has no pigment-file
+   counterpart, so it lands as an orphan row.
+2. **Rebuilt CSV is 1826 rows vs 1825 committed.** The single extra row is exactly that
+   orphan, `PERLE_1 | 29 | 24 | DEPTH = NA` — carbon and optics all NA, so it can never be
+   a complete case and **cannot affect the 210-row deliverable**.
+
+Still outstanding for Phase 2: the **2c grain assertion** (duplicate `CRUISE/STATION/BOTTLE`
+keys inflating `sum()`-based carbon) and `compare_rebuild.R` itself — the check above is
+non-NA counts only, not per-value comparison.
 
 ---
 
@@ -231,6 +271,82 @@ everything landing in µg/L comparable to POC.
   (`CP_SD[is.na(CP_SD)] = sd_cstar[...]`, should be `sd_crover`), and line 377
   (`bioData[bioData <= 0] = NA`) applies to the whole frame including `Latitude`/`Longitude`.
   Neither touches a target column's *values*; note them, do not fix them mid-reproduction.
+
+### Phase 2 status: DONE — reproduction exact outside the three intended changes
+
+`compare_rebuild.R` joins on `CRUISE/STATION/BOTTLE/DEPTH/DATE/DEPTH_BIN` and matches
+1496 non-NAB rows. **`CRUISE/STATION/BOTTLE/DEPTH` is not a valid join key** — it leaves 7
+duplicates, and joining on it produces a cartesian product that manufactures 14 phantom
+differences. The surviving discriminator is `DEPTH_BIN`: the seven DARK_EDGE `BB3` bottles
+each appear twice, once labelled `DCM`/`SDCM` and once with `DEPTH_BIN = NA`, and only the
+`NA` twin carries `nano_C`. The script now selects the first unique candidate key
+automatically and reports the duplicate counts for each.
+
+Reproduction on the matched rows:
+
+| Column | non-NA committed | non-NA rebuilt | rows differing | max abs diff |
+| --- | --- | --- | --- | --- |
+| `TEMP` / `PSAL` | 1437 | 1437 | 0 | 0 |
+| `DEPTH` | 1477 | 1477 | 0 | 0 |
+| `CHL_470` | 757 | 757 | 0 | 0 |
+| `CP` | 728 | 728 | 0 | 0 |
+| `nano_C` | 369 | 369 | 0 | 0 |
+| `BBP_700` | 780 | 780 | 0 | 2.6e-16 |
+| `pico_C` | 378 | 376 | 24 | 10.66 |
+| `micro_C` | 288 | 286 | 12 | 2.50 |
+| `phyto_C` | 260 | 263 | 9 | 57.16 |
+
+`BBP_700` at 2.6e-16 confirms the Phase 1 `contrib_sw` recovery is **exact** — PERLE BBP
+reproduces to float noise. Every remaining difference is one of the three intended changes:
+
+1. **Phase 2c grain fix** — `pico_C`, `micro_C`, `micro_C2`, `phyto_C`, `total_C`,
+   `total_C2`. The ratio committed/rebuilt is **exactly 2.000** on every 2-row group
+   (e.g. `TONGA_2019|5|20`: 21.3248 → 10.6624), confirming the committed values were
+   double-counted. Affects DARK_EDGE, MEIO2022 and TONGA_2019 only.
+2. **Phase 0d GEBCO guard** — `bathymetry` is NA on all 1496 rows.
+3. **Phase 0 POC tie-break** — `POC` differs on 1 row, max abs diff 0 (the
+   `PERLE_1|29|21` → `PERLE_1|29|24` relabel), plus the 1 orphan row.
+
+**2c implemented as row-wise arithmetic, not by regrouping.** `group_by(CRUISE,STATION,BOTTLE)`
+is left in place and only the sums changed (`sum_rows_na()` helper), which is provably
+identical to `sum()` for every single-row group — so the 1440 unaffected rows are
+bit-identical. Regrouping line 28 to carry `BOTTLE` would *not* have fixed this: the
+duplicates are one bottle at two depths, which no change to that `group_by` collapses.
+
+The assertion reports **27 violating keys spanning 56 rows** at runtime (the NAB block is
+added later and is out of its scope).
+
+Three second-order effects of the fix, all correct:
+
+- `pico_C`/`micro_C` lose 2 non-NA rows each — under `sum()` a bottle with no microscopy
+  received its twin's value; row-wise it correctly becomes NA (`MEIO2022|2|15`,
+  `TONGA_2019|5|14`).
+- `phyto_C`/`total_C` *gain* 3 rows and `total_C2` gains 9 — group-wide `sum()` without
+  `na.rm` propagated one row's NA across the whole group.
+- **Complete cases stay at 210, per-cruise counts unchanged**, but **8 of those 210 rows now
+  carry corrected (halved) carbon**: `DARK_EDGE BB3 18/13` and six `TONGA_2019` station-5 rows.
+
+Intermediates (verification item 3): `pigData_processed.csv` and `fcsData/totalFCS.csv`
+**byte-identical** to committed (absent from `git status`); `ALL_POC.csv` 404 data rows with
+exactly the one known tie-break line; `micro_comp.csv` 291 data rows with 64 lines differing
+in the 16th significant digit only.
+
+Unit invariant (verification item 5) holds — all carbon in µg C/L, median `phyto_C`/`POC`
+= 0.504 over 203 co-located bottles.
+
+**Flagged for Phase 4, not repaired:** `total_C` exceeds co-located `POC` on **28.6%** of
+bottles (`nano_C` alone exceeds it on 5.7%, reaching 253 µg C/L). Phytoplankton carbon cannot
+physically exceed total POC, so the fixed 15 pg C/cell nanoeukaryote factor is too coarse for
+at least some cruises. This is a property of the committed method, not of the rebuild — it
+reproduces exactly — but it belongs in the Phase 4 data dictionary as a stated caveat.
+
+**Still open, and now better characterised — a key collision the grain fix does not cure.**
+`TONGA_2019` station `5` was never split into `5_11`/`5_TW12`, so a single bottle number maps
+to two casts at two depths (bottle 20 at 24 m and 58 m). Both rows carry *identical*
+cytometry, meaning the merge fanned one measurement onto two bottles — one of them is
+attributed to the wrong cast. Halving fixed the double-counting; it did not decide which row
+the measurement belongs to. Six of the 210 complete cases sit on such rows. Phase 4 must
+declare its grain explicitly with this in view.
 
 ---
 
@@ -356,7 +472,7 @@ against.
 | File | Change |
 | --- | --- |
 | `run_pipeline.R` | new — working directory + stage ordering |
-| `compare_rebuild.R` | new — regression report vs committed CSV |
+| `compare_rebuild.R` | new — regression report vs committed CSV (DONE) |
 | `CTD_data/profileOpticsExtract.R` | new — Phase 3 |
 | `buildSizeClassDataset.R` | new — Phase 4 deliverable |
 | `importScripts.R` | recovered `contrib_sw` constant (~line 336); optional optics fallback |
@@ -364,7 +480,10 @@ against.
 | `microscopy/microscopyScripts/microDataPrep.R` | `setwd()` L13 |
 | `poc/pocDataPrep.R` | 12 macOS absolute paths → `phytofloat/` relative |
 
-Outside the repo: one directory junction at `C:\Users\petit\Documents\phytofloat`.
+Outside the repo: **nothing**. The junction was abandoned (see 0a) — a `Phytofloat`
+directory belonging to another project already occupies that name, and Windows'
+case-insensitive paths made the original `phytofloat/` prefix resolve into it. All paths now
+carry the explicit `phytofloat_nick/` prefix.
 
 New outputs: `phytofloatData_rebuilt.csv`, `CTD_data/profile_optics_at_bottles.csv`,
 `sizeclass_carbon_ctd.csv`. The committed `phytofloatData.csv` is **read-only** for this

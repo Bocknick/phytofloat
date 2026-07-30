@@ -37,10 +37,10 @@ prep_merged_file <- function(){
     mutate(cyto = T) %>% 
     arrange(cruise,station,bottle)
   
-  micro_data <- vroom("phytofloat/microscopy/uniformData/micro_comp.csv") %>% 
+  micro_data <- vroom("phytofloat_nick/microscopy/uniformData/micro_comp.csv") %>% 
     mutate(micro=T)
   
-  poc_data <- vroom("phytofloat/poc/ALL_POC.csv") %>% 
+  poc_data <- vroom("phytofloat_nick/poc/ALL_POC.csv") %>% 
     mutate(poc = T)
   
   merged_data <- pig_data %>% 
@@ -84,10 +84,10 @@ prep_merged_file <- function(){
           axis.text = element_text(face = "bold",size=10))
   
   ggsave(plot = summary_plot,
-         "phytofloat/dataSummary.png")
+         "phytofloat_nick/dataSummary.png")
   
   data.table::fwrite(data_summary,
-                     "phytofloat/dataSummary.csv")
+                     "phytofloat_nick/dataSummary.csv")
   
   merged_data_c <- pick_cyto_lab(inputData = merged_data) %>% 
     dplyr::select(-pig,-bio,-cyto,-micro,-poc)
@@ -137,7 +137,7 @@ beadsJoiner <- function(inputData,cruise,lab){
     return(inputData_adj)
   }
   
-  beadsFileList <- list.files("phytofloat/fcsData/",recursive = T,pattern="BEADS.csv",full.names = T)
+  beadsFileList <- list.files("phytofloat_nick/fcsData/",recursive = T,pattern="BEADS.csv",full.names = T)
   if(lab == "ROS"){
     beadsFile <- vroom(beadsFileList[grepl(cruise,beadsFileList)&grepl(lab,beadsFileList)]) %>% 
       dplyr::select(lab,cruise,station,bottle_merge,protocol,replicate,bead_size,beads_count,beads_ul,beads_ssc,beads_fsc,beads_chl) %>% 
@@ -215,8 +215,8 @@ beadsJoiner <- function(inputData,cruise,lab){
 }
 
 getCytoData <- function(){
-  cytoFiles <- list.files("phytofloat/fcsData/",recursive = T,pattern="CYTO.csv",full.names = T)
-  cytoFiles_short <- list.files("phytofloat/fcsData/",recursive = T,pattern="CYTO.csv")
+  cytoFiles <- list.files("phytofloat_nick/fcsData/",recursive = T,pattern="CYTO.csv",full.names = T)
+  cytoFiles_short <- list.files("phytofloat_nick/fcsData/",recursive = T,pattern="CYTO.csv")
   cruises <- c("BOUSSOLE","CE22009","DARKEDGE","MEIO","OISO","PERLE0","PERLE1","PERLE2","TONGA","SOCLIM","PIRATA","KEBAB")
   outputFile <- data.frame()
   
@@ -244,18 +244,18 @@ getCytoData <- function(){
                                                              pattern="B")
 
   data.table::fwrite(outputFile,
-                     "phytofloat/fcsData/totalFCS.csv")
+                     "phytofloat_nick/fcsData/totalFCS.csv")
   
   return(outputFile)
 }
 
 getBioData <- function(){
-  fileList_bio <- list.files("phytofloat/bioData/",recursive = F,
+  fileList_bio <- list.files("phytofloat_nick/bioData/",recursive = F,
                               full.names = T, pattern = ".csv|.xlsx")
   fileList_bio <- fileList_bio[!grepl("beads",fileList_bio,ignore.case = T)]
   fileList_bio <- fileList_bio[!grepl("~",fileList_bio,ignore.case = T)]
   
-  aF <- read.csv("phytofloat/bioData/FINAL_DATA_REFINE.csv") %>% 
+  aF <- read.csv("phytofloat_nick/bioData/FINAL_DATA_REFINE.csv") %>% 
     dplyr::select(cruise = Cruise, station, bottle = Bottle, depth = Depth_m,
            Latitude,Longitude,Sample_code,
            chl470v1,sd_chl470v1,chl470rem,sd_chl470rem,chl470v2,sd_chl470v2,chl435v2,
@@ -320,7 +320,7 @@ getBioData <- function(){
   #Rename Exploration Monaco
   aF$cruise[grep("Exp",aF$cruise)] = "MEIO2022"
   
-  soclimFile <- vroom("phytofloat/bioData/SOCLIM_BIO.csv")%>% 
+  soclimFile <- vroom("phytofloat_nick/bioData/SOCLIM_BIO.csv")%>% 
     dplyr::select(station, bottle, depth,
                   Longitude,Latitude,
                   #Note: data is available for  chl435v2, chl470v2, chl470rem, beta700v2, beta700rem
@@ -346,7 +346,7 @@ getBioData <- function(){
   #correction half the physical beta_sw. See verify_contrib_sw.R.
   contrib_sw <- 2.5193696146e-05
   
-  bpFile <- vroom("phytofloat/bioData/BOUSSOLE_PERLE.csv") %>% 
+  bpFile <- vroom("phytofloat_nick/bioData/BOUSSOLE_PERLE.csv") %>% 
     dplyr::select(cruise=Cruise,station=Station, bottle = Bottle, depth = PRES,
                   Latitude = latitude, Longitude = longitude,
            #Note: data is available for  chl435v2, chl470v2, chl470rem, beta700v2, beta700rem
@@ -357,12 +357,12 @@ getBioData <- function(){
            CP_SD = NA,
            depth = round(depth,0))
   
-  boussBBP <- vroom("phytofloat/bioData/boussole_optical_data.csv") %>%
+  boussBBP <- vroom("phytofloat_nick/bioData/boussole_optical_data.csv") %>%
     mutate(cruise = "BOUSSOLE",
            station = paste0("B",station)) %>% 
     dplyr::select(cruise,station,depth, BBP_700_BOUSS = bbp) 
   
-  perleBBP <- vroom("phytofloat/bioData/perles_origData.csv") %>%
+  perleBBP <- vroom("phytofloat_nick/bioData/perles_origData.csv") %>%
     mutate(BBP_700_PERLE = (BBP_MED - BBP_DRK)*BBP_SLP,
            BBP_700_PERLE = BBP_700_PERLE - contrib_sw,
            BBP_700_PERLE = BBP_700_PERLE*2*pi*ki) %>%
@@ -390,7 +390,7 @@ getBioData <- function(){
 }
 
 getPigData <- function(){
-  pig_data <- vroom("phytofloat/Phytoploat-pigments_all_11oct2024_NB.csv") %>%
+  pig_data <- vroom("phytofloat_nick/Phytoploat-pigments_all_11oct2024_NB.csv") %>%
     rename(depth = Depth_m,
            cruise = Cruise,
            bottle = Bottle,
@@ -448,7 +448,7 @@ getPigData <- function(){
   # test <- pig_data %>% 
   #   filter(cruise == "SOCLIM")
   
-  data.table::fwrite(pig_data,"phytofloat/pigData_processed.csv")
+  data.table::fwrite(pig_data,"phytofloat_nick/pigData_processed.csv")
   
   return(pig_data)
   
@@ -456,7 +456,7 @@ getPigData <- function(){
 
 add_soclim_data <- function(inputData){
     soclim_template <- inputData[0,]
-    soclim_data <- vroom("phytofloat/otherData/SOCLIM_CTD.csv")
+    soclim_data <- vroom("phytofloat_nick/otherData/SOCLIM_CTD.csv")
     soclim_template <- as.data.frame(matrix(ncol = ncol(inputData),
                                             nrow = nrow(soclim_data)))
     colnames(soclim_template) = colnames(inputData)
@@ -487,7 +487,7 @@ add_soclim_data <- function(inputData){
 }
 
 fix_perle_coords <- function(inputData){
-  fp_data <- vroom("phytofloat/fpFiles/Data_to_share/ml_datasets/training_perle_boussole.csv") %>% 
+  fp_data <- vroom("phytofloat_nick/fpFiles/Data_to_share/ml_datasets/training_perle_boussole.csv") %>% 
     mutate(cruise = case_when(grepl("b",cast_id)~"BOUSSOLE",
                               grepl("P0",cast_id)~"PERLE_0",
                               grepl("P1",cast_id)~"PERLE_1",

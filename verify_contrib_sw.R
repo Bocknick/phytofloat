@@ -2,8 +2,8 @@
 #(importScripts.R:337), replacing the missing fpFiles/Data/Boussole/contribution_sw.txt.
 #
 #Run with the working directory set to the PARENT of this repo, as with every other script
-#here (all paths are "phytofloat/..."):
-#  setwd("C:/Users/petit/Documents"); source("phytofloat/verify_contrib_sw.R")
+#here (all paths are "phytofloat_nick/..."):
+#  setwd("C:/Users/petit/Documents"); source("phytofloat_nick/verify_contrib_sw.R")
 #
 #Two independent routes:
 #  1. Algebraic inversion of the committed phytofloatData.csv. The PERLE recomputation
@@ -16,7 +16,7 @@
 library(tidyverse)
 library(vroom)
 
-source("phytofloat/betasw.R")
+source("phytofloat_nick/betasw.R")
 
 ki <- 1.076
 CONTRIB_SW_HARDCODED <- 2.5193696146e-05
@@ -24,7 +24,7 @@ CONTRIB_SW_HARDCODED <- 2.5193696146e-05
 # ---------------------------------------------------------------- route 1: inversion
 
 #raw PERLE counts, collapsed exactly as getBioData() does
-perleRaw <- vroom("phytofloat/bioData/perles_origData.csv") %>%
+perleRaw <- vroom("phytofloat_nick/bioData/perles_origData.csv") %>%
   mutate(beta_raw = (BBP_MED - BBP_DRK)*BBP_SLP) %>%
   dplyr::select(cruise = CRUISE, station = CAST, depth = PRESSURE,
                 beta_raw, TEMP, SALINITY) %>%
@@ -33,12 +33,12 @@ perleRaw <- vroom("phytofloat/bioData/perles_origData.csv") %>%
   ungroup()
 
 #the bottles getBioData() actually keeps, and the key it merges perleBBP on
-bpKeys <- vroom("phytofloat/bioData/BOUSSOLE_PERLE.csv") %>%
+bpKeys <- vroom("phytofloat_nick/bioData/BOUSSOLE_PERLE.csv") %>%
   dplyr::select(cruise = Cruise, station = Station, bottle = Bottle, depth = PRES) %>%
   mutate(depth = round(depth, 0))
 
 #the published answer
-published <- vroom("phytofloat/phytofloatData.csv") %>%
+published <- vroom("phytofloat_nick/phytofloatData.csv") %>%
   filter(grepl("PERLE", CRUISE)) %>%
   dplyr::select(cruise = CRUISE, station = STATION, bottle = BOTTLE, BBP_700)
 
