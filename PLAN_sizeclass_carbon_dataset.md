@@ -498,6 +498,51 @@ New script `buildSizeClassDataset.R` → `sizeclass_carbon_ctd.csv`.
 **Expected: 210 rows baseline, up to 226 if Phase 3 validates.** Report the actual number
 against that expectation and explain any shortfall.
 
+### Phase 4 status: DONE — 210 rows, matching the baseline exactly
+
+`buildSizeClassDataset.R` writes `sizeclass_carbon_ctd.csv` (**210 rows × 21 columns**),
+`sizeclass_carbon_ctd_SUMMARY.csv` (per-cruise counts) and
+`sizeclass_carbon_ctd_DICTIONARY.md`. Wired in as stage 5 of `run_pipeline.R`, so the
+deliverable is now produced end to end from a clean tree.
+
+**210 is the baseline, not a shortfall.** The revised expectation is 210, not 226: Phase 3
+recommended against coalescing profile optics (its recoverable pool was 1 row, and 2 of its 3
+candidate fills would have overwritten QC-rejected negative values). No profile-interpolated
+value enters the file, so step 10's `*_SRC` provenance columns were not written — every
+optical value is a bottle measurement, stated once in the dictionary instead.
+
+Verified independently of the build script, reading the written CSV back:
+
+- **Zero NAs** across all nine required columns.
+- **The same 210 keys as the committed CSV** — 0 keys only in committed, 0 only in the
+  deliverable. Per-cruise counts match the plan's table exactly.
+- **8 rows carry corrected carbon** vs the committed CSV, exactly the set Phase 2c predicted:
+  `DARK_EDGE BB3` at 30 m and 74 m (committed `phyto_C` was NA, now populated — the
+  group-wide `sum()` without `na.rm` had propagated a twin row's NA) and six `TONGA_2019`
+  station-5 rows (halved; `phyto_C` ratio 2.2–2.9 rather than exactly 2.0 because `nano_C`
+  is a single-term `mutate()` and was never double-counted, while `pico_C`/`micro_C` were).
+- `phyto_C` reproduces `pico_C + nano_C + micro_C` to 4.8e-13.
+
+**Grain: `CRUISE`/`STATION`/`DEPTH`**, unique on all 210 rows and asserted with `stopifnot()`.
+`CRUISE`/`STATION`/`BOTTLE` is *not* — 3 duplicated keys spanning 6 rows, all the flagged
+TONGA_2019 station-5 collision (`5|18` at 40/79 m, `5|20` at 24/58 m, `5_11|9` at 90/398 m).
+Those rows carry a **`BOTTLE_AMBIGUOUS = TRUE`** flag rather than being dropped, so a
+downstream user can exclude them without rediscovering the problem. The build prints the
+offending rows on every run.
+
+Columns shipped: `CRUISE, STATION, BOTTLE, DEPTH, DATE, LAT, LON` + `pico_C, nano_C, micro_C,
+phyto_C` + `TEMP, PSAL, CHL_470, BBP_700, CP` + context `biome, DEPTH_BIN, CLASS, POC` +
+`BOTTLE_AMBIGUOUS`. `POC` was added beyond the plan's column list as the sanity-check
+denominator for caveat 1; it is context only and not part of the complete-case filter (NA on
+49 rows, and DARK_EDGE has none at all).
+
+The dictionary carries the nine documented caveats, chief among them the flagged
+**`phyto_C` > `POC` on 13.7%** of the 161 bottles with POC (`nano_C` alone on 5.6%, median
+`phyto_C`/`POC` = 0.518) — the fixed 15 pg C/cell nanoeukaryote factor, reproduced faithfully
+rather than corrected — plus the instrumental (not size-based) nano/micro boundary, the
+exclusion of `crypto_ml` from `nano_C`, the mixed-cast basis of `CP`, the `C2_*` dead-code
+finding, and the frame-wide `<= 0` nulling in `getBioData()`.
+
 ---
 
 ## Phase 5 — Optional; requires user sign-off before building
@@ -539,15 +584,18 @@ against.
    interpolated value enters the deliverable.
 7. **Deliverable** — `sizeclass_carbon_ctd.csv` has zero NAs in the required columns, a
    unique key on its declared grain, and a row count reconciling to 210 (+ up to 16).
+   **DONE:** 210 rows, zero NAs, `CRUISE`/`STATION`/`DEPTH` unique, same 210 keys as the
+   committed CSV. The "+ up to 16" is resolved to +0 by the Phase 3 recommendation.
 
 ## Files touched
 
 | File | Change |
 | --- | --- |
-| `run_pipeline.R` | new — working directory + stage ordering |
+| `run_pipeline.R` | new — working directory + stage ordering (5 stages; stage 5 is the Phase 4 deliverable) |
 | `compare_rebuild.R` | new — regression report vs committed CSV (DONE) |
 | `CTD_data/profileOpticsExtract.R` | new — Phase 3 |
-| `buildSizeClassDataset.R` | new — Phase 4 deliverable |
+| `buildSizeClassDataset.R` | new — Phase 4 deliverable (DONE) |
+| `sizeclass_carbon_ctd_DICTIONARY.md` | new — units, provenance, carbon factors, caveats (DONE) |
 | `importScripts.R` | recovered `contrib_sw` constant (~line 336); optional optics fallback |
 | `dataOrganizer.R` | `setwd()` L12; GEBCO guard L14; grain assertion/fix L21-52; `fwrite` L134-136 |
 | `microscopy/microscopyScripts/microDataPrep.R` | `setwd()` L13 |
@@ -559,8 +607,9 @@ case-insensitive paths made the original `phytofloat/` prefix resolve into it. A
 carry the explicit `phytofloat_nick/` prefix.
 
 New outputs: `phytofloatData_rebuilt.csv`, `CTD_data/profile_optics_at_bottles.csv`,
-`sizeclass_carbon_ctd.csv`. The committed `phytofloatData.csv` is **read-only** for this
-work.
+`CTD_data/profile_optics_validation.csv`, `sizeclass_carbon_ctd.csv`,
+`sizeclass_carbon_ctd_SUMMARY.csv`. The committed `phytofloatData.csv` is **read-only** for
+this work.
 
 ## Style
 

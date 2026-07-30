@@ -45,20 +45,20 @@ for(pkg in c("tidyverse","vroom","readxl","data.table","terra","RNetCDF",
 #The authoritative bottle inventory. Stages 2 and 3 both read it back off disk for
 #bottle_matcher(), so it has to be written before they run.
 ###################################################################
-print("STAGE 1/4: getPigData()")
+print("STAGE 1/5: getPigData()")
 source(file.path(REPO,"importScripts.R"))
 pig_data <- getPigData()
 
 ###################################################################
 #STAGE 2 - POC -> poc/ALL_POC.csv
 ###################################################################
-print("STAGE 2/4: pocDataPrep.R")
+print("STAGE 2/5: pocDataPrep.R")
 source(file.path(REPO,"poc/pocDataPrep.R"))
 
 ###################################################################
 #STAGE 3 - microscopy -> microscopy/uniformData/micro_comp.csv
 ###################################################################
-print("STAGE 3/4: microDataPrep.R")
+print("STAGE 3/5: microDataPrep.R")
 source(file.path(REPO,"microscopy/microscopyScripts/microDataPrep.R"))
 
 ###################################################################
@@ -66,9 +66,19 @@ source(file.path(REPO,"microscopy/microscopyScripts/microDataPrep.R"))
 #Both prior stages source importScripts.R and overwrite globals, so the working
 #environment is reset here to keep stage 4 reading from disk, not from memory.
 ###################################################################
-print("STAGE 4/4: dataOrganizer.R")
+print("STAGE 4/5: dataOrganizer.R")
 rm(list = setdiff(ls(), c("REPO_PARENT","REPO")))
 gc() #release any file mappings held by the discarded objects
 source(file.path(REPO,"dataOrganizer.R"))
 
+###################################################################
+#STAGE 5 - the deliverable -> sizeclass_carbon_ctd.csv
+#Reads phytofloatData_rebuilt.csv back off disk, so the environment is reset again.
+###################################################################
+print("STAGE 5/5: buildSizeClassDataset.R")
+rm(list = setdiff(ls(), c("REPO_PARENT","REPO")))
+gc()
+source(file.path(REPO,"buildSizeClassDataset.R"))
+
 print("pipeline complete - wrote phytofloat_nick/phytofloatData_rebuilt.csv")
+print("                  and phytofloat_nick/sizeclass_carbon_ctd.csv")
