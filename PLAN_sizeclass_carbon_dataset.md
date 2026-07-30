@@ -400,6 +400,79 @@ output as the primary product.
 This reaches only the 7 REFINE cruises. BOUSSOLE, PERLE and SOCLIM have no
 `*_FULL_VER2.txt` and are unaffected.
 
+### Phase 3 status: DONE — method validates, but the recoverable pool is 1 row, not 16
+
+`CTD_data/profileOpticsExtract.R` runs clean and writes
+`CTD_data/profile_optics_at_bottles.csv` (682 bottles; CHL_470 631, BBP_700 641, CP 601
+non-NA) and `CTD_data/profile_optics_validation.csv`.
+
+**Three of the plan's assumptions were wrong and had to be resolved from the data.**
+
+1. **Step 6's station hypothesis is false.** The `*_FULL_VER2.txt` `Station` column is a *cast
+   id* (`CE22009_001`, `DARKEDGE_2105002`, `TONGA_TWO_002`), not a station — exactly the same
+   mismatch already documented for `compiled_data.csv`. `Station_id` is just `Cruise_Station`,
+   so it does not help either. The working crosswalk is **`*_HPLC_VER2.txt` + `*_VER2.txt`,
+   which are row-aligned pairs**: the HPLC row carries canonical `Cruise`/`Station`/`Bottle`,
+   the VER2 row carries the cast id. Verified by asserting HPLC `Depth_m` == VER2
+   `Presssion_Bottle` — 686/686 rows to 1e-6. The HPLC files already use canonical cruise and
+   station names, so only the existing `getBioData()` fixups are needed (TONGA `J4`→`5_11`,
+   `TW12`→`5_TW12`; strip `O`/`DE`; `Exp*`→`MEIO2022`; DARK_EDGE bottle `substr(4,10)`).
+2. **Step 4's β-vs-b_bp question: no χ conversion.** Settled by exact equality, not
+   regression: `FINAL_DATA_REFINE.csv$bbp700v2` == `CE22_VER2.txt$BETA700v2ascente`
+   bit-for-bit. The `2*pi*1.076` PERLE factor must **not** be applied here.
+3. **Step 2's `INFO == "Descent"` filter is wrong for this purpose.** The bottle optics in
+   `FINAL_DATA_REFINE.csv` are the **ascent** values. Both casts were interpolated and
+   validated; Descent is rejected and only Ascent is written out:
+
+| Cast | Variable | n | R² | bias | RMSE | slope |
+| --- | --- | --- | --- | --- | --- | --- |
+| Descent | `CHL_470` | 596 | 0.618 | -0.064 | 0.790 | 0.568 |
+| Descent | `BBP_700` | 615 | 0.919 | 5.1e-05 | 3.7e-04 | 0.955 |
+| Descent | `CP` | 561 | 0.833 | -0.0051 | 0.049 | 0.879 |
+| **Ascent** | `CHL_470` | 601 | **0.9977** | -0.0012 | 0.062 | 1.001 |
+| **Ascent** | `BBP_700` | 620 | **0.9830** | -2.2e-05 | 6.1e-04 | 0.976 |
+| **Ascent** | `CP` | 582 | **0.9831** | 0.0037 | 0.028 | 1.017 |
+
+Using Descent would inject a ~40% low bias in `CHL_470`. Note the Ascent agreement is partly
+**circular** — the bottle values were themselves extracted from these profiles at bottle
+pressure, so R² = 0.998 proves the extraction is reproduced, not that the values are
+independently accurate. It does establish that where a sensor exists, the profile→bottle
+mapping is exact.
+
+Step 7's metres-vs-dbar concern does not arise: HPLC `Depth_m` *is* the bottle pressure
+(identical to `Presssion_Bottle`), so both sides are in dbar and no `gsw` conversion is
+needed. All `*_dz` values are ≤ 0.45 dbar, far inside the 2 m tolerance.
+
+**The ceiling is 1 row, not 16 — and it is not an interpolation gain.** 46 gap rows exist in
+the rebuilt CSV (the committed CSV has 47; the 1-row delta is the Phase 2c grain fix). A naive
+coalesce completes 3 of them, but checking the *raw* ascent bottle values before
+`getBioData()`'s `<=0` filter (`importScripts.R:387`) shows what those fills actually are:
+
+| Row | Why bottle value is NA | Verdict |
+| --- | --- | --- |
+| `KEBBAB2023 158/22` @ 0 dbar | raw `BETA700v2` = **-0.000319**, raw `cstar` = **-0.152** | QC-rejected; filling it is contamination |
+| `KEBBAB2023 163/24` @ 0 dbar | raw `chl470v2` = **-0.15** | QC-rejected; filling it is contamination |
+| `OISO_33 11/9` @ 125.55 dbar | ascent `cstar` = **+0.00455** is valid, but `FINAL_DATA_REFINE` recorded the *descent* value **-0.010**, which was nulled | recoverable, but by preferring the ascent bottle value — not by interpolation |
+
+So the honest recovery is **1 row**. The remaining 43 are structurally unrecoverable: **31 have
+no CTD cast at all** (BOUSSOLE 6 + PERLE 25, no `*_FULL_VER2.txt`, plus TONGA_2019 station 2
+whose 3 bottles have no cast in the REFINE files) and **12 sit on casts where the sensor was
+never present** — `MEIO_002`, `MEIO_004`, `OISO33_O2` and `TONGA_TWO_012` all have zero
+`cstar` *and* zero `crover` samples (`MEIO_004` has no `chl470` either). The missing optics
+are missing because the instrument was not there, so no profile from the same cast can supply
+them.
+
+Also found: `FINAL_DATA_REFINE` is *mostly* but not purely ascent — across 689 bottle rows,
+`cstar` matches the ascent value on 444 and the descent value on 146. `getBioData()` therefore
+inherits a mixed-cast basis for `CP`. Not repaired; flagged for the Phase 4 data dictionary.
+
+**RECOMMENDATION, per step 9: do not coalesce this into the deliverable.** The interpolation is
+sound but buys nothing, and 2 of its 3 candidate fills would overwrite rejected measurements.
+`profile_optics_at_bottles.csv` is kept as the validation record and as a bottle-matched
+profile-optics product in its own right. **Phase 4 stays at 210 rows** — step 10's
+`*_SRC` provenance columns are therefore unnecessary, and the Phase 4 expectation of
+"up to 226" should be read as 210.
+
 ---
 
 ## Phase 4 — Emit the deliverable
