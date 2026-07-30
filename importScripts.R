@@ -333,8 +333,18 @@ getBioData <- function(){
            cruise = "SOCLIM")
   
   ki <- 1.076
-  contrib_sw<-read.csv("phytofloat/fpFiles/Data/Boussole/contribution_sw.txt") %>%  pull(betasw) %>% mean()
-  contrib_sw <- contrib_sw/2
+  #fpFiles/Data/Boussole/contribution_sw.txt is missing from this checkout, so the scalar it
+  #reduced to has been recovered algebraically: BBP_700_PERLE = ((BBP_MED-BBP_DRK)*BBP_SLP -
+  #contrib_sw)*2*pi*ki is invertible, and solving it on the 27 PERLE bottles that carry a
+  #BBP_700 in the committed phytofloatData.csv gives the same residual every time
+  #(sd 4.9e-19), so this is the author's value exactly, not an estimate.
+  #Cross-checked physically: it is the pure-seawater volume scattering function at the
+  #ECO-BB3's 700 nm channel and 124 deg centroid angle, per Zhang, Hu & He (2009), evaluated
+  #at BOUSSOLE deep-water T/S (12.5 C, 38.4 PSU) and halved as the original line did --
+  #betasw_ZHH2009() in betasw.R returns 2.519357e-05, 5e-6 relative from the value below.
+  #The /2 the original code applied is preserved for reproducibility; note it makes the
+  #correction half the physical beta_sw. See verify_contrib_sw.R.
+  contrib_sw <- 2.5193696146e-05
   
   bpFile <- vroom("phytofloat/bioData/BOUSSOLE_PERLE.csv") %>% 
     dplyr::select(cruise=Cruise,station=Station, bottle = Bottle, depth = PRES,
