@@ -10,21 +10,21 @@ library(vegan)
 ###################################################################
 ###################################################################
 ###################################################################
-#setwd() #working directory is set by run_pipeline.R
-fileList <- list.files("phytofloat_nick/microscopy/data",pattern=".xlsx")
+setwd()
+fileList <- list.files("phytofloat/microscopy/data",pattern=".xlsx")
 fileList <- fileList[!grepl("[$]",fileList)]
-source("phytofloat_nick/importScripts.R")
-bottle_data <- vroom("phytofloat_nick/pigData_processed.csv",show_col_types = F) %>% 
+source("phytofloat/importScripts.R")
+bottle_data <- vroom("phytofloat/pigData_processed.csv",show_col_types = F) %>% 
   filter(PF == "PF")
 
-ce_stations <- read_excel("phytofloat_nick/microscopy/data/CE22009_STATIONS.xlsx",skip=2,sheet=1) %>% 
+ce_stations <- read_excel("phytofloat/microscopy/data/CE22009_STATIONS.xlsx",skip=2,sheet=1) %>% 
   select(id = micro_ID, station = Station, bottle = Niskin, depth = Depth) %>% 
   mutate(station = as.character(station)) %>% 
   #merge(ce_depths,by=c("station","depth"),all.x=TRUE,all.y=TRUE) %>% 
   filter(!is.na(id)) %>% 
   distinct()
 
-ce_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/CE22009_MICRO.xlsx",sheet=2,skip=1) %>% 
+ce_counts <- readxl::read_excel("phytofloat/microscopy/data/CE22009_MICRO.xlsx",sheet=2,skip=1) %>% 
   gather(id, cells_L, "CE22-LUG01-3":"CE22-LUG013-1") %>%
   mutate(cruise = "CE22009",
          cells_L = as.numeric(cells_L)) %>% 
@@ -46,7 +46,7 @@ ce_counts <- ce_counts %>%
                                  common_name==6 ~ "oligotrichs")) %>% 
   filter(!is.na(common_name))
 
-ce_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/CE22009_MICRO.xlsx",sheet=3) %>% 
+ce_meas <- readxl::read_excel("phytofloat/microscopy/data/CE22009_MICRO.xlsx",sheet=3) %>% 
   dplyr::select(id = "Sample Description", date="Sample Date",taxon = "Species Name",
                 width = "Measurement c", height = "Measurement b", 
                 diam_1 = "Measurement a") %>% 
@@ -59,7 +59,7 @@ ce_output <- ce_meas %>%
 
 #####DARKEDGE#####
 #DARKEDGE has really complete data as well!
-de_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/DARKEDGE_MICRO.xlsx",sheet=2,skip=1)
+de_counts <- readxl::read_excel("phytofloat/microscopy/data/DARKEDGE_MICRO.xlsx",sheet=2,skip=1)
 colnames(de_counts)[1] = "common_name"
 colnames(de_counts)[2] = "taxon"
 colnames(de_counts)[3] = "shape"
@@ -78,7 +78,7 @@ de_counts$common_name[de_counts$common_name==4] = "Flagellates"
 de_counts$common_name[de_counts$common_name==5] = "Tintinnids"
 de_counts$common_name[de_counts$common_name==6] = "Oligotrichs"
 
-de_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/DARKEDGE_MICRO.xlsx",sheet=3) %>% 
+de_meas <- readxl::read_excel("phytofloat/microscopy/data/DARKEDGE_MICRO.xlsx",sheet=3) %>% 
   dplyr::select(id = "Sample Description",taxon = "Species Name",
                 shape = "Species shape",formula="Formula",
                 width = "Measurement C", height = "Measurement B", 
@@ -121,10 +121,10 @@ de_test <- de_output %>%
   select(cruise,station,bottle,pig,micro)
 
 data.table::fwrite(de_output,
-                   "phytofloat_nick/microscopy/uniformData/DARKEDGE_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/DARKEDGE_MICRO_PROC.csv")
 
 #####KEBBAB#####
-kebbab_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/KEBBAB_MICRO.xlsx",
+kebbab_counts <- readxl::read_excel("phytofloat/microscopy/data/KEBBAB_MICRO.xlsx",
                                   sheet=2,skip=1)%>% 
   gather(id, cells_L,"KEBAB-E3-N3":"KEBAB-323-N2") %>% 
   mutate(cells_L = as.numeric(cells_L))
@@ -143,7 +143,7 @@ kebbab_counts$common_name[kebbab_counts$common_name==5] = "Tintinnids"
 kebbab_counts$common_name[kebbab_counts$common_name==6] = "Oligotrichs"
 kebbab_counts$common_name[kebbab_counts$common_name==7] = "Choanoflagellates"
 
-kebbab_stations <- readxl::read_excel("phytofloat_nick/microscopy/data/KEBBAB_MICRO.xlsx",
+kebbab_stations <- readxl::read_excel("phytofloat/microscopy/data/KEBBAB_MICRO.xlsx",
                                     sheet=2)
 kebbab_stations <- data.frame(t(kebbab_stations[1:2,2:ncol(kebbab_stations)]))
 kebbab_stations <- kebbab_stations[5:nrow(kebbab_stations),]
@@ -159,7 +159,7 @@ kebbab_stations <- bottle_data %>%
          !is.na(bottle)) %>% 
   select(-DEPTH)
 
-kebbab_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/KEBBAB_MICRO.xlsx",sheet=3) %>% 
+kebbab_meas <- readxl::read_excel("phytofloat/microscopy/data/KEBBAB_MICRO.xlsx",sheet=3) %>% 
   dplyr::select(id = "Sample Description",taxon = "Species Name",
                 shape = "Species shape",
                 width = "Measurement C", height = "Measurement B", 
@@ -189,10 +189,10 @@ kebbab_test <- kebbab_output %>%
   select(cruise,station,bottle,pig,micro)
 
 data.table::fwrite(kebbab_output,
-                   "phytofloat_nick/microscopy/uniformData/KEBBAB_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/KEBBAB_MICRO_PROC.csv")
 
 #####OISO#####
-oiso_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/OISO_MICRO.xlsx",
+oiso_counts <- readxl::read_excel("phytofloat/microscopy/data/OISO_MICRO.xlsx",
                                   sheet=2,skip=1)
 colnames(oiso_counts)[1] = "common_name"
 colnames(oiso_counts)[2] = "taxon"
@@ -214,7 +214,7 @@ oiso_counts$common_name[oiso_counts$common_name==5] = "Tintinnids"
 oiso_counts$common_name[oiso_counts$common_name==6] = "Oligotrichs"
 oiso_counts$common_name[oiso_counts$common_name==7] = "Choanoflagellates"
 
-oiso_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/OISO_MICRO.xlsx",sheet=3) %>% 
+oiso_meas <- readxl::read_excel("phytofloat/microscopy/data/OISO_MICRO.xlsx",sheet=3) %>% 
   dplyr::select(id = "Sample Description",taxon = "Species Name",
                 shape = "Species shape",formula="Formula",
                 width = "Measurement C", height = "Measurement B", 
@@ -256,11 +256,11 @@ osio_test <- oiso_output %>%
   select(cruise,station,bottle,pig,micro)
 
 data.table::fwrite(oiso_output,
-                   "phytofloat_nick/microscopy/uniformData/OISO_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/OISO_MICRO_PROC.csv")
 
 #####MEIO#####
 #MEIO has really complete data as well!
-meio_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/MEIO_MICRO.xlsx",sheet=2,skip=1)
+meio_counts <- readxl::read_excel("phytofloat/microscopy/data/MEIO_MICRO.xlsx",sheet=2,skip=1)
 colnames(meio_counts)[1] = "common_name"
 colnames(meio_counts)[2] = "taxon"
 colnames(meio_counts)[3] = "shape"
@@ -292,7 +292,7 @@ meio_stations <- data.frame(id = unique(meio_counts$id)) %>%
                                  input_bottle = bottle,
                                  bottle_data,threshold = 1))
 
-meio_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/MEIO_MICRO.xlsx",sheet=3) %>% 
+meio_meas <- readxl::read_excel("phytofloat/microscopy/data/MEIO_MICRO.xlsx",sheet=3) %>% 
   dplyr::select(id = "Sample Description",taxon = "Species Name",
                 shape = "Species shape",formula="Formula",
                 width = "Measurement C", height = "Measurement B", 
@@ -318,12 +318,12 @@ meio_test <- meio_output %>%
   select(cruise,station,bottle,pig,micro)
 
 data.table::fwrite(meio_output,
-                   "phytofloat_nick/microscopy/uniformData/MEIO_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/MEIO_MICRO_PROC.csv")
 
 
 #####TONGA#####
 #TONGA has really complete data; multiple dimensions for each observation
-tonga_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/TONGA_MICRO.xlsx",
+tonga_counts <- readxl::read_excel("phytofloat/microscopy/data/TONGA_MICRO.xlsx",
                                    sheet=3,skip=3,na = "NA")%>% 
   gather(id, cells_L, "St.01-C02-17":"St.11-C36-N08") %>% 
   mutate(cells_L = as.numeric(cells_L)) 
@@ -356,7 +356,7 @@ tonga_stations <- data.frame(id = unique(tonga_counts$id), station=tongaSt,bottl
                                        input_bottle = bottle,
                                  pig_data=bottle_data))
 
-tonga_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/TONGA_MICRO.xlsx",sheet=4,skip=1) 
+tonga_meas <- readxl::read_excel("phytofloat/microscopy/data/TONGA_MICRO.xlsx",sheet=4,skip=1) 
 tonga_meas$id[tonga_meas$id == "St.07-C21-10"] = "St.07-C21-N10"
 colnames(tonga_counts)[1] = "taxon"
 colnames(tonga_meas)[17:22] = c("length_1","length_2","width","height","diam_1","diam_2")
@@ -384,10 +384,10 @@ tonga_test <- tonga_output %>%
 #        aes(x = log10(biovolume), y = common_name,fill=common_name)) + 
 #   geom_density_ridges(rel_min_height = 0.005)
 data.table::fwrite(tonga_output,
-                   "phytofloat_nick/microscopy/uniformData/TONGA_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/TONGA_MICRO_PROC.csv")
 #####PIRATA#####
 #PIRATA has really complete data; multiple dimensions for each observation
-pirata_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/PIRATA_MICRO.xlsx",sheet=2,skip=2)%>% 
+pirata_counts <- readxl::read_excel("phytofloat/microscopy/data/PIRATA_MICRO.xlsx",sheet=2,skip=2)%>% 
   gather(id, cells_L, "PI-ST30-N24":"PI-ST12-N16") %>% 
   mutate(cells_L = as.numeric(cells_L)) %>% 
   filter(!is.na(cells_L))
@@ -425,7 +425,7 @@ pirata_stations = data.frame(id = unique(pirata_counts$id)) %>%
                                  bottle_data),
          station = as.character(station))
 
-pirata_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/PIRATA_MICRO.xlsx",sheet=3) %>% 
+pirata_meas <- readxl::read_excel("phytofloat/microscopy/data/PIRATA_MICRO.xlsx",sheet=3) %>% 
   dplyr::select(id = "Sample Description",taxon = "Species Name",
                 width = "Measurement C", height = "Measurement B", 
                 diam_1 = "Measurement A") %>% 
@@ -452,12 +452,12 @@ pirata_test <- pirata_output %>%
 #        aes(x = log10(biovolume), y = common_name,fill=common_name)) + 
 #   geom_density_ridges(rel_min_height = 0.005)
 data.table::fwrite(pirata_output,
-                   "phytofloat_nick/microscopy/uniformData/PIRATA_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/PIRATA_MICRO_PROC.csv")
 
 #####PERLE#####
 #PERLE has really complete data as well!
-perles_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/PERLES_MICRO.xlsx",sheet=2,skip=6)[,c(1:138)]
-perles_names <- readxl::read_excel("phytofloat_nick/microscopy/data/PERLES_MICRO.xlsx",sheet=2)[5,c(1:138)]
+perles_counts <- readxl::read_excel("phytofloat/microscopy/data/PERLES_MICRO.xlsx",sheet=2,skip=6)[,c(1:138)]
+perles_names <- readxl::read_excel("phytofloat/microscopy/data/PERLES_MICRO.xlsx",sheet=2)[5,c(1:138)]
 perles_common <- unlist(perles_names,use.names = F)
 perles_common <- zoo::na.locf(perles_common,fill="extend",na.rm=F)
 perles_taxa <- colnames(perles_counts)
@@ -492,7 +492,7 @@ perles_stations <- data.frame(id = unique(perles_counts$id)) %>%
                                  pig_data=bottle_data,
                                  threshold = 3))
 
-perles_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/PERLES_MICRO.xlsx",sheet=3,skip=4) %>% 
+perles_meas <- readxl::read_excel("phytofloat/microscopy/data/PERLES_MICRO.xlsx",sheet=3,skip=4) %>% 
   dplyr::select(id,taxon,shape,formula,
          length_1 = "Length(l1)µm",length_2 = "Length(l2)µm", width = "Width(w)µm", height = "Height(h)µm", 
          diam_1 = "Diameter(d1)µm", diam_2 = "Diameter(d2)µm",biovolume ="Calculated _volume_µm3") %>% 
@@ -524,16 +524,16 @@ perles_test <- perles_output %>%
   select(cruise,station,bottle,pig,micro)
 
 data.table::fwrite(perles_output,
-                   "phytofloat_nick/microscopy/uniformData/PERLES_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/PERLES_MICRO_PROC.csv")
 
 #####BOUSSOLE#####
 #BOUSSOLE has no bioovolume data and "only" two dimensions for each observation; it also does not include bottle numbers,
 #which necessitates matching pigment data by depth first
-bouss_counts <- readxl::read_excel("phytofloat_nick/microscopy/data/BOUSSOLE_MICRO_COUNTS.xlsx",sheet = 1)
-bouss_formulas <- readxl::read_excel("phytofloat_nick/microscopy/data/bouss_formulas.xlsx",sheet = "Formula") %>% 
+bouss_counts <- readxl::read_excel("phytofloat/microscopy/data/BOUSSOLE_MICRO_COUNTS.xlsx",sheet = 1)
+bouss_formulas <- readxl::read_excel("phytofloat/microscopy/data/bouss_formulas.xlsx",sheet = "Formula") %>% 
   rename(shape = 'Geometric shape',formula = Formula)
 
-bouss_hidden_dim <- read_excel("phytofloat_nick/fpFiles/Data_to_share/Boussole/microscopy_bouss/Taxon_Geometric_shape.xlsx",sheet = 1)  %>% 
+bouss_hidden_dim <- read_excel("phytofloat/fpFiles/Data_to_share/Boussole/microscopy_bouss/Taxon_Geometric_shape.xlsx",sheet = 1)  %>% 
   rename(shape = 'Geometric shape', hidden_dim = 'Hidden dimension (HD) estimation')
 
 
@@ -595,7 +595,7 @@ outputData$taxon<-gsub("\\s*\\(# of colonies\\)\\s*","",outputData$taxon)
 outputData$taxon<-gsub("\\s*\\(# of filaments\\)\\s*","",outputData$taxon)
 outputData$taxon<-gsub("\\s*\\(#\\)\\s*","",outputData$taxon)
 
-bouss_meas <- readxl::read_excel("phytofloat_nick/microscopy/data/BOUSSOLE_MICRO_MEASURE.xlsx",sheet = 1) %>% 
+bouss_meas <- readxl::read_excel("phytofloat/microscopy/data/BOUSSOLE_MICRO_MEASURE.xlsx",sheet = 1) %>% 
   select(id,common_name,taxon,phylum,class,order,shape,height = hl1, diam_1 = d) %>% 
   group_by(id,common_name,phylum,class,order,taxon,shape) %>% 
   mutate(height = as.numeric(height),
@@ -624,19 +624,19 @@ bouss_test <- bouss_output %>%
   arrange(station,pf_bottle)
 
 data.table::fwrite(bouss_output,
-                   "phytofloat_nick/microscopy/uniformData/BOUSSOLE_MICRO_PROC.csv")
+                   "phytofloat/microscopy/uniformData/BOUSSOLE_MICRO_PROC.csv")
 
 #####SOCLIM#####
 #SOCLIM only has biovolumes
-soclim_bio <- read.csv("phytofloat_nick/bioData/SOCLIM_BIO.csv") %>% 
+soclim_bio <- read.csv("phytofloat/bioData/SOCLIM_BIO.csv") %>% 
   mutate(bio = T)
 
 #The first row contains sample dilutions. Cells-L should be adjusted accordingly.
-soclim_fov <- read.csv("phytofloat_nick/microscopy/data/SOCLIM_MICRO.csv")[1,] %>% 
+soclim_fov <- read.csv("phytofloat/microscopy/data/SOCLIM_MICRO.csv")[1,] %>% 
   gather(id,fov,O22_21:TB1) %>% 
   select(id,fov)
 
-soclim_counts <- read.csv("phytofloat_nick/microscopy/data/SOCLIM_MICRO.csv")[-1,] %>% 
+soclim_counts <- read.csv("phytofloat/microscopy/data/SOCLIM_MICRO.csv")[-1,] %>% 
   rename(taxon = Species, biovolume = "Biovolume..µm3.") %>% 
   #select(-Class) %>% 
   gather(id,cells_L,O22_21:TB1) %>% 
@@ -822,4 +822,4 @@ total_carbon <- total_biovolume %>%
   merge(diversity,by=c("cruise","station","bottle"))
 
 data.table::fwrite(total_carbon,
-       "phytofloat_nick/microscopy/uniformData/micro_comp.csv")
+       "phytofloat/microscopy/uniformData/micro_comp.csv")

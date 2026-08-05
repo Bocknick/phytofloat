@@ -1,11 +1,11 @@
 library(vroom)
 library(readxl)
 library(tidyverse)
-source("phytofloat_nick/importScripts.R")
-pig_data <- vroom("phytofloat_nick/pigData_processed.csv")
+source("/Users/nicholasbock/Projects/phytofloat/importScripts.R")
+pig_data <- vroom("/Users/nicholasbock/Projects/phytofloat/pigData_processed.csv")
 
 #BOUSSOLE POC
-bouss_poc <- read_excel("phytofloat_nick/poc/BOUSSOLE_POC.xlsx",skip=1)
+bouss_poc <- read_excel("/Users/nicholasbock/Projects/phytofloat/poc/BOUSSOLE_POC.xlsx",skip=1)
 
 colnames(bouss_poc)[1] = "cruise"
 colnames(bouss_poc)[2] = "station"
@@ -18,10 +18,10 @@ bouss_poc$station[is.na(bouss_poc$station)]="RADE"
 bouss_poc <- bouss_poc %>% select(cruise,station,bottle,POC) 
 
 #SOCLIM POC
-soclim_bio <- read.csv("phytofloat_nick/bioData/SOCLIM_BIO.csv") %>% 
+soclim_bio <- read.csv("/Users/nicholasbock/Projects/phytofloat/bioData/SOCLIM_BIO.csv") %>% 
   mutate(bio = T)
 
-soclim_poc <- vroom("phytofloat_nick/poc/SOCLIM_POC.csv") %>% 
+soclim_poc <- vroom("/Users/nicholasbock/Projects/phytofloat/poc/SOCLIM_POC.csv") %>% 
   select(id = Station_bis,
          POC = "POC (mmol m-3)")
 
@@ -52,7 +52,7 @@ soclim_poc <- soclim_poc %>%
   #Convert to ug/L
   mutate(POC = POC * 12.01)
 
-kebbab_poc <- read.csv("phytofloat_nick/poc/KEBAB_POC.csv") %>%
+kebbab_poc <- read.csv("/Users/nicholasbock/Projects/phytofloat/poc/KEBAB_POC.csv") %>%
   mutate(cruise = "KEBBAB2023") %>%
   dplyr::select(cruise,station = Station, bottle = Niskin, POC = 'Concentration.COP.µg.L') %>%
   filter(!is.na(station)) %>%
@@ -64,7 +64,7 @@ kebbab_poc <- read.csv("phytofloat_nick/poc/KEBAB_POC.csv") %>%
                                  pig_data = pig_data))
 
 #MEIO POC
-meio_poc <- read_excel("phytofloat_nick/poc/MEIO_POC.xlsx",sheet = 'data') %>% 
+meio_poc <- read_excel("/Users/nicholasbock/Projects/phytofloat/poc/MEIO_POC.xlsx",sheet = 'data') %>% 
   mutate(cruise = "MEIO2022") %>% 
   select(cruise,station = Station, bottle = Niskin, POC = 'Concentration COP µg/L') %>% 
   filter(!is.na(station)) %>% 
@@ -77,7 +77,7 @@ meio_poc <- read_excel("phytofloat_nick/poc/MEIO_POC.xlsx",sheet = 'data') %>%
                                  pig_data = pig_data))
 
 #OSIO POC
-oiso_poc <- read.csv("phytofloat_nick/poc/OISO_POC.csv") %>% 
+oiso_poc <- read.csv("/Users/nicholasbock/Projects/phytofloat/poc/OISO_POC.csv") %>% 
   mutate(cruise = "OISO_33") %>% 
   select(cruise,station = Station, bottle = Niskin, POC = 'Concentration.COP.µg.L') %>% 
   filter(!is.na(station)) %>% 
@@ -90,7 +90,7 @@ oiso_poc <- read.csv("phytofloat_nick/poc/OISO_POC.csv") %>%
                                  pig_data = pig_data))
 
 #PIRATA POC
-pirata_poc <- read.csv("phytofloat_nick/poc/PIRATA_POC.csv") %>% 
+pirata_poc <- read.csv("/Users/nicholasbock/Projects/phytofloat/poc/PIRATA_POC.csv") %>% 
   mutate(cruise = "PIRATA2023") %>% 
   select(cruise,station = Station, bottle = Niskin, POC = 'Concentration.COP.µg.L') %>% 
   filter(!is.na(station)) %>% 
@@ -102,8 +102,8 @@ pirata_poc <- read.csv("phytofloat_nick/poc/PIRATA_POC.csv") %>%
                                  #threshold = 2,
                                  pig_data = pig_data))
 
-#PERLE POC meio_poc <- read_excel("phytofloat_nick/poc/MEIO_POC.xlsx",sheet = 'data') %>% 
-perle_poc <- read_excel("phytofloat_nick/poc/PERLE_POC.xlsx",sheet = 'data') %>% 
+#PERLE POC meio_poc <- read_excel("/Users/nicholasbock/Projects/phytofloat/poc/MEIO_POC.xlsx",sheet = 'data') %>% 
+perle_poc <- read_excel("/Users/nicholasbock/Projects/phytofloat/poc/PERLE_POC.xlsx",sheet = 'data') %>% 
   filter(is.na(Flag_POC)) %>% 
   select(cruise = Campagne,station = CTD, bottle = Btl, POC = "POC µg.L-1") %>% 
   group_by(cruise,station) %>% 
@@ -122,7 +122,7 @@ test <- pig_data %>%
   filter(grepl("PERLE",cruise))
 
 #CE22009 POC
-ce_poc <- read_excel("phytofloat_nick/poc/CE22009_POC.xlsx") %>% 
+ce_poc <- read_excel("/Users/nicholasbock/Projects/phytofloat/poc/CE22009_POC.xlsx") %>% 
   select(cruise = Cruise, station = Station, bottle = Bottle,
          POC='Total Organic Carbon (µg/L)')%>% 
   group_by(cruise,station) %>% 
@@ -138,7 +138,7 @@ ce_poc <- read_excel("phytofloat_nick/poc/CE22009_POC.xlsx") %>%
 #   distinct()
 
 #TONGA POC
-tonga_poc <- read_excel("phytofloat_nick/poc/TONGA_POC.xlsx",sheet = 'final-data',
+tonga_poc <- read_excel("/Users/nicholasbock/Projects/phytofloat/poc/TONGA_POC.xlsx",sheet = 'final-data',
                         na = "NA") %>% 
   #select(station,niskin) %>% 
   mutate(cruise = "TONGA_2019") %>% 
@@ -168,6 +168,6 @@ tonga_poc <- tonga_poc %>%
 comp_data <- rbind(bouss_poc,soclim_poc, meio_poc,oiso_poc,perle_poc,pirata_poc,ce_poc,tonga_poc,kebbab_poc)  
 
 data.table::fwrite(comp_data,
-                   "phytofloat_nick/poc/ALL_POC.csv")
+                   "/Users/nicholasbock/Projects/phytofloat/poc/ALL_POC.csv")
   
   
