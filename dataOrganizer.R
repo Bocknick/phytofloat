@@ -9,17 +9,10 @@ library(RNetCDF)
 ###################################################################
 ###################################################################
 ###################################################################
-#setwd() #working directory is set by run_pipeline.R
-source("phytofloat_nick/importScripts.R")
-#GEBCO_2020_lowRes.nc is not in the repo; bathymetry is skipped when it is absent
-bathPath <- "phytofloat_nick/other_data/GEBCO_2020_lowRes.nc"
-haveBath <- file.exists(bathPath)
-if(haveBath){
-  bathData <- rast(bathPath)
-} else {
-  print("GEBCO raster not found - bathymetry will be NA")
-}
-biomes <- rast("phytofloat_nick/other_data/mode_biomes.tif")
+setwd()
+source("phytofloat/importScripts.R")
+bathData <- rast("phytofloat/other_data/GEBCO_2020_lowRes.nc")
+biomes <- rast("phytofloat/other_data/mode_biomes.tif")
 
 merged_data <- prep_merged_file() %>% 
   rename(CRUISE=cruise,STATION = station,BOTTLE = bottle,DEPTH_BIN = depth_bin) %>% 
@@ -27,42 +20,10 @@ merged_data <- prep_merged_file() %>%
   mutate(DEPTH = floor(DEPTH)) %>% 
   group_by(CRUISE,STATION,DEPTH,DATE,DEPTH_BIN,PF) %>% 
   summarize_all(mean,na.rm=T)
-###################################################################
-#GRAIN ASSERTION
-#The group_by() above collapses to CRUISE/STATION/DEPTH/DATE/DEPTH_BIN/PF, which does NOT
-#include BOTTLE - so one bottle number can land on several rows (two casts sharing a
-#station name, or one bottle number reused at two depths). The carbon block below groups
-#by CRUISE/STATION/BOTTLE, and sum() over a multi-row group aggregates ACROSS rows: every
-#row of the group received the group total, which for a 2-row group is exactly twice the
-#bottle's own carbon. The sums are therefore done row-wise (sum_rows_na below), which is
-#identical to sum() for every single-row group. This block reports the violations rather
-#than letting them pass silently.
-###################################################################
-grain_check <- merged_data %>%
-  group_by(CRUISE,STATION,BOTTLE) %>%
-  summarize(n = n(), .groups = "drop") %>%
-  filter(n > 1)
-if(nrow(grain_check) > 0){
-  print(paste0("GRAIN WARNING: ",nrow(grain_check),
-               " CRUISE/STATION/BOTTLE keys span ",sum(grain_check$n),
-               " rows; carbon sums are row-wise so these are not inflated"))
-  print(as.data.frame(grain_check))
-} else {
-  print("grain OK: CRUISE/STATION/BOTTLE is unique")
-}
-
-#Row-wise equivalent of sum(...,na.rm=T) carrying the original "nothing measured -> NA"
-#rule (see the case_when comment below).
-sum_rows_na <- function(...){
-  s <- rowSums(cbind(...), na.rm = T)
-  case_when(s == 0 ~ NA_real_,
-            TRUE ~ s)
-}
-
 #Units for all classes needs to be same as POC measurements (µg/L)
 #cyctomety -> cells/ml * X pg C -> pg/ml
 #microscopy -> cells/L * X pg C -> pg/L
-merged_data_C <- merged_data %>%
+merged_data_C <- merged_data %>% 
   mutate(hbac_C = (bact_ml * 0.015)/1e3,
          proc_C = (proc_ml * 0.029)/1e3,  
          syn_C = (syn_ml * 0.080)/1e3,
@@ -74,30 +35,26 @@ merged_data_C <- merged_data %>%
   #NA values; if summed without na.rm, this results in NA; if summed with na.rm,
   #rows where pro, syn, and pico are NA  (indicating no cytometry data) 
   #erroneously sum to 0
-  mutate(pico_C = sum_rows_na(proc_C,syn_C,peuk_C),
-         micro_C = sum_rows_na(C_diatoms,C_dinoflagellates,C_ciliates,C_silicoflagellates),
-         micro_C2 = sum_rows_na(C2_diatoms,C2_dinoflagellates,C2_ciliates,C2_silicoflagellates),
+  mutate(pico_C =case_when(sum(proc_C,syn_C,peuk_C,na.rm=T)==0~NA,
+                           TRUE~sum(proc_C,syn_C,peuk_C,na.rm=T)),
+         micro_C = case_when(sum(C_diatoms,C_dinoflagellates,C_ciliates,C_silicoflagellates,na.rm=T)==0~NA,
+                             TRUE~sum(C_diatoms,C_dinoflagellates,C_ciliates,C_silicoflagellates,na.rm=T)),
+         micro_C2 = case_when(sum(C2_diatoms,C2_dinoflagellates,C2_ciliates,C2_silicoflagellates,na.rm=T)==0~NA,
+                             TRUE~sum(C2_diatoms,C2_dinoflagellates,C2_ciliates,C2_silicoflagellates,na.rm=T)),
          other_C = C_others,
          diatom_C = C_diatoms,
          dino_C = C_dinoflagellates,
          ciliate_C = C_ciliates,
          silico_C = C_silicoflagellates,
          phaeocystis_C = C_phaeocystis,
-         #No na.rm here, deliberately: any NA component propagates NA, which is why
-         #phyto_C is populated on far fewer rows than pico_C/nano_C/micro_C individually.
-         phyto_C = pico_C + nano_C + micro_C,
-         total_C = hbac_C + pico_C + nano_C + micro_C,
-         total_C2 = hbac_C + pico_C + nano_C)
+         phyto_C = sum(pico_C,nano_C,micro_C),
+         total_C = sum(hbac_C,pico_C,nano_C,micro_C),
+         total_C2 = sum(hbac_C,pico_C,nano_C)) 
 
 sum(!is.na(merged_data_C$total_C))
 #This is dumb, but since the SOCLIM CTD data is in the same file as the bottle data, it has to be added
 #to the output file separately. So the following loop does that.
-#FLAGGED, NOT REPAIRED: this loop is a complete no-op. The match below is on
-#merged_data_C$bottle, but the column was renamed to BOTTLE upstream, so which() always
-#returns integer(0) and nothing is ever assigned. (That also means the "DOXY = currentTemp"
-#bug on the last line never fires.) SOCLIM TEMP/PSAL come from the pigment master instead.
-#Repairing it would CHANGE the committed numbers, so it is left as-is for the reproduction.
-soclim_ctd <- vroom("phytofloat_nick/bioData/SOCLIM_BIO.csv") %>% 
+soclim_ctd <- vroom("phytofloat/bioData/SOCLIM_BIO.csv") %>% 
   dplyr::select(depth,station,bottle,temp,psal,doxy)
 
 for(i in 1:nrow(soclim_ctd)){
@@ -117,7 +74,7 @@ for(i in 1:nrow(soclim_ctd)){
   merged_data_C[outputRow,"DOXY"] = currentTemp
 }
 
-nab_data <- vroom("phytofloat_nick/other_data/nab_2008.csv",na = "NaN") %>% 
+nab_data <- vroom("phytofloat/other_data/nab_2008.csv",na = "NaN") %>% 
   select(DATE = date, LAT = lat, LON = lon, TEMP = temp, PSAL = sal, DEPTH=depth,
          Total_Chlorophyll_a = chl_a_tot, 
          Chlorophyll_a = chl_a,
@@ -170,14 +127,10 @@ merged_data_combined <- merged_data_combined  %>%
                            T ~ biome)) 
 
 merged_data_combined$bathymetry = NA
-if(haveBath){
-  merged_data_combined$bathymetry = terra::extract(bathData,
-                                            cbind(merged_data_combined$LON,merged_data_combined$LAT),
-                                            method = "simple")[,1]
-}
+merged_data_combined$bathymetry = terra::extract(bathData,
+                                          cbind(merged_data_combined$LON,merged_data_combined$LAT),
+                                          method = "simple")[,1]
 
 #####SAVE MERGED_DATA_COMBINED TO DESIRED LOCATION
-#Written to phytofloatData_rebuilt.csv - the committed phytofloatData.csv is the
-#comparison target for compare_rebuild.R and must not be overwritten.
-data.table::fwrite(merged_data_combined,
-                   "phytofloat_nick/phytofloatData_rebuilt.csv")
+# data.table::fwrite(merged_data_combined,
+#                    "phytofloat/phytofloatData.csv")
